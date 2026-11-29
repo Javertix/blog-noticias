@@ -1,6 +1,92 @@
 {
- "updated": "2026-11-28T06:52:32+00:00",
+ "updated": "2026-11-29T06:47:02+00:00",
  "posts": [
+  {
+   "id": "2026-11-29-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-11-29T19:30:00+01:00",
+   "texto": "Pregunta de la semana: ¿cuál es el programa más antiguo que sigue funcionando en tu trabajo? 🦕 Respóndenos por privado, que hay auténticas reliquias 👇",
+   "hashtags": [
+    "#preguntadelasemana",
+    "#informatica",
+    "#oficina",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con la etiqueta Pregunta de la semana y el texto: ¿Cuál es el programa más antiguo que sigue funcionando en tu trabajo? Ese que nadie se atreve a tocar. Invita a responder por privado.",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "Pregunta de la semana 💬",
+     "titulo": "¿Cuál es el **programa más antiguo** que sigue funcionando en tu trabajo? 🦕",
+     "texto": "Ese que nadie se atreve a tocar… 👀\n\n**Respóndenos por privado** 👇"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-29-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-11-29T18:30:00+01:00",
+   "texto": "🔒 «SSL certificate problem: certificate has expired». Tu web amanece con el aviso de «no es segura» y nadie ha tocado nada. No es un ataque: es una fecha. Los certificados gratuitos de Let's Encrypt duran 90 días y, si la renovación automática falla, caducan sin avisar. Se arregla en un minuto con certbot renew… y se evita probando la renovación con --dry-run. Guárdalo para la próxima 📌 Reto: ¿a quién le ha caducado un certificado en fin de semana? 👇",
+   "hashtags": [
+    "#errordeldia",
+    "#ssl",
+    "#https",
+    "#certbot",
+    "#sysadmin",
+    "#desarrolloweb",
+    "#programacion",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix sobre el error de certificado caducado. Una terminal muestra en rojo el error de curl «SSL certificate problem: certificate has expired». Se explica que no es un ataque sino una fecha: los certificados de Let's Encrypt duran 90 días. Se comprueba la caducidad con sudo certbot certificates, se renueva con sudo certbot renew y se recarga nginx. Aviso final: si no se renueva solo, volverá a pasar en 3 meses; conviene probar la renovación con --dry-run, revisar el temporizador y ponerse un aviso.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-29-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-11-29-reel-error.mp4",
+    "portada": "redes/img/2026-11-29-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-11-29-reel-noticias",
+   "tipo": "noticia",
+   "formato": "reel",
+   "publicar": "2026-11-29T12:00:00+01:00",
+   "texto": "📰 Cuatro noticias de esta semana que tocan a cualquier negocio, en 30 segundos: Verifactu ya está aplazado a octubre de 2028 en el BOE, el permiso por fallecimiento de un familiar cercano pasa de 2 a 10 días laborables (toca cambiarlo en el programa de nóminas), circula un correo falso de la Seguridad Social sobre tu pensión y roban nombres y correos de clientes de 1Password, aunque las contraseñas siguen a salvo. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Cuál te pilla más de cerca? 👇",
+   "hashtags": [
+    "#noticiasdelasemana",
+    "#pymes",
+    "#autonomos",
+    "#verifactu",
+    "#nominas",
+    "#ciberseguridad",
+    "#informatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog",
+   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes: Verifactu queda aplazado a octubre de 2028 en el BOE; el permiso por fallecimiento de cónyuge, padres e hijos pasa de 2 a 10 días laborables y hay que actualizar el programa de nóminas y el calendario de ausencias; circula un correo falso de la Seguridad Social sobre el expediente de pensión con un botón «Ver expediente» que no hay que pulsar; y roban nombres y correos de clientes del gestor de contraseñas 1Password, aunque las contraseñas guardadas siguen a salvo. Cierre: todas en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-29-reel-noticias.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-11-29-reel-noticias.mp4",
+    "portada": "redes/img/2026-11-29-reel-noticias.jpg"
+   }
+  },
   {
    "id": "2026-11-28-reel-datazo",
    "tipo": "dato",
@@ -3832,147 +3918,6 @@
     },
     {
      "src": "redes/img/2026-11-08-dato-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-07-reel-cifras",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-07T18:30:00+01:00",
-   "texto": "💾 «No uses tanto el SSD, que se gasta». Hemos hecho las cuentas: te jubilas tú antes que él. Lo que sí tienes que vigilar te lo contamos al final 👇 Reto: ¿cuántos años tiene el disco de tu ordenador?",
-   "hashtags": [
-    "#datorapido",
-    "#ssd",
-    "#hardware",
-    "#tips",
-    "#copiasdeseguridad",
-    "#tecnologia",
-    "#javertix"
-   ],
-   "alt": "Vídeo explicado con cifras grandes: un SSD de 1 TB típico aguanta 600 TB escritos según el fabricante; para gastarlo en 5 años habría que escribir 328 GB cada día, y escribiendo 30 GB al día duraría unos 55 años. Aviso en rojo: un SSD puede fallar de golpe sin avisar. Termina con una lista: mirar su salud con CrystalDiskInfo o smartctl, dejar espacio libre y hacer copias de seguridad.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-07-reel-cifras.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-07-reel-cifras.mp4",
-    "portada": "redes/img/2026-11-07-reel-cifras.jpg"
-   }
-  },
-  {
-   "id": "2026-11-07-reel-historia",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-07T13:30:00+01:00",
-   "texto": "🛰️ Diez meses de viaje hasta Marte… y una sonda de 125 millones de dólares perdida por no convertir unidades. La historia de la Mars Climate Orbiter, el error más caro de un «ya lo convierto luego». Reto: ¿cuál es el bug más absurdo que te ha costado un día entero? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#nasa",
-    "#marte",
-    "#bugs",
-    "#programacion",
-    "#ingenieria",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: en 1998 la NASA lanza la sonda Mars Climate Orbiter; tras casi diez meses de viaje, en 1999 pasa a solo 57 km de Marte y la atmósfera la destruye. La causa: un programa daba la fuerza en libras y otro esperaba newtons, un factor de 4,45. Coste: 125 millones de dólares. Termina con la mascota Jota y la lección: poner las unidades en el nombre de las variables.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-07-reel-historia.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-07-reel-historia.mp4",
-    "portada": "redes/img/2026-11-07-reel-historia.jpg"
-   }
-  },
-  {
-   "id": "2026-11-07-meme",
-   "tipo": "meme",
-   "publicar": "2026-11-07T12:00:00+01:00",
-   "texto": "Rebase terminado en tiempo récord 😇 Etiqueta a ese compi que resuelve los conflictos así.",
-   "hashtags": [
-    "#humorinformatico",
-    "#programadores",
-    "#git",
-    "#memesdeprogramacion",
-    "#devhumor",
-    "#programacion",
-    "#javertix"
-   ],
-   "alt": "Captura de un chat inventado con «Compi de backend». Él escribe: «Antes de mergear, haz rebase con main». Yo: «Hecho ✅». Él: «¿Muchos conflictos? Tocamos los dos el login». Yo: «Ninguno». Él: «¿Cómo que ninguno?». Yo: «Le di a ‹aceptar los míos› en todos 😇».",
-   "tendencia": {
-    "formato": "Bucles de rebase y conflictos de merge (monorepos) · plantilla chat",
-    "fuente": "https://programmerhumor.io/"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "chat",
-     "fondo": "claro",
-     "contacto": "Compi de backend",
-     "emoji": "👨‍💻",
-     "mensajes": [
-      {
-       "texto": "Antes de mergear, haz rebase con main 🙏"
-      },
-      {
-       "texto": "Hecho ✅",
-       "yo": true
-      },
-      {
-       "texto": "¿Muchos conflictos? Tocamos los dos el login"
-      },
-      {
-       "texto": "Ninguno",
-       "yo": true
-      },
-      {
-       "texto": "¿Cómo que ninguno?"
-      },
-      {
-       "texto": "Le di a «aceptar los míos» en todos 😇",
-       "yo": true
-      }
-     ]
-    }
-   ],
-   "formato": "post",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-07-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-07-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-07T11:00:00+01:00",
-   "texto": "¿Sabías que los primeros emojis eran solo 176 y cabían en 12 × 12 píxeles? 😄 Hoy están en el MoMA de Nueva York. ¿Cuál es el emoji que más usas? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#emoji",
-    "#historiadelainformatica",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo amarillo con la cifra 176 en grande y el texto: los primeros emojis los diseñó Shigetaka Kurita en 1999 para la operadora japonesa NTT DOCOMO; eran 176, de 12 por 12 píxeles, y desde 2016 están en la colección del MoMA de Nueva York.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "176",
-     "texto": "😄 Los primeros emojis eran **176**, de solo **12 × 12 píxeles**. Los dibujó Shigetaka Kurita en 1999 para una operadora japonesa. **Hoy están en el MoMA de Nueva York.**",
-     "fuente": "MoMA · Emoji, Shigetaka Kurita (1999)"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-07-dato-historia-1.jpg"
     }
    ]
   }

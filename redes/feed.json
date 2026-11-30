@@ -1,6 +1,226 @@
 {
- "updated": "2026-11-29T06:47:02+00:00",
+ "updated": "2026-11-30T07:10:45+00:00",
  "posts": [
+  {
+   "id": "2026-11-30-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2026-11-30T20:00:00+01:00",
+   "texto": "🔑 Aparece en internet una base de datos abierta con unos 2.000 millones de usuarios y contraseñas robados por virus, con carpetas de España y cookies de sesión. Lo importante no es la cifra, sino el orden en que reaccionas: si el equipo sigue infectado, la contraseña nueva también se la llevan. Primero se limpia el ordenador, después se cambian las claves y se cierran todas las sesiones. Los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿Desde qué ordenadores se abre el correo de tu negocio?",
+   "hashtags": [
+    "#ciberseguridad",
+    "#contraseñas",
+    "#infostealer",
+    "#pymes",
+    "#autonomos",
+    "#seguridadinformatica",
+    "#verificacionendospasos",
+    "#soporteinformatico",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/base-datos-abierta-2000-millones-contrasenas-robadas-cookies-sesion-cambiar-contrasena-no-basta-que-hacer",
+   "alt": "Carrusel de Javertix. Portada con el titular «Cambiar la contraseña ya no basta: haz esto antes». Segunda imagen, lo esencial: una base de datos abierta con unos 2.000 millones de claves robadas; hay carpetas de España; vienen de virus que vacían el navegador; incluyen cookies de sesión, con las que se entra sin contraseña. Tercera, qué hacer en este orden: primero, análisis completo del equipo; cambia las claves desde un equipo limpio, empezando por el correo; cierra todas las sesiones abiertas; activa la verificación en dos pasos. Última: Javertix revisa los equipos de tu oficina.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Ciberseguridad",
+     "titulo": "Cambiar la contraseña ya\nno basta: haz esto antes",
+     "subtitulo": "2.000 millones de claves robadas, al descubierto. El orden importa",
+     "foto": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo esencial",
+     "puntos": [
+      "Una base de datos abierta con unos **2.000 millones** de claves robadas",
+      "Hay carpetas de **España**",
+      "Vienen de **virus** que vacían el navegador",
+      "Incluyen **cookies de sesión**: se entra sin contraseña"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer, en este orden",
+     "puntos": [
+      "Primero, **análisis completo** del equipo sospechoso",
+      "Cambia las claves desde un **equipo limpio**, empezando por el correo",
+      "**Cierra todas las sesiones** abiertas",
+      "Activa la **verificación en dos pasos**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Seguro que tus equipos están limpios?",
+     "subtexto": "Revisamos los ordenadores de tu oficina para que el correo y la facturación solo se abran desde equipos seguros.",
+     "cta": "Soporte y reparación en javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-30-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-11-30-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-11-30-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-11-30-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-11-30T19:00:00+01:00",
+   "texto": "🚨 Tienes cambios a medias, te piden arreglar un fallo urgente y git no te deja cambiar de rama. No hagas un commit de compromiso: «git stash -u» guarda todo en un cajón (también los archivos nuevos), arreglas el fallo y con «git stash pop» lo recuperas tal cual. Eso sí: el stash no es un almacén; revísalo con «git stash list». Guárdalo 📌 Reto: ¿cuántos stash olvidados tienes ahora mismo? Sé sincero 👇",
+   "hashtags": [
+    "#trucopro",
+    "#git",
+    "#gitstash",
+    "#programacion",
+    "#desarrolloweb",
+    "#devtips",
+    "#terminal",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Una terminal con el título «A medias… y un fallo urgente» muestra el error de git al intentar cambiar de rama con cambios sin guardar. La mascota Jota pide no guardar a medias con el mensaje «cosas». Otra terminal escribe git stash -u y git responde que ha guardado el directorio de trabajo. Después se cambia a main, se arregla el fallo y se vuelve a la rama. Con git stash pop se recuperan los cambios. Una alerta avisa de que el stash no es un almacén. Lista final: git stash list y git stash -m para ponerle nombre. Cierra Jota.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-30-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-11-30-reel-truco.mp4",
+    "portada": "redes/img/2026-11-30-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2026-11-30-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-11-30T17:30:00+01:00",
+   "texto": "Tip rápido: ¿no atinas a poner el cursor en medio de una palabra? En iPhone, mantén pulsada la barra espaciadora y el teclado se convierte en un panel táctil; en Android, con el teclado de Google (Gboard), desliza el dedo sobre ella ⌨️ ¿Lo conocías? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#tips",
+    "#movil",
+    "#teclado",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿No atinas con el cursor? Usa la barra espaciadora». Tres puntos: en iPhone, mantenla pulsada y arrastra; en Android con Gboard, desliza el dedo sobre ella; el cursor se mueve letra a letra.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "⌨️",
+     "titulo": "¿Cursor rebelde?\n**Barra espaciadora**",
+     "puntos": [
+      "**iPhone:** mantenla pulsada y arrastra",
+      "**Android:** desliza el dedo sobre ella",
+      "Se mueve **letra a letra**"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-30-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-11-30T13:30:00+01:00",
+   "texto": "📸 «Cuantos más megapíxeles, mejores fotos». Pues no: un móvil con sensor de 200 megapíxeles junta 16 píxeles en uno y, por defecto, te entrega fotos de unos 12. Lo que manda es el tamaño del sensor y la luz que capta, no la cifra de la caja. Reto: ¿de cuántos megapíxeles es la cámara de tu móvil… y lo sabías sin mirarlo? 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#megapixeles",
+    "#fotografiamovil",
+    "#moviles",
+    "#camara",
+    "#tecnologia",
+    "#smartphone",
+    "#consejostech",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿Más megapíxeles, mejores fotos?», con el sello «¿Mito?». La mascota Jota avisa: tu móvil de 200 megapíxeles hace fotos de 12. Los píxeles son tan pequeños que captan poca luz, así que el sensor junta 16 en 1. Una barra con suspense revela el resultado: 12,5 megapíxeles. Alerta: manda el sensor, no la cifra. Qué mirar al comprar: tamaño del sensor, fotos de noche y pruebas reales. Cierre: un mito informático cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-30-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-11-30-reel-mito.mp4",
+    "portada": "redes/img/2026-11-30-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2026-11-30-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-11-30T10:30:00+01:00",
+   "texto": "🌐 El primer dominio .com de la historia fue symbolics.com, registrado el 15 de marzo de 1985. Aquel año solo se reservaron seis… y la web aún tardaría seis años en llegar. ¿Recuerdas cuál fue la primera web que visitaste? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#internet",
+    "#dominios",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «.com» y el texto: el primer dominio .com fue symbolics.com, registrado el 15 de marzo de 1985 por un fabricante de ordenadores de Massachusetts; ese año solo se reservaron 6, y la web tardaría 6 años en llegar.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": ".com",
+     "texto": "🌐 El primer **.com** de la historia fue **symbolics.com**, registrado el **15 de marzo de 1985** por un fabricante de ordenadores de Massachusetts. Ese año solo se reservaron **6**… y la web tardaría **6 años** en llegar.",
+     "fuente": "TechCrunch · BetaNews"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-30-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-11-30T09:00:00+01:00",
+   "texto": "😀 Los primeros emojis cabían en una cuadrícula de 12 × 12 píxeles: 144 puntitos por dibujo. Los diseñó Shigetaka Kurita en Japón en 1999, eran 176 y hoy están en el MoMA de Nueva York. El estándar Unicode ya recoge casi 4.000. Reto: ¿cuál es el emoji que más usas? Ponlo en comentarios 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#emojis",
+    "#historiadelatecnologia",
+    "#tecnologia",
+    "#moviles",
+    "#sabiasque",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «El primer emoji: 12 × 12 píxeles». La mascota Jota bromea con que son solo 144 puntitos. Una escena sitúa la historia en Japón, 1999, donde Shigetaka Kurita los diseñó para móviles y buscas. Una barra con suspense revela que el set original tenía 176 emojis. Un contador sube hasta los casi 4.000 que recoge hoy Unicode. Última escena: los originales están en el MoMA de Nueva York. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-11-30-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-11-30-reel-dato.mp4",
+    "portada": "redes/img/2026-11-30-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-11-29-pregunta",
    "tipo": "tip",
@@ -3800,124 +4020,6 @@
     },
     {
      "src": "redes/img/2026-11-09-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-08-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-08T19:30:00+01:00",
-   "texto": "Pregunta del domingo: ¿cuál fue tu primer ordenador? 💾 Respóndenos por privado 👇",
-   "hashtags": [
-    "#preguntadeldomingo",
-    "#nostalgia",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Historia con la etiqueta Pregunta del domingo y el texto: ¿Cuál fue tu primer ordenador? Marca, modelo, año y qué hacías con él. Respóndenos por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta del domingo 💬",
-     "titulo": "¿Cuál fue tu\n**primer ordenador**? 💾",
-     "texto": "Marca, modelo, año… y qué hacías con él 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-08-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-08-reel-truco",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-08T18:30:00+01:00",
-   "texto": "💻 ¿Sigues actualizando los programas de Windows uno a uno? Con winget lo haces todo de golpe desde la terminal: primero miras la lista y luego un solo comando. Guárdalo para el lunes 📌 Reto: ¿cuál es el comando que más usas?",
-   "hashtags": [
-    "#trucoinformatico",
-    "#windows",
-    "#winget",
-    "#terminal",
-    "#powershell",
-    "#sysadmin",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo vertical animado. Una terminal de Windows se escribe sola: el comando winget upgrade muestra una tabla con 7-Zip, VLC y Git con versión nueva disponible; después winget upgrade --all los va actualizando uno a uno con el mensaje Successfully installed. La mascota robot Jota hace una broma, aparece una lista de avisos antes de lanzarlo y un cierre con la mascota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-08-reel-truco.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-08-reel-truco.mp4",
-    "portada": "redes/img/2026-11-08-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-11-08-dato",
-   "tipo": "dato",
-   "publicar": "2026-11-08T12:00:00+01:00",
-   "texto": "📧 Antes de las ofertas milagro y los príncipes nigerianos hubo un primer spam… y lo mandó un comercial con prisa en 1978. Desliza para conocer la historia y de dónde sale el nombre 👉 ¿Cuántos correos de spam crees que tienes ahora mismo en la bandeja? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#historiadelainformatica",
-    "#spam",
-    "#correoelectronico",
-    "#internet",
-    "#tecnologia",
-    "#javertix"
-   ],
-   "alt": "Carrusel de fondo amarillo en cuatro partes. 1: la cifra 1978 y el texto: el primer spam de la historia se envió el 3 de mayo de 1978 a unas 400 personas a la vez. 2: la historia de Gary Thuerk, comercial de DEC, que copió a mano las direcciones de un listín de ARPANET y escribió el anuncio en mayúsculas. 3: la cifra 12 millones de dólares, las ventas que según él trajo aquel correo pese a las quejas. 4: el nombre spam viene de un sketch de Monty Python de 1970.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1978",
-     "texto": "📧 El primer **spam** de la historia se envió el **3 de mayo de 1978**… a unas **400 personas** a la vez."
-    },
-    {
-     "plantilla": "texto",
-     "fondo": "amarillo",
-     "etiqueta": "La historia · 2/4",
-     "titulo": "Un comercial con prisa 🏃",
-     "texto": "Gary Thuerk, de la empresa DEC, quería invitar a la presentación de sus nuevos ordenadores. En vez de escribir uno a uno, copió a mano las direcciones de un **listín de ARPANET** y lo mandó todo **EN MAYÚSCULAS**."
-    },
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Funcionó? · 3/4",
-     "cifra": "12 M$",
-     "texto": "La red se le echó encima: los responsables de ARPANET lo llamaron «violación flagrante» de las normas. Pero, según Thuerk, trajo **más de 12 millones de dólares** en ventas 😅",
-     "fuente": "BRG, «Remembering the Dawn of Spam»"
-    },
-    {
-     "plantilla": "texto",
-     "fondo": "amarillo",
-     "etiqueta": "¿Y el nombre? · 4/4",
-     "titulo": "¿Por qué «spam»? 🥫",
-     "texto": "El nombre llegó en los 90, en Usenet. Viene de un sketch de **Monty Python** (1970) en el que todo el menú lleva Spam, una carne en lata, repetida hasta hartar. Como los correos basura."
-    }
-   ],
-   "formato": "post",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-08-dato-1.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-08-dato-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-08-dato-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-08-dato-4.jpg"
     }
    ]
   }

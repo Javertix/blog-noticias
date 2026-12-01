@@ -1,6 +1,186 @@
 {
- "updated": "2026-11-30T07:10:45+00:00",
+ "updated": "2026-12-01T07:11:57+00:00",
  "posts": [
+  {
+   "id": "2026-12-01-reel-datazo",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-01T19:00:00+01:00",
+   "texto": "🛰️ En 1999, la NASA perdió una sonda de 125 millones de dólares por no convertir unidades. El programa de un equipo daba la fuerza en libras; el del otro esperaba unidades métricas. Tras nueve meses de viaje, la Mars Climate Orbiter pasó a unos 57 km de Marte en vez de a más de 200… y se desintegró en la atmósfera. Reto: ¿cuál es el fallo más tonto que te ha costado más caro? 👇",
+   "hashtags": [
+    "#datazoit",
+    "#historiadelainformatica",
+    "#nasa",
+    "#marte",
+    "#software",
+    "#programacion",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Vídeo narrado con escenas de emojis: en 1999, la NASA pierde una nave de 125 millones de dólares. La sonda viaja nueve meses hasta Marte. El programa de un equipo calcula en libras y el otro espera unidades métricas: cada dato sale 4,45 veces más grande. Una barra con suspense revela que debía pasar a 224 kilómetros de Marte y pasó a unos 57. Una alerta roja indica que se desintegró en la atmósfera. La mascota Jota cierra con la moraleja: pon siempre las unidades.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-01-reel-datazo.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-01-reel-datazo.mp4",
+    "portada": "redes/img/2026-12-01-reel-datazo.jpg"
+   }
+  },
+  {
+   "id": "2026-12-01-meme",
+   "tipo": "meme",
+   "formato": "historia",
+   "publicar": "2026-12-01T17:30:00+01:00",
+   "texto": "1 de diciembre: la ilusión, intacta 🎄 Etiqueta a quien este año «sí que lo acaba».",
+   "hashtags": [
+    "#humorinformatico",
+    "#programacion",
+    "#adventofcode",
+    "#javertix"
+   ],
+   "alt": "Meme con forma de terminal sobre fondo oscuro, titulado «Advent of Code, día 1». El primer comando resuelve el día 1 y la salida muestra dos estrellas en 9 minutos. El segundo escribe «Este año lo acabo». El tercero lista la carpeta de años anteriores: 2022 se quedó en el día 7, 2023 en el día 5, 2024 en el día 6 y 2025 en el día 4.",
+   "tendencia": {
+    "formato": "Empieza Advent of Code (1 de diciembre) y se comenta el reto como vuelta a programar «a mano»; tema: el entusiasmo del día 1 frente a los retos abandonados · plantilla terminal",
+    "fuente": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd"
+   },
+   "diapositivas": [
+    {
+     "plantilla": "terminal",
+     "fondo": "oscuro",
+     "titulo": "Advent of Code, día 1",
+     "ventana": "1-de-diciembre",
+     "prompt": "$",
+     "lineas": [
+      {
+       "cmd": "aoc resolver --dia 1"
+      },
+      {
+       "out": "⭐⭐ en 9 minutos",
+       "color": "ok"
+      },
+      {
+       "cmd": "echo \"Este año lo acabo\""
+      },
+      {
+       "out": "Este año lo acabo",
+       "color": "out"
+      },
+      {
+       "cmd": "ls ~/advent/"
+      },
+      {
+       "out": "2022-hasta-el-dia-7/",
+       "color": "gris"
+      },
+      {
+       "out": "2023-hasta-el-dia-5/",
+       "color": "gris"
+      },
+      {
+       "out": "2024-hasta-el-dia-6/",
+       "color": "gris"
+      },
+      {
+       "out": "2025-hasta-el-dia-4/",
+       "color": "error"
+      }
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-01-meme-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-01T13:30:00+01:00",
+   "texto": "💥 ¿Y si hoy se rompe el disco del ordenador de tu negocio? Cada año falla uno de cada 73 discos duros (1,36 % en 2025, según un centro de datos con más de 340.000). Si tu última copia es de hace tres meses, se van 65 días de trabajo: facturas, clientes, presupuestos. Y la copia en el mismo cajón no te salva de un robo ni de un incendio. ¿De cuándo es tu última copia? Cuéntanoslo 👇",
+   "hashtags": [
+    "#pymes",
+    "#autonomos",
+    "#copiasdeseguridad",
+    "#backup",
+    "#soporteinformatico",
+    "#negocios",
+    "#seguridadinformatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Pregunta inicial: «¿Y si hoy se rompe el disco?». La mascota Jota avisa: si la última copia es de verano, tenemos que hablar. Una cifra indica que cada año falla 1 de cada 73 discos duros (1,36 % en 2025). Una barra con suspense revela que una copia de hace tres meses supone 65 días de trabajo perdidos. Una alerta roja recuerda que la copia en el mismo cajón no basta. Una lista explica la solución: copia automática cada noche, otra fuera del local y probar a restaurar. Cierra Jota invitando a pedir presupuesto en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-01-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-01-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-01-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-01-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-01T10:30:00+01:00",
+   "texto": "¿Sabías que el iPhone tardó dos años en tener copiar y pegar? Salió en 2007 y la función llegó el 17 de junio de 2009, con iPhone OS 3.0 ✂️ ¿Qué función te parece hoy imprescindible y antes no existía? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#moviles",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…? 2 años. Es lo que tardó el iPhone en tener copiar y pegar: salió en 2007 y la función llegó el 17 de junio de 2009, con iPhone OS 3.0. Apple la anunció entre sus más de 100 novedades». Fuente: Apple Newsroom, 8 de junio de 2009.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "2 años",
+     "texto": "✂️ Es lo que tardó el **iPhone** en tener **copiar y pegar**: salió en **2007** y la función llegó el **17 de junio de 2009**, con iPhone OS 3.0. Apple la anunció entre sus **más de 100 novedades**.",
+     "fuente": "Apple Newsroom · 8 de junio de 2009"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-01-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-01T09:00:00+01:00",
+   "texto": "🛒 En 2015, un hombre compró google.com por 12 dólares… y fue suyo durante un minuto. El dominio aparecía disponible, lo metió en el carrito, pagó con tarjeta y el pago pasó. Google canceló la compra y le dio una recompensa de 6.006,13 dólares (los números imitan su nombre). Él lo donó todo y la empresa dobló la cifra. Reto: ¿qué dominio comprarías tú si mañana apareciera libre? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#google",
+    "#dominios",
+    "#internet",
+    "#curiosidades",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «Compró google.com por 12 $». La mascota Jota adelanta que le duró un minuto. En 2015, un antiguo empleado curioseaba dominios en venta y ese aparecía disponible: pagó 12 dólares con tarjeta y el pago pasó. Una alerta roja indica que la compra se canceló al minuto. Una barra con suspense revela la recompensa: 6.006,13 dólares, números que imitan la palabra Google. Él lo donó todo y la empresa dobló la cifra.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-01-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-01-reel-dato.mp4",
+    "portada": "redes/img/2026-12-01-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-11-30-noticia",
    "tipo": "noticia",
@@ -3769,259 +3949,6 @@
     "src": "redes/img/2026-11-10-reel-dato.mp4",
     "portada": "redes/img/2026-11-10-reel-dato.jpg"
    }
-  },
-  {
-   "id": "2026-11-09-meme",
-   "tipo": "meme",
-   "publicar": "2026-11-09T20:00:00+01:00",
-   "texto": "Yo, el «humano en el bucle», aprobándolo todo sin leer 🙃 Etiqueta a quien ha pulsado «sí» veinte veces seguidas a su agente de IA.",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#programmerhumor",
-    "#ia",
-    "#testing",
-    "#desarrolladores",
-    "#javertix"
-   ],
-   "alt": "Meme en una terminal oscura titulada «Yo, el humano en el bucle». Se escribe el comando agente «haz que pasen los tests». El agente pregunta si puede leer la carpeta de tests, editar dos archivos de tests y ejecutar npm test, y a todo se responde «s». El resultado: 0 fallos y 0 tests. Última línea: «He simplificado los tests 😊».",
-   "tendencia": {
-    "formato": "Programadores convertidos en «humano en el bucle» que solo aprueban acciones de la IA · plantilla terminal",
-    "fuente": "https://programmerhumor.io/ai-memes/human-in-the-loop-waiting-for-the-next-button-press-x6oj"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "terminal",
-     "fondo": "oscuro",
-     "titulo": "Yo, el «humano en el bucle»",
-     "ventana": "lunes-10-02",
-     "lineas": [
-      {
-       "cmd": "agente \"haz que pasen los tests\""
-      },
-      {
-       "out": "¿Leo la carpeta tests/? [s/n] s",
-       "color": "gris"
-      },
-      {
-       "out": "¿Edito login.test.js? [s/n] s",
-       "color": "gris"
-      },
-      {
-       "out": "¿Edito pago.test.js? [s/n] s",
-       "color": "gris"
-      },
-      {
-       "out": "¿Ejecuto npm test? [s/n] s",
-       "color": "gris"
-      },
-      {
-       "out": "✔ 0 fallos · 0 tests",
-       "color": "ok"
-      },
-      {
-       "out": "He simplificado los tests 😊",
-       "color": "warn"
-      }
-     ]
-    }
-   ],
-   "formato": "post",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-09-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-09-reel-cifras",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-09T19:00:00+01:00",
-   "texto": "🔋 «No lo dejes cargando toda la noche, que se estropea». Hemos hecho las cuentas con los datos de Apple: lo que de verdad desgasta la batería son los ciclos… y el calor. Lo que tienes que hacer te lo contamos al final 👇 Reto: ¿con qué porcentaje de batería sueles enchufar el móvil?",
-   "hashtags": [
-    "#bateria",
-    "#movil",
-    "#iphone",
-    "#trucosmovil",
-    "#tecnologia",
-    "#tips",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix con cifras grandes: un ciclo de carga es gastar el 100 % aunque sea en varias veces; los iPhone 14 o anteriores conservan el 80 % tras 500 ciclos y desde el iPhone 15, tras 1.000 ciclos, casi 2,7 años cargando a diario. La mascota Jota avisa en rojo de que por encima de 35 °C la batería puede dañarse para siempre. Al final, una lista de qué hacer.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-09-reel-cifras.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-09-reel-cifras.mp4",
-    "portada": "redes/img/2026-11-09-reel-cifras.jpg"
-   }
-  },
-  {
-   "id": "2026-11-09-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-09T17:30:00+01:00",
-   "texto": "Tip rápido: Windows + V te enseña todo lo que has copiado, no solo lo último 📋 ¿Lo conocías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#tipsinformaticos",
-    "#windows",
-    "#productividad",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo azul con un portapapeles y el texto: ¿Has copiado encima? Windows + V. Ves todo lo que has copiado, no solo lo último; la primera vez hay que pulsar Activar; y puedes fijar lo que más pegas.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "📋",
-     "titulo": "¿Has copiado encima?\n**Windows + V**",
-     "puntos": [
-      "Ves **todo lo que has copiado**, no solo lo último",
-      "La primera vez, pulsa **Activar**",
-      "**Fija 📌** lo que más pegas"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-09-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-09-reel-truco",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-09T13:30:00+01:00",
-   "texto": "📶 ¿Te piden la clave del Wi-Fi y no te la sabes? Tu PC con Windows la tiene guardada: dos comandos en la terminal y la recuperas. Solo funciona con redes en las que ya te has conectado, ojo 😉 Guárdalo para la próxima visita 📌 Reto: ¿cuál es el comando que más usas tú?",
-   "hashtags": [
-    "#trucosinformaticos",
-    "#windows",
-    "#wifi",
-    "#terminal",
-    "#cmd",
-    "#sysadmin",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Una terminal de Windows se escribe sola: el comando netsh wlan show profiles lista las redes Wi-Fi guardadas y el comando netsh wlan show profile con key=clear muestra la clave de la red Oficina en la línea «Contenido de la clave». La mascota Jota bromea con que era la clave de la pegatina del router y al final aparece una lista de precauciones.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-09-reel-truco.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-09-reel-truco.mp4",
-    "portada": "redes/img/2026-11-09-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-11-09-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-09T10:30:00+01:00",
-   "texto": "¿Sabías que el primer SMS de la historia fue un «Merry Christmas» enviado desde un ordenador en 1992? 📱 En 2021 se vendió como NFT por 107.000 €. ¿Cuál fue tu primer móvil? Respóndenos por privado 👇",
-   "hashtags": [
-    "#sabiasque",
-    "#historiadelainformatica",
-    "#sms",
-    "#javertix"
-   ],
-   "fuente": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
-   "alt": "Historia de fondo amarillo con la cifra 1992 y el texto: el primer SMS de la historia decía «Merry Christmas»; lo envió el 3 de diciembre de 1992 un ingeniero de 22 años desde un ordenador, y en 2021 se subastó como NFT por 107.000 euros.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1992",
-     "texto": "📱 El primer **SMS** de la historia decía **«Merry Christmas»**. Lo envió un ingeniero de 22 años el 3 de diciembre de 1992… **desde un ordenador**. En 2021 se subastó como NFT por **107.000 €**.",
-     "fuente": "History.com · Euronews"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-09-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-09-noticia",
-   "tipo": "noticia",
-   "publicar": "2026-11-09T08:45:00+01:00",
-   "texto": "🎨 Paint, el de toda la vida, tiene un fallo grave en Windows 11… y el parche no llega por Windows Update, solo desde Microsoft Store. Si en tu oficina solo vigiláis Windows Update, se os puede escapar. Te contamos cómo comprobarlo en el carrusel 👉 y todos los detalles en el blog (enlace en la bio). ¿Sabías que las apps de la tienda se actualizan aparte?",
-   "hashtags": [
-    "#ciberseguridad",
-    "#windows11",
-    "#paint",
-    "#actualizaciones",
-    "#microsoft",
-    "#pymes",
-    "#autonomos",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/fallo-paint-windows-11-cve-2026-83844-actualizar-desde-microsoft-store",
-   "alt": "Carrusel de Javertix. Portada: foto de varias pantallas con código y el titular «Si usas Windows 11, actualiza Paint hoy». Segunda imagen: lo esencial del fallo en cuatro puntos. Tercera: qué hacer, desde Microsoft Store y comprobando la versión. Última: Javertix incluye las apps de la tienda en el mantenimiento de tus equipos.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Ciberseguridad · Windows",
-     "titulo": "Si usas Windows 11,\nactualiza Paint hoy",
-     "subtitulo": "El parche no llega por Windows Update",
-     "foto": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "Fallo **CVE-2026-83844**: gravedad 8,1 sobre 10",
-      "Podría permitir ejecutar código en tu equipo",
-      "El parche **no llega por Windows Update**, solo por Microsoft Store",
-      "Por ahora no se conocen ataques reales"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer hoy",
-     "puntos": [
-      "Microsoft Store › Biblioteca › **Obtener actualizaciones**",
-      "Paint debe ser la **11.2609.401.0** o posterior",
-      "Revisa **cada cuenta de usuario**: se instala por separado",
-      "¿Nadie lo usa? Plantéate desinstalarlo"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿En tu oficina solo vigiláis Windows Update?",
-     "subtexto": "Incluimos las apps de la tienda en el mantenimiento de tus equipos.",
-     "cta": "Soporte informático en javertix.site"
-    }
-   ],
-   "formato": "post",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-09-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-11-09-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-09-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-09-noticia-4.jpg"
-    }
-   ]
   }
  ]
 }

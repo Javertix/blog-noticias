@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-01T07:11:57+00:00",
+ "updated": "2026-12-02T07:23:10+00:00",
  "posts": [
+  {
+   "id": "2026-12-02-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2026-12-02T20:00:00+01:00",
+   "texto": "⏰ WhatsApp ya deja programar mensajes: escribes ahora y se envía solo a la hora que elijas, aunque tengas el móvil apagado. Mantén pulsado el botón de enviar y elige fecha y hora (de 10 minutos a 14 días). Ideal para recordar citas, hacer seguimiento de un presupuesto o avisar de un pago. Se está activando poco a poco: si no te sale, actualiza la app. Las ideas, en el carrusel 👉 y todo el detalle en el blog (enlace en la bio). ¿Qué mensaje programarías tú el primero?",
+   "hashtags": [
+    "#whatsapp",
+    "#whatsappbusiness",
+    "#pymes",
+    "#autonomos",
+    "#automatizacion",
+    "#citas",
+    "#negocios",
+    "#productividad",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/whatsapp-mensajes-programados-como-programar-un-mensaje-limites-usos-negocio-recordatorios-citas",
+   "alt": "Carrusel de Javertix. Portada con el titular «WhatsApp ya deja programar mensajes». Segunda imagen: cómo se hace, escribir el mensaje y mantener pulsado el botón de enviar, elegir programar con fecha y hora, plazo de 10 minutos a 14 días, y sale aunque el móvil esté apagado. Tercera: ideas para un negocio, recordatorio de cita el día anterior, seguimiento de presupuesto a los cinco días, recordatorio de pago el día del vencimiento y borrar el mensaje pendiente si cambia el plan. Última: si das muchas citas al día, Javertix hace que la agenda envíe el mensaje sola.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Automatización · Pymes",
+     "titulo": "WhatsApp ya deja\nprogramar mensajes",
+     "subtitulo": "Cómo se hace, qué límites tiene y para qué le sirve a tu negocio",
+     "foto": "https://images.unsplash.com/photo-1760349748488-bd2a7ef25ea0?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Cómo se hace",
+     "puntos": [
+      "Escribe el mensaje y **mantén pulsado** el botón de enviar",
+      "Elige **programar**, con fecha y hora",
+      "Plazo: de **10 minutos a 14 días**",
+      "Sale aunque el **móvil esté apagado**, y el cliente no nota nada"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Ideas para tu negocio",
+     "puntos": [
+      "**Recordatorio de cita** el día anterior por la tarde",
+      "**Seguimiento** del presupuesto a los 5 días",
+      "**Recordatorio de pago** el día del vencimiento",
+      "Ojo: si cambia el plan, **borra el mensaje pendiente**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Das muchas citas al día?",
+     "subtexto": "Hacemos que la cita, el pedido o la factura envíen el mensaje solos, sin que nadie tenga que acordarse.",
+     "cta": "Integraciones en javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-02-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1760349748488-bd2a7ef25ea0?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-02-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-02-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-02-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-reel-estafa",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-02T19:00:00+01:00",
+   "texto": "🧾 «Hemos cambiado de banco: paga la factura en esta cuenta nueva». Si te llega este correo de un proveedor, para: es una de las estafas que más daño hace a pymes y autónomos. El correo parece auténtico (mismo logotipo, mismo importe) y solo cambia el número de cuenta. No respondas a ese mensaje: llama al proveedor al teléfono de siempre y confírmalo. ¿Ya has pagado? Avisa al banco de inmediato y denuncia. El 017 de INCIBE ayuda gratis, todos los días de 8 a 23 h. Mándaselo a quien paga las facturas en tu empresa 🙏 ¿Os ha llegado alguno así? 👇",
+   "hashtags": [
+    "#esunaestafa",
+    "#ciberseguridad",
+    "#pymes",
+    "#autonomos",
+    "#facturas",
+    "#fraude",
+    "#incibe",
+    "#017",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix sobre la estafa del cambio de cuenta del proveedor. Gancho: «Nueva cuenta para pagar», con el sello «¿Estafa?». La mascota Jota avisa de que el proveedor no ha cambiado nada. El correo parece auténtico y solo cambia la cuenta. Señales: cuenta nueva sin avisar, remitente casi igual y mucha prisa. Qué hacer: no responder al correo y confirmar por teléfono, llamando al número de siempre. Aviso en rojo: si ya has pagado, avisa al banco. El 017 de INCIBE ayuda gratis de 8 a 23 horas.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-02-reel-estafa.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-02-reel-estafa.mp4",
+    "portada": "redes/img/2026-12-02-reel-estafa.jpg"
+   }
+  },
+  {
+   "id": "2026-12-02-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-02T17:30:00+01:00",
+   "texto": "Pregunta del miércoles: ¿qué atajo de teclado usas cien veces al día? ⌨️ Respóndenos por privado, que seguro que nos descubres alguno 👇",
+   "hashtags": [
+    "#preguntadelasemana",
+    "#atajosdeteclado",
+    "#informaticos",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con la etiqueta Pregunta del miércoles y el texto: ¿Qué atajo de teclado usas cien veces al día? Ctrl + Z no vale: ese lo usamos todos. Invita a responder por privado.",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "Pregunta del miércoles 💬",
+     "titulo": "¿Qué **atajo de teclado** usas cien veces al día? ⌨️",
+     "texto": "Ctrl + Z no vale: ese lo usamos todos 👀\n\n**Respóndenos por privado** 👇"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-02-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-02T13:30:00+01:00",
+   "texto": "💥 «java.lang.NullPointerException». El error más famoso de Java significa que has usado algo que vale null: una variable que está vacía. Las versiones modernas te dicen cuál («because \"cliente\" is null»): ve a esa línea, averigua de dónde viene el null y compruébalo antes de usarlo. Lo que nunca: taparlo con un catch vacío. Guárdalo para la próxima traza 📌 ¿Cuál es el NullPointerException que más te ha costado encontrar? 👇",
+   "hashtags": [
+    "#errordeldia",
+    "#java",
+    "#nullpointerexception",
+    "#springboot",
+    "#programacion",
+    "#programadores",
+    "#devtips",
+    "#backend",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix sobre el error NullPointerException de Java. Una terminal ejecuta un programa y muestra en rojo «java.lang.NullPointerException» en Pedido.java, línea 14. La mascota Jota cuenta que su inventor lo llamó su error de mil millones de dólares. Significa que usas algo que no existe: una variable que vale null. El mensaje moderno indica qué variable es: «because \"cliente\" is null». Solución: comprobar si es null antes de usarla. Aviso en rojo: no lo tapes con un catch vacío. Resumen: lee el mensaje, busca el origen y usa Optional si el valor puede faltar.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-02-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-02-reel-error.mp4",
+    "portada": "redes/img/2026-12-02-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-02-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-02T10:30:00+01:00",
+   "texto": "📨 El primer correo basura de la historia se envió el 3 de mayo de 1978 a 397 cuentas de ARPANET: un comercial anunciaba sus ordenadores. Las quejas llegaron enseguida… y el spam ya no se fue. ¿Cuántos correos sin leer tienes ahora mismo? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#correoelectronico",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo. Cifra grande: 397. Texto: son las cuentas que recibieron el primer correo basura de la historia, el 3 de mayo de 1978. Gary Thuerk, comercial de Digital Equipment, anunciaba sus ordenadores por ARPANET, y las quejas fueron inmediatas. Fuente: Guinness World Records y Computer History Museum.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "397",
+     "texto": "📨 Son las cuentas que recibieron el **primer correo basura** de la historia, el **3 de mayo de 1978**: un comercial, Gary Thuerk, anunciaba sus ordenadores por **ARPANET**. Las quejas fueron inmediatas.",
+     "fuente": "Guinness World Records · Computer History Museum"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-02-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-02T09:00:00+01:00",
+   "texto": "📧 La arroba de tu correo es más vieja que el Quijote. La más antigua que se conserva está en una carta del 4 de mayo de 1536: un mercader italiano, Francesco Lapi, la usó para abreviar «ánfora», una medida de la época. Llegó a las máquinas de escribir hacia 1880 y, en 1971, Ray Tomlinson la eligió para el correo electrónico porque casi nadie la usaba. Reto: ¿qué otro símbolo del teclado no sabes de dónde sale? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#arroba",
+    "#correoelectronico",
+    "#historiadelatecnologia",
+    "#curiosidades",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «¿Cuántos años tiene la @?». La mascota Jota adelanta que es más vieja que el Quijote. La arroba más antigua que se conserva está en una carta de 1536 de un mercader italiano, Francesco Lapi, que la usó para abreviar «ánfora», una medida. Hacia 1880 llegó a las máquinas de escribir y en 1971 Ray Tomlinson la eligió para el correo electrónico porque casi nadie la usaba. Una barra con suspense revela que tiene 490 años.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-02-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-02-reel-dato.mp4",
+    "portada": "redes/img/2026-12-02-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-01-reel-datazo",
    "tipo": "dato",
@@ -3805,149 +4021,6 @@
    "video": {
     "src": "redes/img/2026-11-11-reel-dato.mp4",
     "portada": "redes/img/2026-11-11-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-10-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-10T19:00:00+01:00",
-   "texto": "🦋 El 9 de septiembre de 1947, un ordenador de Harvard dejó de funcionar… y el culpable tenía alas. La historia del «primer bug de verdad», con giro final incluido. Reto: ¿cuál es el bug más raro que te has encontrado? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#bug",
-    "#programacion",
-    "#curiosidades",
-    "#ingenieria",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: en 1947 el ordenador Mark II de Harvard falla; el 9 de septiembre a las 15:45 los ingenieros encuentran una polilla atascada en un relé, la pegan en el cuaderno de registro y escriben «primer caso real de bug encontrado». Giro de la mascota Jota: la palabra ya la usaba Edison en los años 1870. Hoy el cuaderno está en el Smithsonian.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-10-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-10-reel-datazo.mp4",
-    "portada": "redes/img/2026-11-10-reel-datazo.jpg"
-   }
-  },
-  {
-   "id": "2026-11-10-meme",
-   "tipo": "meme",
-   "formato": "historia",
-   "publicar": "2026-11-10T17:30:00+01:00",
-   "texto": "La «reunión rápida» de las 10:00, compilada 😅 Etiqueta a quien siempre tiene «una cosita».",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#reuniones",
-    "#javertix"
-   ],
-   "alt": "Meme en forma de código JavaScript sobre fondo oscuro, archivo reunion_rapida.js: la duración empieza en 5 minutos y, mientras la reunión sigue abierta, cada vez que alguien dice «una cosita» suma 20 minutos. Al final: duración 85 minutos, decisiones 0, y la última línea agenda una reunión de seguimiento.",
-   "tendencia": {
-    "formato": "Código (remate en la última línea) · tema de la semana: reuniones eternas y lo que cuestan",
-    "fuente": "https://thecodinglove.com/"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "codigo",
-     "fondo": "oscuro",
-     "titulo": "Mi «reunión rápida» 🙃",
-     "archivo": "reunion_rapida.js",
-     "codigo": "let duracion = 5; // minutos\n\nwhile (reunion.abierta) {\n  if (alguien.dice(\"una cosita\")) {\n    duracion += 20;\n  }\n}\n\n// duracion: 85\n// decisiones: 0\nagendar(\"reunión de seguimiento\");"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-10-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-10-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-11-10T13:30:00+01:00",
-   "texto": "🐌 Si el ordenador de tu negocio tarda cinco minutos en encender, pierdes más de 18 horas al año por equipo. Y muchas veces no hace falta comprar uno nuevo. ¿Cuánto tarda el tuyo? Cuéntanoslo en comentarios 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
-   "hashtags": [
-    "#pymes",
-    "#autonomos",
-    "#ordenadorlento",
-    "#mantenimientoinformatico",
-    "#ssd",
-    "#soporteinformatico",
-    "#madrid",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: un ordenador que tarda 5 minutos en encender hace perder más de 18 horas al año (5 minutos × 220 días laborables); con 5 ordenadores, más de 91 horas. La mascota Jota bromea con una pausa para el café obligatoria. Aviso: muchas veces no hace falta comprar uno nuevo. Lista de soluciones: disco SSD, limpiar el arranque y mantenimiento. Cierre: pide presupuesto en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-10-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-10-reel-pyme.mp4",
-    "portada": "redes/img/2026-11-10-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-11-10-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-10T10:30:00+01:00",
-   "texto": "¿Sabías que Ctrl + Alt + Supr se inventó para el primer PC de IBM y su autor tardó unos minutos en programarlo? ⌨️ ¿Cuántas veces lo has pulsado hoy? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#historiadelainformatica",
-    "#windows",
-    "#javertix"
-   ],
-   "alt": "Historia amarilla de Javertix con la cifra 1981: Ctrl + Alt + Supr lo inventó David Bradley, programador de IBM, para reiniciar el primer PC sin esperar a las pruebas de memoria. Tardó unos 5-10 minutos en programarlo.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1981",
-     "texto": "⌨️ **Ctrl + Alt + Supr** lo inventó David Bradley, de IBM, para el primer PC: reiniciar sin esperar a las pruebas de memoria. Programarlo le llevó **5 o 10 minutos**.",
-     "fuente": "Mental Floss · The History of Ctrl+Alt+Delete"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-10-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-10-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-10T09:00:00+01:00",
-   "texto": "🚀 El ordenador que llevó al hombre a la Luna tenía unos 4 KB de memoria de trabajo. Tu móvil tiene unas dos millones de veces más… y lo usamos para ver vídeos de gatos 🐱 Reto: ¿cuántos GB de RAM tiene tu móvil? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#apolo11",
-    "#historiadelainformatica",
-    "#nasa",
-    "#tecnologia",
-    "#programacion",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: el ordenador del Apolo 11 (1969) tenía unos 4 KB de memoria de trabajo; un móvil de 8 GB tiene unos 2 millones de veces más. La mascota Jota bromea con los vídeos de gatos. El programa iba en 72 KB de memoria fija tejida a mano con hilo de cobre. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-10-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-10-reel-dato.mp4",
-    "portada": "redes/img/2026-11-10-reel-dato.jpg"
    }
   }
  ]

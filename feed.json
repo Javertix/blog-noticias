@@ -4,7 +4,7 @@
   {
    "id": "2026-12-03-ciberseguridad",
    "slug": "joomla-fallo-critico-cache-cve-2026-133347-actualizar-5-4-12-6-2-2-joomla-3-4-sin-parche-que-hacer",
-   "title": "Joomla corrige un fallo crítico en todas sus versiones: actualiza a 5.4.12 o 6.2.2 (y qué hacer con Joomla 3 y 4)",
+   "title": "Joomla corrige un fallo crítico en todas sus versiones: actualiza a 5.4.12 o 6.2.2 (y qué hacer con las 3 y 4)",
    "category": "Ciberseguridad",
    "date": "2026-12-03T08:05:00",
    "excerpt": "Un fallo en la caché de Joomla puede permitir ejecutar código en el servidor de la web. Hay versiones corregidas para Joomla 5 y 6, pero no para las 3 y 4. Cómo comprobar la tuya, actualizar y qué medida provisional aplicar.",

@@ -1,6 +1,231 @@
 {
- "updated": "2026-12-02T07:23:10+00:00",
+ "updated": "2026-12-03T07:04:01+00:00",
  "posts": [
+  {
+   "id": "2026-12-03-chuleta",
+   "tipo": "tip",
+   "formato": "post",
+   "publicar": "2026-12-03T20:00:00+01:00",
+   "texto": "🧯 «La he liado con git». Tranquilo: casi todo tiene arreglo. Aquí van los 12 comandos para deshacer un commit, sacar un archivo del add, anular lo que ya has subido y rescatar una rama borrada, con tres avisos para no empeorarlo. Guárdalo 📌 y pásaselo a quien hace «git push --force» con los ojos cerrados. ¿Cuál te ha salvado más veces? 👇",
+   "hashtags": [
+    "#chuleta",
+    "#git",
+    "#github",
+    "#programacion",
+    "#desarrolloweb",
+    "#devops",
+    "#desarrolladores",
+    "#backend",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Carrusel de Javertix: chuleta de 12 comandos de git para deshacer líos. Deshacer: git commit --amend, git reset --soft HEAD~1, git restore --staged, git restore, git revert, git stash -u y git stash pop. Rescatar: git reflog, git reset --hard HEAD@{2}, git branch rescate con el hash, git cherry-pick y git blame -L. Ojo con esto: reset --hard y restore borran cambios sin guardar; en ramas compartidas, revert y no reset; el reflog es local y caduca a los 90 días. Cierre: ¿cuál te ha salvado más veces?",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Chuleta",
+     "emoji": "🧯",
+     "titulo": "**12 comandos de git** para deshacer cualquier lío",
+     "texto": "Deshacer y rescatar. Guárdala 📌 y desliza →"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Deshacer",
+     "archivo": "git-deshacer.txt",
+     "codigo": "# CAMBIAR EL ÚLTIMO COMMIT\ngit commit --amend\n# DESHACERLO Y CONSERVAR LOS CAMBIOS\ngit reset --soft HEAD~1\n# SACAR UN ARCHIVO DEL «ADD»\ngit restore --staged app.js\n# DESCARTAR CAMBIOS DE UN ARCHIVO\ngit restore app.js\n# ANULAR UN COMMIT YA SUBIDO\ngit revert a1b2c3d\n# GUARDAR CAMBIOS A MEDIAS\ngit stash -u\n# …Y RECUPERARLOS\ngit stash pop"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Rescatar",
+     "archivo": "git-rescatar.txt",
+     "codigo": "# TODO LO QUE HA HECHO TU HEAD\ngit reflog\n# VOLVER A COMO ESTABA ENTONCES\ngit reset --hard HEAD@{2}\n# RECUPERAR UNA RAMA BORRADA\ngit branch rescate a1b2c3d\n# TRAER UN COMMIT DE OTRA RAMA\ngit cherry-pick a1b2c3d\n# ¿QUIÉN CAMBIÓ ESTAS LÍNEAS?\ngit blame -L 10,20 app.js"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "azul",
+     "titulo": "Ojo con esto",
+     "puntos": [
+      "**reset --hard** y **restore** borran cambios sin guardar: **no hay vuelta atrás**",
+      "En ramas compartidas, **revert** y no reset: no reescribas la historia de otros",
+      "El **reflog** es local y caduca: por defecto, a los **90 días**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "azul",
+     "texto": "¿Cuál te ha salvado más veces?",
+     "subtexto": "Guárdala 📌 y compártela con tu equipo."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-03-chuleta-1.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-03-chuleta-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-03-chuleta-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-03-chuleta-4.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-03-chuleta-5.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-03T19:00:00+01:00",
+   "enlace": "https://javertix.site/servicios",
+   "texto": "🐌 Diez minutos al día esperando a que el ordenador arranque o se descuelgue parecen poco… pero en un año de trabajo son casi 37 horas: una semana entera por persona. Y muchas veces no hace falta comprar otro: un disco SSD, más memoria y una limpieza de arranque le dan otra vida. ¿Cuánto tarda en encender el ordenador de tu negocio? Cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
+   "hashtags": [
+    "#pymes",
+    "#autonomos",
+    "#soporteinformatico",
+    "#reparaciondeordenadores",
+    "#ssd",
+    "#productividad",
+    "#negocios",
+    "#madrid",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿Tu PC tarda en arrancar?». Diez minutos al día esperando al ordenador; con 220 días laborables, una barra revela casi 37 horas al año. La mascota Jota calcula que es casi una semana mirando un reloj de arena, por persona. Muchas veces no hace falta comprar otro. Lista de soluciones: disco SSD, más memoria y limpieza de arranque. Cierre: pide presupuesto en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-03-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-03-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-03-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-03-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-03T17:30:00+01:00",
+   "texto": "Tip rápido: ¿le has dado a «Enviar» y te has dado cuenta del fallo un segundo después? Gmail te deja deshacer el envío… y puedes alargar el margen hasta 30 segundos 📧 ¿Lo tenías activado? Respóndenos por privado 👇",
+   "hashtags": [
+    "#tipsinformaticos",
+    "#gmail",
+    "#correo",
+    "#javertix"
+   ],
+   "alt": "Historia de fondo azul con el texto: ¿Enviado por error? Deshaz el envío. En Gmail: Ajustes, General, Deshacer el envío. Elige 30 segundos de margen; hay 5, 10, 20 o 30. Tras enviar, pulsa Deshacer en el aviso que aparece.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "📧",
+     "titulo": "¿Enviado por error?\n**Deshaz el envío**",
+     "puntos": [
+      "En Gmail: **Ajustes** › General › **Deshacer el envío**",
+      "Elige **30 segundos** de margen (hay 5, 10, 20 o 30)",
+      "Tras enviar, pulsa **Deshacer** en el aviso que aparece"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-03-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-reel-sysadmin",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-03T13:30:00+01:00",
+   "texto": "🧊 Tu copia de MySQL de las 3 de la mañana puede congelar la web: por defecto, mysqldump bloquea las tablas mientras copia y los pedidos se quedan esperando. Con tablas InnoDB, añade --single-transaction: copia una foto fija de los datos sin bloquear a nadie (eso sí, nada de ALTER o DROP mientras dura). Después, comprueba que el archivo termina en «Dump completed» y, sobre todo, restáuralo de prueba de vez en cuando: una copia que nunca has restaurado no es una copia. Guárdalo 📌 Reto: ¿cuándo restauraste una copia por última vez? 👇",
+   "hashtags": [
+    "#modosysadmin",
+    "#sysadmin",
+    "#mysql",
+    "#mysqldump",
+    "#copiasdeseguridad",
+    "#basesdedatos",
+    "#linux",
+    "#devops",
+    "#servidores",
+    "#javertix"
+   ],
+   "alt": "Vídeo con una terminal que se escribe sola. Título: «La copia de las 3:00 congela tu web»; el comando mysqldump tienda > copia.sql deja las tablas bloqueadas y un INSERT en pedidos esperando. La mascota Jota avisa: por defecto, bloquea las tablas. Aviso en rojo: pedidos en espera. Solución: mysqldump --single-transaction tienda, comprimido con gzip, que copia una foto fija sin bloqueos en tablas InnoDB. Comprobación: zgrep -c 'Dump completed' devuelve 1. Aviso: sin restaurar no es copia. Lista final: --single-transaction, comprobar el final y probar a restaurar.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-03-reel-sysadmin.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-03-reel-sysadmin.mp4",
+    "portada": "redes/img/2026-12-03-reel-sysadmin.jpg"
+   }
+  },
+  {
+   "id": "2026-12-03-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-03T10:30:00+01:00",
+   "texto": "¿Sabías que el ordenador que llevó el Apolo a la Luna tenía unos 4 KB de memoria de trabajo? 🚀 Una sola foto de tu móvil ocupa unas mil veces más. ¿Qué habrías hecho tú con 4 KB? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#apolo",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo y la cifra «4 KB»: es la memoria de trabajo del ordenador de a bordo que guio las naves Apolo a la Luna, 2.048 palabras de 16 bits. Pesaba unos 32 kilos. Una sola foto de tu móvil ocupa unas mil veces más.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "4 KB",
+     "texto": "🚀 Es la **memoria de trabajo** del ordenador de a bordo que guio las naves **Apolo** a la Luna: **2.048 palabras de 16 bits**. Pesaba unos **32 kilos**. Una sola foto de tu móvil ocupa unas **mil veces más**.",
+     "fuente": "NASA · Computers in Spaceflight"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-03-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-03T09:00:00+01:00",
+   "texto": "💬 El primer SMS de la historia se envió tal día como hoy, un 3 de diciembre… y felicitaba la Navidad con tres semanas de adelanto. Fue en 1992, decía «Merry Christmas» y lo recibió un teléfono «portátil» de 2,1 kilos. El límite de 160 caracteres ya estaba ahí. En 2021 se subastó como pieza digital por 107.000 euros, que fueron a ACNUR. Reto: ¿a quién le mandaste tu primer SMS? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sms",
+    "#taldiacomohoy",
+    "#historiadelainformatica",
+    "#moviles",
+    "#tecnologia",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «El primer SMS fue hoy», con el sello «1992». La mascota Jota avisa de que felicitaba la Navidad el día 3. El 3 de diciembre de 1992 el mensaje decía «Merry Christmas». Una barra revela que el teléfono que lo recibió pesaba 2,1 kilos. Un contador llega a 160, el límite de caracteres por mensaje, y otro a 107.000 euros, el precio por el que se subastó en 2021. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-03-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-03-reel-dato.mp4",
+    "portada": "redes/img/2026-12-03-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-02-noticia",
    "tipo": "noticia",
@@ -3807,220 +4032,6 @@
    "video": {
     "src": "redes/img/2026-11-12-reel-dato.mp4",
     "portada": "redes/img/2026-11-12-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-11-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-11-11T20:00:00+01:00",
-   "texto": "🧾 ¿Dabas Verifactu por aplazado hasta 2028? Hacienda lo anunció en octubre, pero el cambio todavía no está en el BOE: hoy siguen valiendo el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Te contamos qué hacer en el carrusel 👉 y el artículo completo, en el blog (enlace en la bio). ¿Tu programa de facturación ya está adaptado?",
-   "hashtags": [
-    "#verifactu",
-    "#facturacion",
-    "#autonomos",
-    "#pymes",
-    "#hacienda",
-    "#facturaelectronica",
-    "#softwaredegestion",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/verifactu-aplazamiento-2028-sin-boe-fechas-2027-siguen-vigentes-que-hacer",
-   "alt": "Carrusel de Javertix. Portada: foto de unas manos escribiendo en un portátil con una hoja de cálculo y el titular «Verifactu: el retraso a 2028 no es oficial». Segunda imagen: lo esencial en tres puntos, con las fechas de 2027 que siguen vigentes y la sanción de hasta 50.000 euros. Tercera: qué hacer. Última: Javertix revisa qué le falta a tu programa de facturación.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Actualidad · Facturación",
-     "titulo": "Verifactu: el retraso\na 2028 no es oficial",
-     "subtitulo": "Las fechas de 2027 siguen vigentes",
-     "foto": "https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "Hacienda anunció el retraso a **octubre de 2028**, pero a 5 de noviembre no estaba en el BOE",
-      "Siguen valiendo: **1 de enero de 2027** (sociedades) y **1 de julio de 2027** (autónomos)",
-      "Programa no adaptado cuando sea obligatorio: hasta **50.000 €** por ejercicio"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer",
-     "puntos": [
-      "Pregunta a tu proveedor si su programa ya está preparado",
-      "¿Sociedad? Plan B para enero: programa elegido y pruebas hechas",
-      "Revisa el BOE a primeros de diciembre o pídeselo a tu gestoría",
-      "¿Programa a medida, tienda online o TPV? Habla ya con quien lo mantiene"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿Tu facturación sale de un programa a medida?",
-     "subtexto": "Revisamos qué le falta para cumplir con Verifactu.",
-     "cta": "Software de gestión en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-11-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-11-11-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-11-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-11-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-11-reel-estafa",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-11T19:00:00+01:00",
-   "texto": "📱 «Mamá, se me ha roto el móvil, este es mi número nuevo». Si te llega este mensaje, no es tu hijo: es una de las estafas más repetidas en España y acaba pidiéndote un Bizum urgente. Te contamos las señales y qué hacer. Mándaselo a tus padres 🙏 ¿Te ha llegado alguna vez? 👇",
-   "hashtags": [
-    "#esunaestafa",
-    "#ciberseguridad",
-    "#estafas",
-    "#fraude",
-    "#bizum",
-    "#incibe",
-    "#017",
-    "#seguridaddigital",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre la estafa del hijo en apuros: llega el mensaje «Mamá, se me ha roto el móvil» desde un número nuevo; la mascota Jota avisa de que no es tu hijo. Primero piden escribir al número nuevo y después dinero urgente por Bizum. Señales: número desconocido, mucha prisa y mensajes sin tildes. Qué hacer: llamar a su número de siempre, hacer una pregunta que solo él sepa, bloquear y borrar. Si ya has pagado, llama al banco, guarda capturas y denuncia. El 017 de INCIBE ayuda gratis.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-11-reel-estafa.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-11-reel-estafa.mp4",
-    "portada": "redes/img/2026-11-11-reel-estafa.jpg"
-   }
-  },
-  {
-   "id": "2026-11-11-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-11T17:30:00+01:00",
-   "texto": "Pregunta del miércoles: ¿qué error te ha costado más horas este año? 🐛 Respóndenos por privado 👇",
-   "hashtags": [
-    "#programacion",
-    "#informatica",
-    "#comunidad",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la pregunta del miércoles: ¿qué error te ha costado más horas este año? Un punto y coma, un cable suelto, un permiso… Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta del miércoles 💬",
-     "titulo": "¿Qué **error** te ha costado más horas este año? 🐛",
-     "texto": "Un punto y coma, un cable suelto, un permiso… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-11-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-11-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-11T13:30:00+01:00",
-   "texto": "🔒 «Permission denied» al lanzar tu propio script. No has roto nada: al archivo le falta el permiso de ejecución, y se arregla con un comando. Eso sí, nunca con chmod 777. Guárdalo para la próxima 📌 Reto: ¿qué error quieres que resolvamos la semana que viene? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#linux",
-    "#terminal",
-    "#bash",
-    "#programacion",
-    "#desarrolladores",
-    "#devops",
-    "#chmod",
-    "#javertix"
-   ],
-   "alt": "Vídeo con una terminal que se escribe sola: al ejecutar ./run.sh aparece en rojo «Permission denied»; el comando stat muestra los permisos -rw-r--r--, sin la x de ejecutar; con chmod +x run.sh el script arranca. La mascota Jota avisa de que no se ha roto nada. Aviso en rojo: nunca usar chmod 777. Al final, una lista de qué revisar si sigue fallando: la carpeta, el dueño del archivo y los discos montados con noexec.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-11-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-11-reel-error.mp4",
-    "portada": "redes/img/2026-11-11-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-11-11-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-11T10:30:00+01:00",
-   "texto": "¿Sabías que el primer ratón de ordenador era de madera? 🖱️ Tenía dos ruedas y un solo botón. ¿Tú eres de ratón o de touchpad? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#historiadelainformatica",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo y la cifra 1964: el primer ratón de ordenador era de madera, con dos ruedas y un solo botón; lo construyó Bill English a partir de la idea de Douglas Engelbart.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1964",
-     "texto": "🖱️ El primer **ratón** de ordenador era **de madera**, con dos ruedas y **un solo botón**. Lo construyó Bill English con la idea de Douglas Engelbart.",
-     "fuente": "Computer History Museum · SRI"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-11-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-11-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-11T09:00:00+01:00",
-   "texto": "🌊 Internet no va por satélite: más del 99 % del tráfico entre continentes viaja por cables tendidos en el fondo del mar. Hay más de 1,5 millones de kilómetros en servicio y cada cable es tan fino como una manguera de jardín. Reto: ¿por dónde creías tú que viajaban tus wasaps? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#internet",
-    "#cablessubmarinos",
-    "#tecnologia",
-    "#informatica",
-    "#sabiasque",
-    "#curiosidades",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: internet no va por satélite, más del 99 % del tráfico entre continentes viaja por cables submarinos; todos los cables en servicio suman más de 1,5 millones de kilómetros, casi dos viajes de ida y vuelta a la Luna, y cada uno es tan fino como una manguera de jardín. Aviso en rojo: sufren unas 200 averías al año, sobre todo por anclas y redes de pesca. Cierre con la mascota Jota: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-11-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-11-reel-dato.mp4",
-    "portada": "redes/img/2026-11-11-reel-dato.jpg"
    }
   }
  ]

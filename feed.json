@@ -58,7 +58,7 @@
   {
    "id": "2026-12-04-sistemas",
    "slug": "acronis-backup-plugin-cpanel-whm-plesk-cve-2026-87887-ataques-vbulletin-que-revisar-hosting",
-   "title": "Atacan el plugin de copias de Acronis para cPanel y Plesk, y vBulletin tiene exploit público: qué revisar en tu hosting",
+   "title": "Atacan el plugin de copias de Acronis para cPanel y Plesk y hay exploit para vBulletin: qué revisar",
    "category": "Sistemas",
    "date": "2026-12-04T08:00:00",
    "excerpt": "Acronis confirma ataques contra su plugin de copias para cPanel/WHM y la agencia estadounidense CISA lo añade a su lista de fallos explotados. Además, ya circula un exploit para los foros vBulletin sin parchear.",

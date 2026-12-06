@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-05T06:48:56+00:00",
+ "updated": "2026-12-06T06:44:09+00:00",
  "posts": [
+  {
+   "id": "2026-12-06-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-06T19:30:00+01:00",
+   "texto": "Pregunta de la semana: ¿cuál fue tu primer ordenador? 🖥️ Respóndenos por privado, que queremos ver quién empezó con el más viejo 👇",
+   "hashtags": [
+    "#preguntadelasemana",
+    "#informatica",
+    "#retroinformatica",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con la etiqueta Pregunta de la semana y el texto: ¿Cuál fue tu primer ordenador? El que te enganchó a todo esto. Invita a responder por privado.",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "Pregunta de la semana 💬",
+     "titulo": "¿Cuál fue tu **primer ordenador**? 🖥️",
+     "texto": "El que te enganchó a todo esto… 👀\n\n**Respóndenos por privado** 👇"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-06-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-06T18:30:00+01:00",
+   "texto": "🚫 «bash: ./deploy.sh: Permission denied». El archivo es tuyo y aun así no te deja ejecutarlo. No te falta ser administrador: al archivo le falta una letra, la x de ejecutable. Se la pones con chmod +x y listo. Lo que nunca: chmod 777, que da permiso a todo el mundo. Y si sigue fallando, mira quién es el dueño y si el disco está montado con noexec. Guárdalo para la próxima 📌 Reto: ¿quién ha tirado de sudo antes de mirar los permisos? 👇",
+   "hashtags": [
+    "#errordeldia",
+    "#linux",
+    "#bash",
+    "#terminal",
+    "#chmod",
+    "#programacion",
+    "#programadores",
+    "#devtips",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix sobre el error «Permission denied» al ejecutar un script. Una terminal ejecuta ./deploy.sh y muestra en rojo «bash: ./deploy.sh: Permission denied». La mascota Jota avisa: no te falta ser administrador, le falta una letra. Al mirar los permisos del archivo aparece -rw-r--r--, sin ninguna x: no es ejecutable. Se arregla con chmod +x deploy.sh y el script ya se ejecuta. Aviso en rojo: nada de chmod 777, que da permiso a todo el mundo. Si sigue fallando: comprobar quién es el dueño del archivo y si el disco está montado con la opción noexec.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-06-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-06-reel-error.mp4",
+    "portada": "redes/img/2026-12-06-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-06-reel-noticias",
+   "tipo": "noticia",
+   "formato": "reel",
+   "publicar": "2026-12-06T12:00:00+01:00",
+   "texto": "📰 Cuatro noticias de esta semana que tocan a cualquier negocio, en 30 segundos: si tributas en módulos tienes hasta el 31 de diciembre para decidir si sigues en 2027, Movistar sube sus tarifas un 3,2 % de media el 13 de enero (y puedes irte sin penalización), el parche de Android de diciembre corrige 85 fallos y, cuando un empleado se va, lo primero es cortar sus accesos y cambiar las contraseñas compartidas. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Cuál te pilla más de cerca? 👇",
+   "hashtags": [
+    "#noticiasdelasemana",
+    "#pymes",
+    "#autonomos",
+    "#modulos",
+    "#android",
+    "#ciberseguridad",
+    "#informatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog",
+   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes y autónomos: los autónomos en módulos tienen hasta el 31 de diciembre para decidir si siguen en 2027; Movistar sube sus tarifas un 3,2 % de media el 13 de enero y hasta entonces se puede cambiar de compañía sin penalización; el parche de seguridad de Android de diciembre corrige 85 fallos y conviene comprobar si el móvil ya lo tiene; y cuando un empleado deja la empresa hay que bloquear su cuenta, cambiar las contraseñas compartidas y recoger los equipos. Cierre: todas en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-06-reel-noticias.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-06-reel-noticias.mp4",
+    "portada": "redes/img/2026-12-06-reel-noticias.jpg"
+   }
+  },
   {
    "id": "2026-12-05-reel-datazo",
    "tipo": "dato",
@@ -3801,91 +3887,6 @@
     "src": "redes/img/2026-11-15-reel-noticias.mp4",
     "portada": "redes/img/2026-11-15-reel-noticias.jpg"
    }
-  },
-  {
-   "id": "2026-11-14-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-14T18:30:00+01:00",
-   "texto": "🕺 En 2014, un videoclip estuvo a punto de dejar sin números al contador de YouTube: solo sabía contar hasta 2.147.483.647, el máximo que cabe en 32 bits. «Gangnam Style» obligó a cambiarlo por uno de 64 bits, que llega a 9 trillones. Reto: ¿qué «a eso no llegamos nunca» se te ha quedado pequeño en un proyecto? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#youtube",
-    "#programacion",
-    "#bugs",
-    "#32bits",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: en julio de 2012 un cantante coreano publica «Gangnam Style»; en cinco meses llega a 1.000 millones de visitas. En 2014 se acerca al máximo del contador de YouTube, 2.147.483.647, el mayor número que cabe en 32 bits. La mascota Jota avisa de que no cabe ni una visita más. YouTube lo cambia a tiempo por un contador de 64 bits, que llega a 9,2 trillones, y reconoce que nunca pensó que un vídeo se vería tanto.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-14-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-14-reel-datazo.mp4",
-    "portada": "redes/img/2026-11-14-reel-datazo.jpg"
-   }
-  },
-  {
-   "id": "2026-11-14-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-14T12:00:00+01:00",
-   "texto": "🛰️ Sin Einstein, el GPS de tu móvil fallaría unos 10 kilómetros más cada día. Los relojes de los satélites se adelantan 38 millonésimas de segundo al día y hay que corregirlos con la relatividad. La física más rara del siglo XX, trabajando para que encuentres el bar 📍 Reto: ¿cuántas veces has abierto el mapa esta semana? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#gps",
-    "#einstein",
-    "#relatividad",
-    "#ciencia",
-    "#tecnologia",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: sin Einstein, el GPS fallaría. Los satélites vuelan a 14.000 km/h y a 20.000 km de altura; sus relojes se adelantan 38 microsegundos al día respecto a los de la Tierra. Aviso en rojo: sin corregirlo, el error crecería unos 10 km al día. Una lista explica la causa: la velocidad los atrasa 7 microsegundos, la gravedad más débil los adelanta 45, y con la corrección el móvil acierta con 5-10 metros de margen. Cierra la mascota Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-14-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-14-reel-dato.mp4",
-    "portada": "redes/img/2026-11-14-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-14-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-14T10:30:00+01:00",
-   "texto": "¿Sabías que el primer correo electrónico entre dos ordenadores viajó… a la máquina de al lado? 📧 Fue en 1971 y de ahí viene la @. ¿Cuántos correos sin leer tienes ahora mismo? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#email",
-    "#historiadelainformatica",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo amarillo con una arroba enorme y el texto: el primer correo entre dos ordenadores se envió en 1971 y las dos máquinas estaban una al lado de la otra. Ray Tomlinson eligió la arroba para separar el usuario de la máquina. El mensaje decía algo como QWERTYUIOP.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "@",
-     "texto": "📧 El primer correo entre dos ordenadores se envió en **1971**… y estaban **uno al lado del otro**. Ray Tomlinson eligió la **@** para separar usuario y máquina. ¿El mensaje? Algo como **«QWERTYUIOP»**.",
-     "fuente": "Guinness World Records · First email (1971)"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-14-dato-historia-1.jpg"
-    }
-   ]
   }
  ]
 }

@@ -1,6 +1,227 @@
 {
- "updated": "2026-12-06T06:44:09+00:00",
+ "updated": "2026-12-07T07:01:43+00:00",
  "posts": [
+  {
+   "id": "2026-12-07-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2026-12-07T20:00:00+01:00",
+   "texto": "📲 Microsoft 365 dejará de enviar códigos por SMS y llamadas de voz el 1 de febrero de 2027. Quien solo tenga el teléfono como segundo paso no podrá entrar hasta crear una passkey (llave de acceso) en ese mismo momento. Quedan menos de dos meses y en medio están las Navidades: mejor dejarlo resuelto en diciembre. Los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿En tu empresa se confirma el inicio de sesión con SMS o con la aplicación?",
+   "hashtags": [
+    "#microsoft365",
+    "#ciberseguridad",
+    "#passkey",
+    "#dobleverificacion",
+    "#pymes",
+    "#autonomos",
+    "#soporteinformatico",
+    "#seguridadinformatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/microsoft-365-retira-sms-llamada-doble-verificacion-1-febrero-2027-passkey-obligatoria-que-hacer-pyme",
+   "alt": "Carrusel de Javertix. Portada con el titular «¿Entras en Microsoft 365 con un SMS? Se acaba». Segunda imagen, lo esencial: el 1 de febrero de 2027 se retiran el SMS y la llamada como segundo paso; afecta a cuentas de trabajo con el teléfono como único método; habrá que crear una passkey para entrar; con Microsoft Authenticator o una passkey ya registrados no hay bloqueo. Tercera, qué hacer: pregunta a tu equipo si confirma con SMS o con la aplicación; instala Microsoft Authenticator y crea ahí la passkey; dos métodos por persona; revisa los buzones compartidos. Última: Javertix revisa las cuentas de Microsoft 365 de tu empresa.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Ciberseguridad · Microsoft 365",
+     "titulo": "¿Entras en Microsoft 365\ncon un SMS? Se acaba",
+     "subtitulo": "Desde el 1 de febrero, quien solo tenga el móvil no podrá entrar",
+     "foto": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo esencial",
+     "puntos": [
+      "El **1 de febrero de 2027** se retiran el SMS y la llamada como segundo paso",
+      "Afecta a cuentas de trabajo con el teléfono como **único** método",
+      "Habrá que crear una **passkey** (llave de acceso) para poder entrar",
+      "Con **Microsoft Authenticator** o una passkey ya registrados no hay bloqueo"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer en diciembre",
+     "puntos": [
+      "Pregunta a tu equipo: ¿confirmas con **SMS** o con la aplicación?",
+      "Instala **Microsoft Authenticator** y crea ahí la passkey",
+      "**Dos métodos** por persona, por si el móvil se rompe",
+      "Revisa los buzones compartidos: **facturas@, administración@**…"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Lo dejamos resuelto antes de Navidad?",
+     "subtexto": "Revisamos las cuentas de Microsoft 365 de tu empresa y dejamos a cada persona con un método de acceso seguro.",
+     "cta": "Soporte informático en javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-07-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-07-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-07-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-07-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-07T19:00:00+01:00",
+   "texto": "🚀 Actualiza todos los programas de tu Windows con un solo comando: «winget upgrade --all». Primero, «winget upgrade» a secas te lista lo que tiene versión nueva; con «--all» los instala uno detrás de otro. ¿Hay alguno que no quieres tocar? «winget pin add --id» lo fija y el comando se lo salta. Ojo: Windows y los controladores van aparte, por Windows Update. Guárdalo 📌 Reto: ejecútalo y dinos cuántas actualizaciones tenías pendientes 👇",
+   "hashtags": [
+    "#trucopro",
+    "#winget",
+    "#windows",
+    "#powershell",
+    "#terminal",
+    "#sysadmin",
+    "#informatica",
+    "#devtips",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Una terminal con el título «Actualiza todo el PC con 1 comando» escribe winget upgrade --all. La mascota Jota se despide del botón «Siguiente». Otra terminal ejecuta winget upgrade y lista tres programas con versión nueva. Después, winget upgrade --all los instala uno a uno. Una alerta avisa de que Windows va aparte. Con winget pin add se fija un programa para que no se actualice. Lista final: primero la lista, luego todos y fija lo delicado. Cierra Jota.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-07-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-07-reel-truco.mp4",
+    "portada": "redes/img/2026-12-07-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2026-12-07-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-07T17:30:00+01:00",
+   "texto": "Tip rápido: ¿has copiado algo y has machacado lo anterior? En Windows 10 y 11, pulsa Windows + V: el historial del portapapeles guarda hasta 25 textos e imágenes. La primera vez hay que pulsar «Activar» 📋 ¿Lo conocías? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#tips",
+    "#windows",
+    "#productividad",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿Copiaste otra cosa encima? Windows + V». Tres puntos: guarda los últimos 25 copiados; la primera vez, pulsa Activar; ancla lo que usas a diario.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "📋",
+     "titulo": "¿Copiaste otra cosa encima?\n**Windows + V**",
+     "puntos": [
+      "Guarda los **últimos 25** copiados",
+      "La primera vez, pulsa **Activar**",
+      "**Ancla** lo que usas a diario"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-07-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-07T13:30:00+01:00",
+   "texto": "🕵️ «Abro una ventana de incógnito y ya nadie me ve». Pues no: el modo incógnito solo evita que el historial y las cookies se queden en tu equipo. Tu operadora, tu empresa y las webs que visitas te siguen viendo. En un estudio de la Universidad de Chicago con 460 personas, el 27 % creía que además protege de los virus. Sirve para un ordenador compartido o un regalo sorpresa, y poco más. Reto: ¿para qué lo usas tú? (Respuestas aptas para todos los públicos) 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#modoincognito",
+    "#privacidad",
+    "#navegador",
+    "#ciberseguridad",
+    "#tecnologia",
+    "#consejostech",
+    "#internet",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿Incógnito = anónimo?», con el sello «¿Mito?». La mascota Jota avisa: solo te esconde en casa. Una lista explica qué hace: no guarda historial y borra las cookies al cerrar. Alerta: tu operadora, tu empresa y las webs te siguen viendo. Un contador llega a 460 personas encuestadas por la Universidad de Chicago en 2018 y una barra con suspense revela que el 27 % creía que protege de virus. Lista final: sirve para un PC compartido o un regalo sorpresa, pero no es un antivirus. Cierre: un mito informático cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-07-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-07-reel-mito.mp4",
+    "portada": "redes/img/2026-12-07-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2026-12-07-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-07T10:30:00+01:00",
+   "texto": "🛰️ Los satélites del GPS vuelan a unos 20.200 km de altura y cada uno da dos vueltas a la Tierra al día. Hay al menos 24 en servicio para que tu móvil vea cuatro desde casi cualquier punto del planeta. ¿Cuándo fue la última vez que te orientaste sin el móvil? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#gps",
+    "#satelites",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «20.200 km» y el texto: es la altura a la que vuelan los satélites del GPS; cada uno da dos vueltas a la Tierra al día y hay al menos 24 en servicio: así tu móvil siempre ve cuatro.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "20.200 km",
+     "texto": "🛰️ Es la altura a la que vuelan los **satélites del GPS**. Cada uno da **dos vueltas a la Tierra al día** y hay al menos **24 en servicio**: así tu móvil siempre ve **cuatro**.",
+     "fuente": "GPS.gov (Gobierno de EE. UU.)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-07-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-07T09:00:00+01:00",
+   "texto": "👑 Tu Bluetooth se llama así por un rey vikingo del siglo X que tenía un diente azul. Harald «Diente Azul» unió Dinamarca y Noruega en el año 958; en 1996, un ingeniero propuso su nombre como apodo provisional para la tecnología que iba a unir ordenadores y móviles. Los nombres «serios» fallaron y el apodo se quedó. Hasta el logotipo son sus iniciales en runas. Reto: ¿cuántos aparatos tienes conectados por Bluetooth ahora mismo? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#bluetooth",
+    "#vikingos",
+    "#historiadelatecnologia",
+    "#tecnologia",
+    "#sabiasque",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «Tu Bluetooth es un rey vikingo». La mascota Jota añade que tenía un diente azul. Un contador llega al año 958, cuando Harald «Diente Azul» unió Dinamarca y Noruega. Una escena sitúa 1996: tres empresas querían unir ordenadores y móviles sin cables y un ingeniero propuso el nombre del rey como nombre provisional. Una alerta cuenta que el apodo se quedó. Última escena: el logotipo son sus iniciales, H y B, en runas. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-07-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-07-reel-dato.mp4",
+    "portada": "redes/img/2026-12-07-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-06-pregunta",
    "tipo": "tip",
@@ -3801,91 +4022,6 @@
    "video": {
     "src": "redes/img/2026-11-16-reel-dato.mp4",
     "portada": "redes/img/2026-11-16-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-15-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-15T19:30:00+01:00",
-   "texto": "Pregunta de la semana: ¿qué herramienta no cambiarías por nada en tu trabajo? 🧰 Respóndenos por privado 👇",
-   "hashtags": [
-    "#preguntadelasemana",
-    "#productividad",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la etiqueta Pregunta de la semana y el texto: ¿Qué herramienta no cambiarías por nada en tu trabajo? Una app, un atajo, un programa de toda la vida. Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta de la semana 💬",
-     "titulo": "¿Qué **herramienta** no cambiarías por nada en tu trabajo? 🧰",
-     "texto": "Una app, un atajo, un programa de toda la vida… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-15-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-15-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-15T18:30:00+01:00",
-   "texto": "🐍 «ModuleNotFoundError» justo después de instalar el módulo. No estás loco: lo has instalado en otro Python. Tienes varios en el equipo y pip apuntaba a uno distinto del que ejecuta tu programa. Se arregla con «python -m pip install» y, mejor aún, con un entorno virtual por proyecto. Guárdalo para la próxima 📌 Reto: ¿cuántos Python tienes instalados ahora mismo? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#python",
-    "#programacion",
-    "#desarrolladores",
-    "#pip",
-    "#aprendeaprogramar",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre el error de Python ModuleNotFoundError. Una terminal instala requests con pip y, al ejecutar el programa, Python dice que el módulo no existe. La causa: pip pertenece a otra versión de Python. Solución: instalar con python -m pip install, no usar sudo pip y crear un entorno virtual por proyecto con python -m venv.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-15-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-15-reel-error.mp4",
-    "portada": "redes/img/2026-11-15-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-11-15-reel-noticias",
-   "tipo": "noticia",
-   "formato": "reel",
-   "publicar": "2026-11-15T12:00:00+01:00",
-   "texto": "📰 Cuatro noticias de esta semana que tocan a cualquier negocio, en 30 segundos: el abono que puedes reclamar por la caída de Microsoft 365 (hasta el 31 de diciembre), la impresora que puede dejar de enviar escaneos por correo, el nuevo cálculo de las bajas médicas desde el 1 de diciembre y los 200 millones anunciados para el Kit Digital, que todavía no se pueden pedir. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Cuál te afecta a ti? 👇",
-   "hashtags": [
-    "#noticiasdelasemana",
-    "#pymes",
-    "#autonomos",
-    "#microsoft365",
-    "#kitdigital",
-    "#nominas",
-    "#informatica",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog",
-   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes: Microsoft 365 estuvo cerca de 24 horas con el correo degradado y el abono hay que pedirlo antes del 31 de diciembre; a finales de diciembre las impresoras que envían escaneos con una cuenta de Microsoft 365 pueden dejar de hacerlo; desde el 1 de diciembre las bajas médicas se calculan con la nómina de dos meses antes; y el Gobierno anuncia 200 millones más para Kit Digital y Kit Consulting, aún sin convocatoria. Cierre: todas en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-15-reel-noticias.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-15-reel-noticias.mp4",
-    "portada": "redes/img/2026-11-15-reel-noticias.jpg"
    }
   }
  ]

@@ -154,9 +154,8 @@
    "nombre": "Cesta",
    "paquete": "app.javertix.cesta",
    "apk": "Cesta.apk",
-   "activa": false,
+   "activa": true,
    "estado": "revision",
-   "nota": "Pendiente de una cuenta de demo iniciada en el emulador (la app pide correo y código).",
    "resumen": "Lista de la compra compartida: añadir varios productos de golpe, avisos al momento, modo súper con orden de pasillos, despensa, gastos del mes, varias listas e invitar con código o QR.",
    "publico": "Pisos compartidos, parejas, familias.",
    "cta": {
@@ -172,7 +171,27 @@
     "#javertix"
    ],
    "web": "https://javertix.site/proyectos/cesta",
-   "angulos": []
+   "angulos": [
+    {
+     "id": "lista",
+     "flujo": "cesta/lista.yaml",
+     "segundos": 150,
+     "idea": "La lista de la compra compartida: se escriben varios productos de golpe y cada uno va solo a su categoría; en el súper, modo súper y se van tachando.",
+     "pasos": {
+      "abrir": "portada con las listas",
+      "nueva": "nueva lista",
+      "nombre": "nombre de la lista",
+      "crear": "crea la lista",
+      "anadir": "escribe varios productos de golpe",
+      "anadido": "los productos aparecen ordenados por categoría",
+      "anadido2": "segunda tanda de productos",
+      "super": "modo súper: letra grande y por pasillos",
+      "marcar": "tacha un producto al echarlo al carro",
+      "marcado": "quedan menos por comprar"
+     }
+    }
+   ],
+   "nota": "Usa la cuenta de pruebas que ya está iniciada en el emulador (no se borran los datos de la app al grabar)."
   },
   {
    "id": "codice",

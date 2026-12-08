@@ -237,7 +237,7 @@ def resolver_pantallas(escenas, raiz=None):
         if v.get("tipo") != "pantalla" or not v.get("grabacion"):
             continue
         g = AQUI / "apps" / "grabaciones" / v["grabacion"]
-        meta = json.loads(g.with_suffix(".json").read_text(encoding="utf-8"))
+        meta = json.loads(g.with_suffix(".json").read_text(encoding="utf-8-sig"))
         pasos = {p["paso"]: p for p in meta.get("pasos", [])}
         v["clip"] = str(g.with_suffix(".mp4"))
         dur = x["b"] - x["a"]

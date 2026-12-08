@@ -29,7 +29,7 @@ def cargar():
 def disponibles():
     out = {}
     for f in sorted(GRAB.glob("*.json")):
-        m = json.loads(f.read_text(encoding="utf-8"))
+        m = json.loads(f.read_text(encoding="utf-8-sig"))
         if f.with_suffix(".mp4").exists():
             out.setdefault((m["app"], m["angulo"]), []).append(m)
     return out
@@ -62,7 +62,7 @@ def elegir(hoy=None):
 
 def usada(gid):
     apps, hist = cargar()
-    m = json.loads((GRAB / f"{gid}.json").read_text(encoding="utf-8"))
+    m = json.loads((GRAB / f"{gid}.json").read_text(encoding="utf-8-sig"))
     hist.append({"fecha": dt.date.today().isoformat(), "app": m["app"], "angulo": m["angulo"], "grabacion": gid})
     HIST.write_text(json.dumps(hist[-400:], ensure_ascii=False, indent=1), encoding="utf-8")
     for ext in (".mp4", ".json"):
@@ -72,7 +72,7 @@ def usada(gid):
 def limpiar():
     corte = dt.datetime.now() - dt.timedelta(days=21)
     for f in GRAB.glob("*.json"):
-        m = json.loads(f.read_text(encoding="utf-8"))
+        m = json.loads(f.read_text(encoding="utf-8-sig"))
         if dt.datetime.fromisoformat(m["fecha"][:19]) < corte:
             f.unlink(); f.with_suffix(".mp4").unlink(missing_ok=True)
 

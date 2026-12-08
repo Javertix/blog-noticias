@@ -252,11 +252,11 @@ def check_guion(g):
             if len(str(v.get("unidad", ""))) > 6:
                 errs.append(f"escena {i}: unidad de máx. 6 caracteres")
         if tipo == "pantalla":
-            g = AQUI / "apps" / "grabaciones" / str(v.get("grabacion", ""))
-            if not v.get("grabacion") or not g.with_suffix(".mp4").exists() or not g.with_suffix(".json").exists():
+            gr = AQUI / "apps" / "grabaciones" / str(v.get("grabacion", ""))
+            if not v.get("grabacion") or not gr.with_suffix(".mp4").exists() or not gr.with_suffix(".json").exists():
                 errs.append(f"escena {i}: pantalla necesita 'grabacion' (id de una grabación de apps/grabaciones)")
             else:
-                pasos = {x["paso"] for x in json.loads(g.with_suffix(".json").read_text(encoding="utf-8")).get("pasos", [])}
+                pasos = {x["paso"] for x in json.loads(gr.with_suffix(".json").read_text(encoding="utf-8-sig")).get("pasos", [])}
                 for k in ("paso", "hasta"):
                     if v.get(k) and v[k] not in pasos:
                         errs.append(f"escena {i}: la grabación no tiene el paso {v[k]!r} (hay: {', '.join(sorted(pasos))})")

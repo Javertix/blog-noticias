@@ -40,10 +40,29 @@
       "creado": "pantalla de gestionar con los enlaces",
       "enlaces": "baja por la lista de enlaces y parejas"
      }
+    },
+    {
+     "id": "destape",
+     "flujo": "chistera/destape.yaml",
+     "segundos": 160,
+     "idea": "El momento del sorteo: nadie ve el reparto, ni el organizador. Se destapa la chistera y sale a quién le regalas, con confeti.",
+     "pasos": {
+      "abrir": "portada",
+      "nuevo": "nuevo sorteo",
+      "nombre": "nombre",
+      "estilo": "estilo",
+      "presupuesto": "presupuesto",
+      "gente": "apunta a la gente",
+      "crear": "crea el sorteo",
+      "creado": "gestionar",
+      "sortear": "pulsa hacer el sorteo",
+      "confirmar": "confirma ¡Sortear!",
+      "hecho": "¡sorteo hecho!",
+      "ver": "ver a quién me toca",
+      "destapar": "toca la chistera",
+      "revelado": "sale el nombre de a quién le regalas"
+     }
     }
-   ],
-   "angulos_en_pruebas": [
-    "destape"
    ]
   },
   {

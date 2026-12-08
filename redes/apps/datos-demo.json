@@ -8,11 +8,16 @@
   {"id": "a0e6338d-4eb4-46ee-ac9e-b0a886924ed7", "nombre": "Amigo invisible familia", "creado": "2026-12-08T01:10:59Z"},
   {"id": "79b41f7b-00f6-4c5f-8cd7-ddb35754c7b2", "nombre": "Cena de Navidad", "creado": "2026-12-08T01:25:07Z"},
   {"id": "9a2eb289-8d6f-4020-bc56-1d8018ad845c", "nombre": "Amigo invisible del gym", "creado": "2026-12-08T01:28:38Z"},
-  {"id": "c153d036-eaa1-47af-9ebf-1d0cc468bdff", "nombre": "Navidad con los primos", "creado": "2026-12-08T01:30:29Z"}
+  {"id": "c153d036-eaa1-47af-9ebf-1d0cc468bdff", "nombre": "Navidad con los primos", "creado": "2026-12-08T01:30:29Z"},
+  {"id": "0697c2a5-4ab0-4d12-b36b-28b116403647", "nombre": "Navidad con los primos", "creado": "2026-12-08T02:25:09Z"}
  ],
  "cuadrilla": [
-  {"id": "d6c765c8-787c-4381-957c-e666276bf0b3", "nombre": "Escapada rural", "creado": "2026-12-08T01:13:37Z"}
+  {"id": "d6c765c8-787c-4381-957c-e666276bf0b3", "nombre": "Escapada rural", "creado": "2026-12-08T01:13:37Z"},
+  {"id": "5d13d447-f34f-431d-914b-f33bf1388e9b", "nombre": "Viaje a Lisboa", "creado": "2026-12-08T02:27:32Z"},
+  {"id": "8a175fc1-773a-458a-9b12-6f6568a2420e", "nombre": "Viaje a Asturias", "creado": "2026-12-08T02:35:32Z"}
  ],
- "cesta": [],
+ "cesta": [
+  {"id": "7cda7557-6f59-41d9-aebc-dd3551a27e92", "nombre": "Barbacoa del sabado", "creado": "2026-12-08T02:30:58Z"}
+ ],
  "consulta": "select 'chistera' app, e.id::text, e.nombre, e.creado from ch_eventos e where e.creado >= '2026-12-08' and e.nombre = any(:sorteos) and not exists (select 1 from ch_participantes p where p.evento = e.id and p.nombre <> all(:nombres)) union all select 'cuadrilla', g.id::text, g.nombre, g.creado from grupos g where g.creado >= '2026-12-08' and g.nombre = any(:grupos) and not exists (select 1 from miembros m where m.grupo_id = g.id and not m.es_bote and m.nombre <> all(:nombres)) union all select 'cesta', l.id::text, l.nombre, l.creado from ce_listas l where l.creado >= '2026-12-08' and l.nombre = any(:listas)"
 }

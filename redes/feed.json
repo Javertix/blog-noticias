@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-08T07:10:40+00:00",
+ "updated": "2026-12-08T11:56:50+00:00",
  "posts": [
+  {
+   "id": "2026-12-08-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-08T21:00:00+01:00",
+   "texto": "¿En vuestro amigo invisible siempre hay alguien que ve los papelitos? 🙈 Con Chistera el sorteo lo hace el servidor y nadie ve el reparto, ni siquiera quien organiza. Cada persona recibe su enlace secreto, sin cuentas ni contraseñas. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Y en tu casa, quién es el que siempre se entera? 👀 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android: se crea el sorteo «Navidad con los primos» con estilo, presupuesto de treinta euros y siete personas, y aparece la lista de enlaces secretos para cada una.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-08-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-08-app-chistera.mp4",
+    "portada": "redes/img/2026-12-08-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-08-reel-datazo",
    "tipo": "dato",
@@ -3925,63 +3951,6 @@
    "video": {
     "src": "redes/img/2026-11-17-reel-pyme.mp4",
     "portada": "redes/img/2026-11-17-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-11-17-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-17T10:30:00+01:00",
-   "texto": "🔎 ¿Sabías de dónde viene el nombre de Google? De «gúgol», el número 1 seguido de 100 ceros. Y antes se llamaba BackRub 😅 ¿Lo sabías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#internet",
-    "#javertix"
-   ],
-   "alt": "Historia con fondo amarillo. Dato curioso con la cifra 100: son los ceros del gúgol, el número que dio nombre a Google, un 1 seguido de 100 ceros. Antes, el buscador se llamaba BackRub. Fuente: Google, Our story.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "100",
-     "texto": "🔎 Son los **ceros** del **gúgol**, el número que dio nombre a **Google**: un 1 seguido de 100 ceros. Antes, el buscador se llamaba **BackRub**.",
-     "fuente": "Google · Our story"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-17-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-17-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-17T09:00:00+01:00",
-   "texto": "📞 La primera llamada con un móvil de la historia fue… a la competencia, para presumir. Fue el 3 de abril de 1973 en Nueva York, con un prototipo de más de un kilo que tardaba 10 horas en cargarse para hablar 35 minutos. A las tiendas llegó diez años después, por casi 4.000 dólares. Reto: ¿cuál fue tu primer móvil? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#historiadelatecnologia",
-    "#moviles",
-    "#telefonia",
-    "#tecnologia",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: ¿a quién llamó el primer móvil de la historia? A la competencia, para presumir. Nueva York, 3 de abril de 1973: un ingeniero llama a su rival con un prototipo que pesaba 1,1 kg, tardaba 10 horas en cargarse y daba para 35 minutos de conversación. Llegó a las tiendas en 1983 por 3.995 dólares. La mascota Jota bromea con que hoy nos quejamos si la batería no llega a la noche.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-17-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-17-reel-dato.mp4",
-    "portada": "redes/img/2026-11-17-reel-dato.jpg"
    }
   }
  ]

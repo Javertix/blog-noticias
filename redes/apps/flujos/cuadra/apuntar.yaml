@@ -29,6 +29,7 @@ appId: app.javertix.cuadra
 - tapOn: "Importe"
 - inputText: ${output.nomina}
 - tapOn: "Ej: pan, gasolina, cromos…"
+- waitForAnimationToEnd
 - inputText: "Nomina"
 - tapOn: "Guardar"
 - waitForAnimationToEnd:
@@ -39,6 +40,7 @@ appId: app.javertix.cuadra
 - tapOn: "Importe"
 - inputText: ${output.super}
 - tapOn: "Ej: pan, gasolina, cromos…"
+- waitForAnimationToEnd
 - inputText: "Supermercado"
 - tapOn: "Guardar"
 - waitForAnimationToEnd:
@@ -49,6 +51,7 @@ appId: app.javertix.cuadra
 - tapOn: "Importe"
 - inputText: ${output.gasolina}
 - tapOn: "Ej: pan, gasolina, cromos…"
+- waitForAnimationToEnd
 - inputText: "Gasolina"
 - tapOn: "Guardar"
 - waitForAnimationToEnd:
@@ -59,6 +62,7 @@ appId: app.javertix.cuadra
 - tapOn: "Importe"
 - inputText: ${output.ocio}
 - tapOn: "Ej: pan, gasolina, cromos…"
+- waitForAnimationToEnd
 - inputText: ${output.ocioc}
 - tapOn: "Guardar"
 - waitForAnimationToEnd:

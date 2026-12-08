@@ -45,7 +45,10 @@ appId: app.javertix.cuadrilla
     text: "Añadir gasto"
     label: gasto
 - tapOn: "Importe"
+- waitForAnimationToEnd
 - inputText: ${output.importe}
+- tapOn: "Cena, gasolina, súper…"
+- waitForAnimationToEnd
 - tapOn: "Cena, gasolina, súper…"
 - inputText: ${output.gasto}
 - scrollUntilVisible:
@@ -60,7 +63,10 @@ appId: app.javertix.cuadrilla
     text: "Añadir gasto"
     label: gasto2
 - tapOn: "Importe"
+- waitForAnimationToEnd
 - inputText: ${output.importe2}
+- tapOn: "Cena, gasolina, súper…"
+- waitForAnimationToEnd
 - tapOn: "Cena, gasolina, súper…"
 - inputText: ${output.gasto2}
 - scrollUntilVisible:

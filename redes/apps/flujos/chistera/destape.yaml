@@ -40,9 +40,6 @@ appId: app.javertix.chistera
 - inputText: ${output.gente}
 - pressKey: Enter
 - waitForAnimationToEnd
-- scrollUntilVisible:
-    element: "Crear sorteo.*personas"
-    direction: DOWN
 - tapOn:
     text: "Crear sorteo.*personas"
     label: crear

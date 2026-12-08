@@ -1,75 +1,223 @@
 {
  "apps": [
   {
-   "id": "chistera", "nombre": "Chistera", "paquete": "app.javertix.chistera", "apk": "Chistera-completo.apk",
-   "activa": true, "estado": "pruebas", "prioridad_hasta": "2026-12-24",
+   "id": "chistera",
+   "nombre": "Chistera",
+   "paquete": "app.javertix.chistera",
+   "apk": "Chistera-completo.apk",
+   "activa": true,
+   "estado": "pruebas",
+   "prioridad_hasta": "2026-12-24",
    "resumen": "Amigo invisible para Android y web: el sorteo lo hace el servidor y nadie lo ve, ni quien organiza. Enlace secreto por persona (sin cuentas), listas de deseos, chat anónimo, parejas que no se tocan y gran revelación.",
    "publico": "Grupos de amigos, familias, oficinas que organizan el amigo invisible (Navidad, Reyes).",
-   "cta": {"voz": "Está en pruebas. Comenta quiero y te mandamos el enlace.", "boton": "COMENTA «QUIERO»", "texto_post": "Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla."},
-   "hashtags": ["#amigoinvisible", "#navidad", "#app", "#android", "#javertix"],
+   "cta": {
+    "voz": "Está en pruebas. Comenta quiero y te mandamos el enlace.",
+    "boton": "COMENTA «QUIERO»",
+    "texto_post": "Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla."
+   },
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
    "web": "https://javertix.site/proyectos/chistera",
    "angulos": [
-    {"id": "crear-sorteo", "flujo": "chistera/crear-sorteo.yaml", "segundos": 120,
+    {
+     "id": "crear-sorteo",
+     "flujo": "chistera/crear-sorteo.yaml",
+     "segundos": 120,
      "idea": "Montar el amigo invisible en dos minutos: nombre, estilo, presupuesto y la gente. Al crear, cada uno tiene su enlace secreto.",
-     "pasos": {"abrir": "portada de la app", "nuevo": "formulario de nuevo sorteo", "nombre": "escribe el nombre del sorteo", "estilo": "elige el estilo de colores", "presupuesto": "elige el presupuesto", "gente": "apunta su nombre y el de los demás", "crear": "pulsa crear", "creado": "pantalla de gestionar con los enlaces", "enlaces": "baja por la lista de enlaces y parejas"}},
-    {"id": "destape", "flujo": "chistera/destape.yaml", "segundos": 150,
+     "pasos": {
+      "abrir": "portada de la app",
+      "nuevo": "formulario de nuevo sorteo",
+      "nombre": "escribe el nombre del sorteo",
+      "estilo": "elige el estilo de colores",
+      "presupuesto": "elige el presupuesto",
+      "gente": "apunta su nombre y el de los demás",
+      "crear": "pulsa crear",
+      "creado": "pantalla de gestionar con los enlaces",
+      "enlaces": "baja por la lista de enlaces y parejas"
+     }
+    },
+    {
+     "id": "destape",
+     "flujo": "chistera/destape.yaml",
+     "segundos": 150,
      "idea": "El momento del sorteo: nadie ve el reparto, ni el organizador. Se destapa la chistera y sale a quién le regalas, con confeti.",
-     "pasos": {"abrir": "portada", "nuevo": "nuevo sorteo", "nombre": "nombre", "estilo": "estilo", "presupuesto": "presupuesto", "gente": "apunta a la gente", "crear": "crea el sorteo", "creado": "gestionar", "sortear": "pulsa hacer el sorteo", "hecho": "¡sorteo hecho!", "ver": "ver a quién me toca", "destapar": "toca la chistera", "revelado": "sale el nombre con confeti"}}
+     "pasos": {
+      "abrir": "portada",
+      "nuevo": "nuevo sorteo",
+      "nombre": "nombre",
+      "estilo": "estilo",
+      "presupuesto": "presupuesto",
+      "gente": "apunta a la gente",
+      "crear": "crea el sorteo",
+      "creado": "gestionar",
+      "sortear": "pulsa hacer el sorteo",
+      "hecho": "¡sorteo hecho!",
+      "ver": "ver a quién me toca",
+      "destapar": "toca la chistera",
+      "revelado": "sale el nombre con confeti"
+     }
+    }
    ]
   },
   {
-   "id": "cuadrilla", "nombre": "Cuadrilla", "paquete": "app.javertix.cuadrilla", "apk": "",
-   "activa": true, "estado": "pruebas",
+   "id": "cuadrilla",
+   "nombre": "Cuadrilla",
+   "paquete": "app.javertix.cuadrilla",
+   "apk": "",
+   "activa": true,
+   "estado": "pruebas",
    "resumen": "Gastos en grupo (viajes, piso, cenas): repartos a partes iguales, por partes, porcentajes o importes; saldos y cómo saldar con el mínimo de pagos; funciona sin conexión; asistente con IA; bote común y gastos fijos.",
    "publico": "Amigos que viajan juntos, compañeros de piso, parejas.",
-   "cta": {"voz": "Está en pruebas. Comenta quiero y te mandamos el enlace.", "boton": "COMENTA «QUIERO»", "texto_post": "Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla."},
-   "hashtags": ["#viajes", "#gastoscompartidos", "#app", "#android", "#javertix"],
+   "cta": {
+    "voz": "Está en pruebas. Comenta quiero y te mandamos el enlace.",
+    "boton": "COMENTA «QUIERO»",
+    "texto_post": "Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla."
+   },
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
    "web": "https://javertix.site/proyectos/cuadrilla",
    "angulos": [
-    {"id": "viaje", "flujo": "cuadrilla/viaje.yaml", "segundos": 160,
+    {
+     "id": "viaje",
+     "flujo": "cuadrilla/viaje.yaml",
+     "segundos": 160,
      "idea": "Volvéis del viaje y nadie sabe quién debe a quién: se crea el grupo, se apuntan los gastos y Cuadrilla dice cómo saldarlo con el mínimo de pagos.",
-     "pasos": {"abrir": "portada", "bienvenida": "pone su nombre, sin cuenta", "nuevo": "nuevo grupo", "nombre": "nombre del viaje", "gente": "apunta a los amigos", "crear": "crea el grupo", "gasto": "añade un gasto: importe y concepto", "guardado": "gasto guardado y saldo", "gasto2": "segundo gasto", "saldos": "saldos y cómo saldar", "estadisticas": "quién ha puesto qué"}}
+     "pasos": {
+      "abrir": "portada",
+      "bienvenida": "pone su nombre, sin cuenta",
+      "nuevo": "nuevo grupo",
+      "nombre": "nombre del viaje",
+      "gente": "apunta a los amigos",
+      "crear": "crea el grupo",
+      "gasto": "añade un gasto: importe y concepto",
+      "guardado": "gasto guardado y saldo",
+      "gasto2": "segundo gasto",
+      "saldos": "saldos y cómo saldar",
+      "estadisticas": "quién ha puesto qué"
+     }
+    }
    ]
   },
   {
-   "id": "cuadra", "nombre": "Cuadra", "paquete": "app.javertix.cuadra", "apk": "",
-   "activa": true, "estado": "pruebas",
+   "id": "cuadra",
+   "nombre": "Cuadra",
+   "paquete": "app.javertix.cuadra",
+   "apk": "",
+   "activa": false,
+   "estado": "pruebas",
    "resumen": "Finanzas personales para Android: apuntar gastos en segundos (a mano, foto del ticket o voz con el asistente), cuentas, pagos recurrentes, presupuestos y estadísticas. Los datos se quedan en el móvil.",
    "publico": "Gente que quiere saber en qué se le va el dinero sin complicarse.",
-   "cta": {"voz": "Está en pruebas. Comenta quiero y te mandamos el enlace.", "boton": "COMENTA «QUIERO»", "texto_post": "Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla."},
-   "hashtags": ["#finanzaspersonales", "#ahorro", "#app", "#android", "#javertix"],
+   "cta": {
+    "voz": "Está en pruebas. Comenta quiero y te mandamos el enlace.",
+    "boton": "COMENTA «QUIERO»",
+    "texto_post": "Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla."
+   },
+   "hashtags": [
+    "#finanzaspersonales",
+    "#ahorro",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
    "web": "https://javertix.site/proyectos/cuadra",
    "angulos": [
-    {"id": "apuntar", "flujo": "cuadra/apuntar.yaml", "segundos": 150,
+    {
+     "id": "apuntar",
+     "flujo": "cuadra/apuntar.yaml",
+     "segundos": 150,
      "idea": "¿En qué se te va el sueldo? Apuntas la nómina y los gastos en segundos y ves al momento cuánto te queda.",
-     "pasos": {"abrir": "portada", "ingreso": "apunta la nómina", "gasto1": "apunta el súper", "gasto2": "apunta la gasolina", "gasto3": "apunta un gasto de ocio", "inicio": "pantalla de inicio con el saldo y los movimientos"}}
-   ]
+     "pasos": {
+      "abrir": "portada",
+      "ingreso": "apunta la nómina",
+      "gasto1": "apunta el súper",
+      "gasto2": "apunta la gasolina",
+      "gasto3": "apunta un gasto de ocio",
+      "inicio": "pantalla de inicio con el saldo y los movimientos"
+     }
+    }
+   ],
+   "nota": "En el emulador se queda en la pantalla de carga (React Native se reinicia en bucle). Revisar la versión de Play o probar con un APK completo."
   },
   {
-   "id": "cesta", "nombre": "Cesta", "paquete": "app.javertix.cesta", "apk": "Cesta.apk",
-   "activa": false, "estado": "revision", "nota": "Pendiente de una cuenta de demo iniciada en el emulador (la app pide correo y código).",
+   "id": "cesta",
+   "nombre": "Cesta",
+   "paquete": "app.javertix.cesta",
+   "apk": "Cesta.apk",
+   "activa": false,
+   "estado": "revision",
+   "nota": "Pendiente de una cuenta de demo iniciada en el emulador (la app pide correo y código).",
    "resumen": "Lista de la compra compartida: añadir varios productos de golpe, avisos al momento, modo súper con orden de pasillos, despensa, gastos del mes, varias listas e invitar con código o QR.",
    "publico": "Pisos compartidos, parejas, familias.",
-   "cta": {"voz": "Muy pronto en Google Play. Dale a seguir para no perdértela.", "boton": "DALE A SEGUIR", "texto_post": "Muy pronto en Google Play."},
-   "hashtags": ["#listadelacompra", "#pisocompartido", "#app", "#android", "#javertix"],
+   "cta": {
+    "voz": "Muy pronto en Google Play. Dale a seguir para no perdértela.",
+    "boton": "DALE A SEGUIR",
+    "texto_post": "Muy pronto en Google Play."
+   },
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
    "web": "https://javertix.site/proyectos/cesta",
    "angulos": []
   },
   {
-   "id": "codice", "nombre": "Códice", "paquete": "app.javertix.codice", "apk": "",
-   "activa": false, "estado": "produccion", "nota": "Falta el recorrido de grabación.",
+   "id": "codice",
+   "nombre": "Códice",
+   "paquete": "app.javertix.codice",
+   "apk": "",
+   "activa": false,
+   "estado": "produccion",
+   "nota": "Falta el recorrido de grabación.",
    "resumen": "Agenda y tareas para Android.",
-   "cta": {"voz": "Ya está en Google Play. Búscala como Códice.", "boton": "BÚSCALA EN PLAY", "texto_post": "Ya disponible en Google Play."},
-   "hashtags": ["#productividad", "#agenda", "#app", "#android", "#javertix"],
+   "cta": {
+    "voz": "Ya está en Google Play. Búscala como Códice.",
+    "boton": "BÚSCALA EN PLAY",
+    "texto_post": "Ya disponible en Google Play."
+   },
+   "hashtags": [
+    "#productividad",
+    "#agenda",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
    "web": "https://javertix.site/proyectos/codice",
    "angulos": []
   },
   {
-   "id": "comarca", "nombre": "Comarca", "paquete": "app.javertix.comarca", "apk": "Comarca.apk",
-   "activa": false, "estado": "desarrollo", "nota": "Falta el APK completo.",
+   "id": "comarca",
+   "nombre": "Comarca",
+   "paquete": "app.javertix.comarca",
+   "apk": "Comarca.apk",
+   "activa": false,
+   "estado": "desarrollo",
+   "nota": "En el emulador está la versión de desarrollo (necesita Metro). Falta un APK normal (preview).",
    "resumen": "Pasaporte de pueblos: un mapa de España con los 8.131 municipios que se pinta según los visitas.",
-   "cta": {"voz": "Está en desarrollo. Dale a seguir para enterarte cuando salga.", "boton": "DALE A SEGUIR", "texto_post": "En desarrollo."},
-   "hashtags": ["#pueblos", "#viajar", "#espana", "#app", "#javertix"],
+   "cta": {
+    "voz": "Está en desarrollo. Dale a seguir para enterarte cuando salga.",
+    "boton": "DALE A SEGUIR",
+    "texto_post": "En desarrollo."
+   },
+   "hashtags": [
+    "#pueblos",
+    "#viajar",
+    "#espana",
+    "#app",
+    "#javertix"
+   ],
    "web": "https://javertix.site/proyectos/comarca",
    "angulos": []
   }

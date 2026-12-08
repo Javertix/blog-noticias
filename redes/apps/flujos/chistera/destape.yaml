@@ -40,6 +40,7 @@ appId: app.javertix.chistera
 - inputText: ${output.gente}
 - pressKey: Enter
 - waitForAnimationToEnd
+- hideKeyboard
 - tapOn:
     text: "Crear sorteo.*personas"
     label: crear

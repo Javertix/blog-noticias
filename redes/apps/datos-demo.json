@@ -1,0 +1,18 @@
+{
+ "nota": "Datos de prueba que crean las grabaciones del emulador en Supabase (proyecto gcgqknbabvesdloxswda). NO se borran solos: cuando Javi lo pida, se borran estos ids (y sus participantes, asignaciones, deseos, mensajes, miembros, gastos… en cascada). La tarea diaria de apps añade aquí los nuevos con la consulta de abajo.",
+ "como_reconocerlos": "Chistera (ch_eventos): nombre de la lista de sorteos de flujos/_datos.js y todos sus participantes de la lista NOMBRES (más 'Javi' en las dos primeras pruebas). Cuadrilla (grupos): nombre de la lista de grupos de _datos.js y miembros de NOMBRES. Cesta (ce_listas): nombre de la lista de listas de _datos.js creada por la cuenta de pruebas del emulador. Solo desde el 2026-12-08.",
+ "chistera": [
+  {"id": "0193efcd-2c45-4a30-ac38-4b2336b6892a", "nombre": "Amigo invisible de la ofi", "creado": "2026-12-08T00:29:40Z"},
+  {"id": "dce41ee5-87d4-440d-86e1-42674ec49cb3", "nombre": "Amigo invisible de la ofi", "creado": "2026-12-08T00:32:58Z"},
+  {"id": "a7b83ee7-d007-492b-b71c-695347811ecd", "nombre": "Amigo invisible familia", "creado": "2026-12-08T01:00:53Z"},
+  {"id": "a0e6338d-4eb4-46ee-ac9e-b0a886924ed7", "nombre": "Amigo invisible familia", "creado": "2026-12-08T01:10:59Z"},
+  {"id": "79b41f7b-00f6-4c5f-8cd7-ddb35754c7b2", "nombre": "Cena de Navidad", "creado": "2026-12-08T01:25:07Z"},
+  {"id": "9a2eb289-8d6f-4020-bc56-1d8018ad845c", "nombre": "Amigo invisible del gym", "creado": "2026-12-08T01:28:38Z"},
+  {"id": "c153d036-eaa1-47af-9ebf-1d0cc468bdff", "nombre": "Navidad con los primos", "creado": "2026-12-08T01:30:29Z"}
+ ],
+ "cuadrilla": [
+  {"id": "d6c765c8-787c-4381-957c-e666276bf0b3", "nombre": "Escapada rural", "creado": "2026-12-08T01:13:37Z"}
+ ],
+ "cesta": [],
+ "consulta": "select 'chistera' app, e.id::text, e.nombre, e.creado from ch_eventos e where e.creado >= '2026-12-08' and e.nombre = any(:sorteos) and not exists (select 1 from ch_participantes p where p.evento = e.id and p.nombre <> all(:nombres)) union all select 'cuadrilla', g.id::text, g.nombre, g.creado from grupos g where g.creado >= '2026-12-08' and g.nombre = any(:grupos) and not exists (select 1 from miembros m where m.grupo_id = g.id and not m.es_bote and m.nombre <> all(:nombres)) union all select 'cesta', l.id::text, l.nombre, l.creado from ce_listas l where l.creado >= '2026-12-08' and l.nombre = any(:listas)"
+}

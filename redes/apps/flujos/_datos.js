@@ -25,3 +25,12 @@ output.super = String(uno([42, 55, 63, 71, 86]));
 output.gasolina = String(uno([38, 45, 52, 60]));
 output.ocio = String(uno([18, 24, 31, 36, 45]));
 output.ocioc = uno(['Cine', 'Cena con amigos', 'Concierto', 'Pizzas', 'Bolos']);
+// Cesta: dos tandas de productos; item1/item2 = dos productos de la primera tanda (para marcarlos en el súper)
+var TANDAS = [['leche', 'pan', '2 kg patatas'], ['huevos', 'tomates', 'aceite'], ['cafe', '6 yogures', 'platanos'],
+  ['arroz', 'pollo', 'cebollas'], ['pasta', 'tomate frito', 'queso rallado'], ['manzanas', 'galletas', 'zumo'],
+  ['detergente', 'papel de cocina', 'lejia'], ['agua', 'cerveza', 'patatas fritas']];
+var t = baraja(TANDAS);
+output.compra = t[0].join(', ');
+output.compra2 = t[1].join(', ');
+output.item1 = t[0][0].replace(/^[0-9]+ (kg )?/, '');
+output.item2 = t[0][1].replace(/^[0-9]+ (kg )?/, '');

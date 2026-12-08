@@ -32,10 +32,17 @@ appId: app.javertix.cuadrilla
     text: "Persona 2"
     label: gente
 - inputText: ${output.p1}
+- scrollUntilVisible:
+    element: "Persona 3"
+    direction: DOWN
 - tapOn: "Persona 3"
 - inputText: ${output.p2}
+- scrollUntilVisible:
+    element: "Persona 4"
+    direction: DOWN
 - tapOn: "Persona 4"
 - inputText: ${output.p3}
+- hideKeyboard
 - tapOn:
     text: "Crear grupo"
     label: crear
@@ -51,6 +58,7 @@ appId: app.javertix.cuadrilla
 - waitForAnimationToEnd
 - tapOn: "Cena, gasolina, súper…"
 - inputText: ${output.gasto}
+- hideKeyboard
 - scrollUntilVisible:
     element: "Guardar gasto"
     direction: DOWN
@@ -69,6 +77,7 @@ appId: app.javertix.cuadrilla
 - waitForAnimationToEnd
 - tapOn: "Cena, gasolina, súper…"
 - inputText: ${output.gasto2}
+- hideKeyboard
 - scrollUntilVisible:
     element: "Guardar gasto"
     direction: DOWN

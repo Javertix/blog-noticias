@@ -1,0 +1,67 @@
+# Cesta · crear una lista, añadir productos de golpe y marcarlos en el modo súper (cuenta de pruebas, datos aleatorios)
+appId: app.javertix.cesta
+---
+- runScript: ../_datos.js
+- launchApp:
+    permissions:
+      all: allow
+    label: abrir
+- extendedWaitUntil:
+    visible: "Nueva lista"
+    timeout: 30000
+- runFlow:
+    when:
+      visible: "(?i)^(allow|permitir)$"
+    commands:
+      - tapOn: "(?i)^(allow|permitir)$"
+- tapOn:
+    text: "Nueva lista"
+    label: nueva
+- waitForAnimationToEnd
+- inputText:
+    text: ${output.lista}
+    label: nombre
+- hideKeyboard
+- tapOn:
+    text: "Crear la lista"
+    label: crear
+- extendedWaitUntil:
+    visible: "Añade: leche, pan, 2 kg patatas…"
+    timeout: 15000
+- tapOn:
+    text: "Añade: leche, pan, 2 kg patatas…"
+    label: anadir
+- waitForAnimationToEnd
+- inputText: ${output.compra}
+- tapOn: "Añadir"
+- waitForAnimationToEnd:
+    timeout: 3000
+    label: anadido
+- tapOn: "Añade: leche, pan, 2 kg patatas…"
+- waitForAnimationToEnd
+- inputText: ${output.compra2}
+- tapOn:
+    text: "Añadir"
+    label: anadido2
+- waitForAnimationToEnd:
+    timeout: 3000
+- hideKeyboard
+- tapOn:
+    text: "Ir al súper"
+    label: super
+- waitForAnimationToEnd:
+    timeout: 3000
+- runFlow:
+    when:
+      visible: "¿En qué súper estás?"
+    commands:
+      - pressKey: back
+- waitForAnimationToEnd
+- tapOn:
+    text: "(?i).*${output.item1}.*"
+    label: marcar
+- waitForAnimationToEnd
+- tapOn: "(?i).*${output.item2}.*"
+- waitForAnimationToEnd:
+    timeout: 3000
+    label: marcado

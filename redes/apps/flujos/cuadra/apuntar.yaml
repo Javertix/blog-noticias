@@ -1,0 +1,69 @@
+# Cuadra · apuntar la nómina y tres gastos, y ver las estadísticas (datos aleatorios)
+appId: app.javertix.cuadra
+---
+- runScript: ../_datos.js
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+    label: abrir
+- extendedWaitUntil:
+    visible: "(Saltar|Siguiente|Empezar|Saldo total)"
+    timeout: 45000
+- runFlow:
+    when:
+      visible: "Saltar"
+    commands:
+      - tapOn: "Saltar"
+- waitForAnimationToEnd:
+    timeout: 4000
+- runFlow:
+    when:
+      visible: "(?i)^(allow|permitir)$"
+    commands:
+      - tapOn: "(?i)^(allow|permitir)$"
+- tapOn:
+    text: "Añadir gasto a mano"
+    label: ingreso
+- tapOn: "Ingreso"
+- tapOn: "Importe"
+- inputText: ${output.nomina}
+- tapOn: "Ej: pan, gasolina, cromos…"
+- inputText: "Nomina"
+- tapOn: "Guardar"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    text: "Añadir gasto a mano"
+    label: gasto1
+- tapOn: "Importe"
+- inputText: ${output.super}
+- tapOn: "Ej: pan, gasolina, cromos…"
+- inputText: "Supermercado"
+- tapOn: "Guardar"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    text: "Añadir gasto a mano"
+    label: gasto2
+- tapOn: "Importe"
+- inputText: ${output.gasolina}
+- tapOn: "Ej: pan, gasolina, cromos…"
+- inputText: "Gasolina"
+- tapOn: "Guardar"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    text: "Añadir gasto a mano"
+    label: gasto3
+- tapOn: "Importe"
+- inputText: ${output.ocio}
+- tapOn: "Ej: pan, gasolina, cromos…"
+- inputText: ${output.ocioc}
+- tapOn: "Guardar"
+- waitForAnimationToEnd:
+    timeout: 3000
+    label: inicio
+- scroll
+- waitForAnimationToEnd:
+    timeout: 3000

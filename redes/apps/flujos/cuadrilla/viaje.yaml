@@ -1,0 +1,81 @@
+# Cuadrilla · grupo de viaje: crear el grupo, apuntar dos gastos y ver cómo saldar (datos aleatorios)
+appId: app.javertix.cuadrilla
+---
+- runScript: ../_datos.js
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+    label: abrir
+- waitForAnimationToEnd:
+    timeout: 6000
+- tapOn:
+    text: "Tu nombre"
+    label: bienvenida
+- inputText: ${output.yo}
+- tapOn: "Empezar"
+- waitForAnimationToEnd:
+    timeout: 6000
+- runFlow:
+    when:
+      visible: "(?i)^(allow|permitir)$"
+    commands:
+      - tapOn: "(?i)^(allow|permitir)$"
+- tapOn:
+    text: "Nuevo grupo"
+    label: nuevo
+- waitForAnimationToEnd
+- inputText:
+    text: ${output.grupo}
+    label: nombre
+- tapOn:
+    text: "Persona 2"
+    label: gente
+- inputText: ${output.p1}
+- tapOn: "Persona 3"
+- inputText: ${output.p2}
+- tapOn: "Persona 4"
+- inputText: ${output.p3}
+- tapOn:
+    text: "Crear grupo"
+    label: crear
+- waitForAnimationToEnd:
+    timeout: 4000
+- tapOn:
+    text: "Añadir gasto"
+    label: gasto
+- tapOn: "Importe"
+- inputText: ${output.importe}
+- tapOn: "Cena, gasolina, súper…"
+- inputText: ${output.gasto}
+- scrollUntilVisible:
+    element: "Guardar gasto"
+    direction: DOWN
+- tapOn:
+    text: "Guardar gasto"
+    label: guardado
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    text: "Añadir gasto"
+    label: gasto2
+- tapOn: "Importe"
+- inputText: ${output.importe2}
+- tapOn: "Cena, gasolina, súper…"
+- inputText: ${output.gasto2}
+- scrollUntilVisible:
+    element: "Guardar gasto"
+    direction: DOWN
+- tapOn: "Guardar gasto"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    text: "Saldos"
+    label: saldos
+- waitForAnimationToEnd:
+    timeout: 4000
+- tapOn:
+    text: "Estadísticas"
+    label: estadisticas
+- waitForAnimationToEnd:
+    timeout: 4000

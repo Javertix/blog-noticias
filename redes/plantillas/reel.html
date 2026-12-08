@@ -54,6 +54,15 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1E33}
 #etiq{position:absolute;left:50%;top:760px;background:var(--amarillo);color:var(--azul);font:800 96px/1 'Bricolage Grotesque',sans-serif;text-transform:uppercase;
   padding:20px 44px;border-radius:20px;white-space:nowrap;box-shadow:0 14px 0 #c99410,0 24px 40px rgba(0,0,0,.35)}
 .num.txt{font-size:250px}
+/* pantalla de app: la grabación real se superpone después con ffmpeg en el hueco #hueco */
+#movil{position:absolute;left:236px;top:306px;width:608px;height:1292px;border-radius:72px;background:#05080e;z-index:3;opacity:0;
+  box-shadow:0 0 0 6px #2b3b52,0 40px 90px rgba(0,0,0,.55),0 0 120px rgba(92,225,230,.18)}
+#hueco{position:absolute;left:24px;top:24px;width:560px;height:1244px;border-radius:48px;background:#000}
+#ptit{position:absolute;left:40px;right:40px;top:186px;text-align:center;font:800 76px/1 'Bricolage Grotesque',sans-serif;text-transform:uppercase;
+  letter-spacing:-.01em;z-index:4;opacity:0;text-shadow:0 8px 0 rgba(0,0,0,.25)}
+#ptit .d{color:var(--amarillo)}
+#caps.abajo{top:1600px;height:230px}
+#caps.abajo .w{font-size:80px}
 /* subtítulos */
 #caps{position:absolute;left:50px;right:50px;top:1215px;height:260px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:4px 22px;z-index:6}
 #caps .w{display:inline-block;font:800 92px/1.05 'Bricolage Grotesque';text-transform:uppercase;color:#fff;letter-spacing:-.01em;
@@ -76,6 +85,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1E33}
 </style></head><body><div id="lienzo">
 <div id="bg"><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div class="blob" id="b3"></div><div id="rojo"></div><div id="rayos"></div><div id="puntos"></div></div>
 <div id="cam"><div id="stage"></div></div>
+<div id="movil"><div id="hueco"></div></div>
+<div id="ptit"></div>
 <div id="prog"></div>
 <span id="chip"></span>
 <div id="marca"><img src="icono-blanco.png" alt="">JAVERTIX</div>
@@ -94,7 +105,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1E33}
   <rect id="bi" x="30" y="214" width="26" height="56" rx="13" fill="#1f58ad"/><rect id="bd" x="194" y="214" width="26" height="56" rx="13" fill="#1f58ad"/>
 </g></svg>
 <div id="cierre"><svg width="300" height="360" viewBox="0 0 250 300"><use href="#cuerpo"/></svg><h2>JAVERTIX</h2>
-  <p id="cierreTxt"></p><span class="btn">SÍGUENOS</span><div class="web">javertix.site</div></div>
+  <p id="cierreTxt"></p><span class="btn" id="cierreBtn">SÍGUENOS</span><div class="web">javertix.site</div></div>
 <div id="flash"></div>
 </div>
 <script>
@@ -229,13 +240,24 @@ function frame(t) {
       im.style.transform = `scale(${Math.max(0, ki)}) translateY(${Math.sin(t * 2.4 + k) * 14}px) rotate(${Math.sin(t * 1.6 + k) * 6}deg)`; });
     const et = $('etiq'); if (et) { const ke = back((dt - 0.35) / 0.4); et.style.transform = `translateX(-50%) rotate(-3deg) scale(${Math.max(0, i === 0 ? 1 : ke)})`; }
   }
+  // pantalla de app (el vídeo real se pone encima con ffmpeg: aquí, cámara quieta)
+  const pant = v.tipo === 'pantalla';
+  $('movil').style.opacity = pant ? 1 : 0;
+  $('ptit').style.opacity = pant && v.titulo ? 1 : 0;
+  if (pant) {
+    $('cam').style.transform = 'none';
+    if ($('ptit').dataset.i !== String(i)) { $('ptit').dataset.i = i; $('ptit').innerHTML = escH(v.titulo || '') + (v.destacar ? ' <span class="d">' + escH(v.destacar) + '</span>' : ''); }
+  }
+  $('caps').classList.toggle('abajo', pant);
+  $('jota').style.visibility = pant ? 'hidden' : 'visible';
+  $('fuente').style.visibility = pant ? 'hidden' : 'visible';
   conf.forEach(c => { const tt = Math.max(0, dt - 0.8); const x = c.x + c.vx * tt * .5, y = c.y + c.vy * tt + 1500 * tt * tt;
     c.el.style.opacity = dt > 0.8 && tt < 2.2 ? 1 : 0; c.el.style.transform = `translate(${x}px,${y}px) rotate(${c.r + tt * 720}deg)`; });
   // subtítulos palabra a palabra
   const cap = $('caps'); let g = null;
   for (const x of D.grupos) if (t >= x.a - 0.04 && t <= x.b + 0.12) g = x;
   if (g && !cierre) {
-    cap.className = g.voz === 'jota' ? 'jota' : '';
+    cap.classList.toggle('jota', g.voz === 'jota');
     if (cap.dataset.g !== String(g.a)) { cap.dataset.g = g.a; cap.innerHTML = g.ws.map(w => `<span class="w">${w.w.replace(/</g, '&lt;')}</span>`).join(''); }
     [...cap.children].forEach((el, k) => { const w = g.ws[k]; const kk = back((t - w.a + 0.03) / 0.16);
       el.style.opacity = t >= w.a - 0.03 ? 1 : 0; el.style.transform = `scale(${t >= w.a - .03 ? 0.6 + 0.4 * kk : .6}) rotate(${k % 2 ? 1.5 : -1.5}deg)`;
@@ -254,7 +276,7 @@ function frame(t) {
   j.style.opacity = cierre ? 0 : 1;
   // cierre
   const ci = $('cierre');
-  if (cierre) { $('cierreTxt').textContent = v.texto || ''; const k = ease(dt / .3); ci.style.opacity = k; ci.style.transform = `scale(${1.15 - .15 * k})`;
+  if (cierre) { $('cierreTxt').textContent = v.texto || ''; $('cierreBtn').textContent = v.boton || 'SÍGUENOS'; const k = ease(dt / .3); ci.style.opacity = k; ci.style.transform = `scale(${1.15 - .15 * k})`;
     ci.querySelector('.btn').style.transform = `scale(${1 + Math.sin(t * 7) * .05})`; } else ci.style.opacity = 0;
 }
 </script></body></html>

@@ -212,7 +212,7 @@ def textos(p):
     return json.dumps([p.get("texto"), p.get("hashtags"), p.get("diapositivas"), p.get("alt"), p.get("guion")], ensure_ascii=False)
 
 
-VISUALES = {"gancho", "cifra", "barra", "alerta", "lista", "terminal", "escena", "cierre"}
+VISUALES = {"gancho", "cifra", "barra", "alerta", "lista", "terminal", "escena", "pantalla", "cierre"}
 
 
 def check_guion(g):
@@ -251,6 +251,17 @@ def check_guion(g):
                 errs.append(f"escena {i}: 'hasta' tiene que ser un número")
             if len(str(v.get("unidad", ""))) > 6:
                 errs.append(f"escena {i}: unidad de máx. 6 caracteres")
+        if tipo == "pantalla":
+            g = AQUI / "apps" / "grabaciones" / str(v.get("grabacion", ""))
+            if not v.get("grabacion") or not g.with_suffix(".mp4").exists() or not g.with_suffix(".json").exists():
+                errs.append(f"escena {i}: pantalla necesita 'grabacion' (id de una grabación de apps/grabaciones)")
+            else:
+                pasos = {x["paso"] for x in json.loads(g.with_suffix(".json").read_text(encoding="utf-8")).get("pasos", [])}
+                for k in ("paso", "hasta"):
+                    if v.get(k) and v[k] not in pasos:
+                        errs.append(f"escena {i}: la grabación no tiene el paso {v[k]!r} (hay: {', '.join(sorted(pasos))})")
+            if len(str(v.get("titulo", "")) + str(v.get("destacar", ""))) > 26:
+                errs.append(f"escena {i}: en pantalla, titulo + destacar máx. 26 caracteres (va en una línea encima del móvil)")
         if tipo == "lista":
             ps = v.get("puntos") or []
             if not (2 <= len(ps) <= 3) or any(len(str(p.get("t", "") if isinstance(p, dict) else p)) > 22 for p in ps):
@@ -263,7 +274,7 @@ def check_guion(g):
         errs.append("guion: la última escena es el cierre")
     if not (60 <= palabras <= 105):
         errs.append(f"guion: {palabras} palabras; tiene que quedar entre 60 y 105 (unos 18-30 s)")
-    if not g.get("fuente"):
+    if not g.get("fuente") and not any((e.get("visual") or {}).get("tipo") == "pantalla" for e in esc):
         errs.append("guion: falta fuente")
     return errs
 

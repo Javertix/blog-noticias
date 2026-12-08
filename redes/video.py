@@ -21,7 +21,7 @@ Guion (ver README):
     {"voz": "jota", "texto": "Dale a seguir: …", "visual": {"tipo": "cierre", "texto": "Un mito informático cada semana"}}
   ]
 }
-Visuales: gancho, cifra, barra, alerta, lista, terminal, escena, cierre (ver README).
+Visuales: gancho, cifra, barra, alerta, lista, terminal, escena, pantalla (app grabada), cierre (ver README y apps/README.md).
 Voces: "narrador" (Álex, Kokoro em_alex, modelo completo) y "jota" (la mascota, Piper es_ES sharvard).
 Gratuitas y locales: los modelos se descargan de GitHub la primera vez a ~/.cache/javertix-voces.
 Música y efectos se sintetizan aquí mismo (sin derechos de autor).
@@ -225,6 +225,65 @@ def _ritmo(total, bpm=104):
     return out
 
 
+# ───────────── grabaciones reales de apps ─────────────
+HUECO = (260, 330, 560, 1244)   # x, y, ancho, alto del hueco del móvil en plantillas/reel.html (#hueco)
+
+
+def resolver_pantallas(escenas, raiz=None):
+    """Escenas "pantalla" con "grabacion" (id en apps/grabaciones) y "paso"/"hasta" (etiquetas del recorrido):
+    calcula el clip, desde dónde y a qué velocidad, para que el tramo de la app quepa en lo que dura la frase."""
+    for x in escenas:
+        v = x["v"]
+        if v.get("tipo") != "pantalla" or not v.get("grabacion"):
+            continue
+        g = AQUI / "apps" / "grabaciones" / v["grabacion"]
+        meta = json.loads(g.with_suffix(".json").read_text(encoding="utf-8"))
+        pasos = {p["paso"]: p for p in meta.get("pasos", [])}
+        v["clip"] = str(g.with_suffix(".mp4"))
+        dur = x["b"] - x["a"]
+        if v.get("paso"):
+            if v["paso"] not in pasos:
+                raise ValueError(f"la grabación {v['grabacion']} no tiene el paso {v['paso']!r} (hay: {', '.join(pasos)})")
+            ini = pasos[v["paso"]]["t"] + float(v.get("ajuste", 0))
+            if v.get("hasta") in pasos:
+                fin = pasos[v["hasta"]]["t"] + pasos[v["hasta"]].get("dur", 0)
+                v["velocidad"] = round(min(6.0, max(1.0, (fin - ini) / max(dur, 0.5))), 2)
+            v["desde"] = max(0.0, ini)
+        v.setdefault("desde", 0)
+        v.setdefault("velocidad", 1)
+
+
+def superponer(base, pantallas, salida, tmp, raiz=None):
+    """Pone la grabación de la app (visual "pantalla": clip, desde, velocidad) dentro del móvil de cada escena."""
+    from PIL import Image, ImageDraw
+    x0, y0, w, h = HUECO
+    mascara = tmp / "mascara.png"
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], radius=48, fill=255)
+    m.save(mascara)
+    entradas, filtros, ultimo = ["-i", str(base)], [], "0:v"
+    for k, x in enumerate(pantallas):
+        v = x["v"]
+        clip = Path(v["clip"])
+        if not clip.is_absolute():
+            clip = (Path(raiz) if raiz else AQUI) / clip
+        vel = float(v.get("velocidad", 1))
+        dur = x["b"] - x["a"] + 0.25
+        entradas += ["-ss", f"{float(v.get('desde', 0)):.2f}", "-t", f"{dur * vel + 0.5:.2f}", "-i", str(clip),
+                     "-loop", "1", "-framerate", str(FPS), "-t", f"{dur + 0.5:.2f}", "-i", str(mascara)]
+        n = 1 + 2 * k
+        filtros.append(f"[{n}:v]setpts=(PTS-STARTPTS)/{vel},fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
+                       f"setpts=PTS-STARTPTS+{x['a']:.3f}/TB,format=yuva420p[c{k}]")
+        filtros.append(f"[{n + 1}:v]format=gray,setpts=PTS-STARTPTS+{x['a']:.3f}/TB[m{k}]")
+        filtros.append(f"[c{k}][m{k}]alphamerge[a{k}]")
+        fin = x["b"] + 0.06
+        filtros.append(f"[{ultimo}][a{k}]overlay={x0}:{y0}:eof_action=repeat:enable='between(t,{x['a'] - 0.05:.3f},{fin:.3f})'[o{k}]")
+        ultimo = f"o{k}"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entradas, "-filter_complex", ";".join(filtros), "-map", f"[{ultimo}]", "-map", "0:a",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "copy", "-shortest",
+                    "-movflags", "+faststart", str(salida)], check=True)
+
+
 # ───────────── montaje ─────────────
 def generar(guion, salida):
     import numpy as np
@@ -288,6 +347,11 @@ def generar(guion, salida):
              "etiqueta": guion.get("etiqueta") or "DATO RÁPIDO", "fuente": guion.get("fuente", "")}
     pagina = PLANTILLAS / f"_video-{os.getpid()}.html"
     pagina.write_text((PLANTILLAS / "reel.html").read_text(encoding="utf-8").replace("__DATOS__", json.dumps(datos, ensure_ascii=False)), encoding="utf-8")
+    resolver_pantallas(escenas)
+    pantallas = [x for x in escenas if x["v"].get("tipo") == "pantalla" and x["v"].get("clip")]
+    destino = Path(salida)
+    if pantallas:
+        salida = tmp / "base.mp4"
     srv = servidor()
     try:
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
@@ -310,6 +374,9 @@ def generar(guion, salida):
     finally:
         srv.shutdown()
         pagina.unlink(missing_ok=True)
+    if pantallas:
+        superponer(salida, pantallas, destino, tmp, guion.get("_base"))
+        salida = destino
     # portada: el gancho (fotograma 0 ya está completo)
     portada = Path(salida).with_suffix(".jpg")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.6", "-i", str(salida), "-frames:v", "1", "-q:v", "3", str(portada)], check=True)
@@ -321,4 +388,5 @@ if __name__ == "__main__":
         print(__doc__)
         sys.exit(1)
     g = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    g.setdefault("_base", str(Path(sys.argv[1]).resolve().parent))
     print(generar(g, Path(sys.argv[2])))

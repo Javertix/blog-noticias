@@ -1,0 +1,92 @@
+# Chistera · hacer el sorteo y destapar la chistera (datos aleatorios)
+appId: app.javertix.chistera
+---
+- runScript: ../_datos.js
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+    label: abrir
+- waitForAnimationToEnd:
+    timeout: 6000
+- tapOn:
+    text: "Crear sorteo"
+    label: nuevo
+- waitForAnimationToEnd
+- tapOn:
+    text: "Amigo invisible de Navidad"
+    index: 0
+    label: nombre
+- inputText: ${output.sorteo}
+- pressKey: Enter
+- waitForAnimationToEnd
+- tapOn:
+    text: "${['Nieve','Pino','Gala','Medianoche'][Math.floor(Math.random()*4)]}"
+    label: estilo
+- tapOn:
+    text: "${['15 €','30 €','50 €'][Math.floor(Math.random()*3)]}"
+    label: presupuesto
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Tu nombre"
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    text: "Javi"
+    label: gente
+- inputText: ${output.yo}
+- pressKey: Enter
+- tapOn: "Nombre \\(o varios.*"
+- inputText: ${output.gente}
+- pressKey: Enter
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Crear sorteo.*personas"
+    direction: DOWN
+- tapOn:
+    text: "Crear sorteo.*personas"
+    label: crear
+- runFlow:
+    when:
+      visible: "(?i)^(allow|permitir)$"
+    commands:
+      - tapOn: "(?i)^(allow|permitir)$"
+- waitForAnimationToEnd:
+    timeout: 4000
+- runFlow:
+    when:
+      visible: "(?i)^(allow|permitir)$"
+    commands:
+      - tapOn: "(?i)^(allow|permitir)$"
+- extendedWaitUntil:
+    visible: "Gestionar"
+    timeout: 20000
+    label: creado
+- scrollUntilVisible:
+    element: "Hacer el sorteo.*"
+    direction: DOWN
+- tapOn:
+    text: "Hacer el sorteo.*"
+    label: sortear
+- tapOn:
+    text: "(?i)¡?sortear!?"
+    label: confirmar
+- extendedWaitUntil:
+    visible: "Ver a quién me toca"
+    timeout: 20000
+    label: hecho
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    text: "Ver a quién me toca"
+    label: ver
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    text: "Destapar a quién le regalas"
+    label: destapar
+- waitForAnimationToEnd:
+    timeout: 8000
+    label: revelado
+- waitForAnimationToEnd:
+    timeout: 3000

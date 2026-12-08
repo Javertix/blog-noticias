@@ -50,11 +50,6 @@ appId: app.javertix.chistera
       - tapOn: "(?i)^(allow|permitir)$"
 - waitForAnimationToEnd:
     timeout: 4000
-- runFlow:
-    when:
-      visible: "(?i)^(allow|permitir)$"
-    commands:
-      - tapOn: "(?i)^(allow|permitir)$"
 - extendedWaitUntil:
     visible: "Gestionar"
     timeout: 20000

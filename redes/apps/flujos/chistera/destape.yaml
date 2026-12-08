@@ -50,11 +50,6 @@ appId: app.javertix.chistera
       - tapOn: "(?i)^(allow|permitir)$"
 - waitForAnimationToEnd:
     timeout: 4000
-- runFlow:
-    when:
-      visible: "(?i)^(allow|permitir)$"
-    commands:
-      - tapOn: "(?i)^(allow|permitir)$"
 - extendedWaitUntil:
     visible: "Gestionar"
     timeout: 20000
@@ -77,13 +72,18 @@ appId: app.javertix.chistera
 - tapOn:
     text: "Ver a quién me toca"
     label: ver
-- waitForAnimationToEnd:
-    timeout: 5000
+    waitToSettleTimeoutMs: 800
+- extendedWaitUntil:
+    visible: "Toca la chistera.*"
+    timeout: 15000
 - tapOn:
     text: "Destapar a quién le regalas"
     label: destapar
-- waitForAnimationToEnd:
-    timeout: 8000
+    waitToSettleTimeoutMs: 500
+    retryTapIfNoChange: false
+- extendedWaitUntil:
+    visible: "Solo tú lo sabes.*"
+    timeout: 20000
     label: revelado
 - waitForAnimationToEnd:
-    timeout: 3000
+    timeout: 3500

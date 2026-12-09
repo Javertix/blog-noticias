@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-09T07:04:31+00:00",
+ "updated": "2026-12-09T11:50:54+00:00",
  "posts": [
+  {
+   "id": "2026-12-09-app-cesta",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-09T21:00:00+01:00",
+   "texto": "¿En tu piso también acabáis con tres botes de leche en la nevera? 🥛 Con Cesta la lista de la compra es de todos: escribes varios productos de golpe, separados por comas, y cada uno se coloca solo en su categoría. En el súper, modo súper por pasillos. Muy pronto en Google Play. ¿Quién es el que siempre repite compra en tu casa? 👀 (enlace en la bio)",
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cesta",
+   "alt": "Reel de Cesta, app de lista de la compra compartida, grabada en un móvil Android: se crea la lista «Casa de la playa», se escriben de golpe manzanas, galletas y zumo, y aparecen ordenados por categorías (fruta y verdura, despensa); después se escribe una segunda tanda con detergente, papel de cocina y lejía.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-09-app-cesta.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-09-app-cesta.mp4",
+    "portada": "redes/img/2026-12-09-app-cesta.jpg"
+   }
+  },
   {
    "id": "2026-12-09-noticia",
    "tipo": "noticia",
@@ -3990,63 +4016,6 @@
    "video": {
     "src": "redes/img/2026-11-18-reel-error.mp4",
     "portada": "redes/img/2026-11-18-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-11-18-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-18T10:30:00+01:00",
-   "texto": "📱 ¿Sabías que el móvil más vendido de la historia no tiene cámara ni internet? Es el Nokia 1100, de 2003: más de 250 millones de unidades… y con linterna 🔦 ¿Tuviste uno? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#moviles",
-    "#javertix"
-   ],
-   "alt": "Historia con fondo amarillo. Dato curioso con la cifra 250 M: son los millones de unidades del Nokia 1100, de 2003, el móvil más vendido de la historia. Sin cámara ni internet, pero con linterna. Fuente: Guinness World Records.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "250 M",
-     "texto": "📱 Son las **unidades** del **Nokia 1100** (2003), el **móvil más vendido** de la historia. Sin cámara ni internet… **pero con linterna** 🔦",
-     "fuente": "Guinness World Records"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-18-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-18-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-18T09:00:00+01:00",
-   "texto": "🤖 Cada vez que demostrabas que no eras un robot, estabas trabajando gratis. En 2008 se tecleaban unos 200 millones de captchas al día: 500.000 horas diarias que un profesor guatemalteco aprovechó para digitalizar libros antiguos y el archivo de un periódico de 1851. Reto: ¿cuántos semáforos y pasos de cebra llevas marcados tú? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#captcha",
-    "#internet",
-    "#sabiasque",
-    "#tecnologia",
-    "#informatica",
-    "#curiosidades",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «¿Eres un robot?». Cada vez que respondías a esas palabras torcidas hacías un trabajo gratis. En 2008 se resolvían unos 200 millones al día, 500.000 horas diarias. Luis von Ahn las aprovechó: una de las dos palabras salía de un libro escaneado que el ordenador no sabía leer. Así se digitalizó el archivo del New York Times, que arranca en 1851. La mascota Jota recuerda que después ese profesor creó Duolingo. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-18-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-18-reel-dato.mp4",
-    "portada": "redes/img/2026-11-18-reel-dato.jpg"
    }
   }
  ]

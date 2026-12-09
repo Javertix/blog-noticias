@@ -17,7 +17,9 @@
   {"id": "8a175fc1-773a-458a-9b12-6f6568a2420e", "nombre": "Viaje a Asturias", "creado": "2026-12-08T02:35:32Z"}
  ],
  "cesta": [
-  {"id": "7cda7557-6f59-41d9-aebc-dd3551a27e92", "nombre": "Barbacoa del sabado", "creado": "2026-12-08T02:30:58Z"}
+  {"id": "7cda7557-6f59-41d9-aebc-dd3551a27e92", "nombre": "Barbacoa del sabado", "creado": "2026-12-08T02:30:58Z"},
+  {"id": "276a44cb-1ec9-4328-b4c6-61f859095e68", "nombre": "Casa", "creado": "2026-12-08T13:32:29Z"},
+  {"id": "ce0a63e5-81b1-48ee-94bb-0e83ef0cdf7f", "nombre": "Casa de la playa", "creado": "2026-12-08T18:01:30Z"}
  ],
  "consulta": "select 'chistera' app, e.id::text, e.nombre, e.creado from ch_eventos e where e.creado >= '2026-12-08' and e.nombre = any(:sorteos) and not exists (select 1 from ch_participantes p where p.evento = e.id and p.nombre <> all(:nombres)) union all select 'cuadrilla', g.id::text, g.nombre, g.creado from grupos g where g.creado >= '2026-12-08' and g.nombre = any(:grupos) and not exists (select 1 from miembros m where m.grupo_id = g.id and not m.es_bote and m.nombre <> all(:nombres)) union all select 'cesta', l.id::text, l.nombre, l.creado from ce_listas l where l.creado >= '2026-12-08' and l.nombre = any(:listas)"
 }

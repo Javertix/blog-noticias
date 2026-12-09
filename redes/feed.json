@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-08T11:56:50+00:00",
+ "updated": "2026-12-09T07:04:31+00:00",
  "posts": [
+  {
+   "id": "2026-12-09-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2026-12-09T20:00:00+01:00",
+   "texto": "🚨 TeamViewer ha corregido un fallo con la gravedad más alta posible: 10 sobre 10. Permitiría ejecutar programas en un equipo a través de la red, sin contraseña y sin que nadie haga clic. No hay ataques conocidos, pero toca actualizar esta semana a la versión 15.84.7. Y ojo con el TeamViewer que se instaló hace años «para que la gestoría entrara un momento»: ese también cuenta. Los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿Sabes en cuántos ordenadores de tu negocio hay acceso remoto instalado?",
+   "hashtags": [
+    "#teamviewer",
+    "#ciberseguridad",
+    "#accesoremoto",
+    "#actualizaciones",
+    "#pymes",
+    "#autonomos",
+    "#soporteinformatico",
+    "#seguridadinformatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/teamviewer-fallo-critico-cve-2026-125690-control-remoto-actualizar-15-84-7-como-comprobar-version-pymes",
+   "alt": "Carrusel de Javertix. Portada con el titular «¿Usas TeamViewer? Actualiza esta semana». Segunda imagen, lo esencial: fallo de gravedad 10 sobre 10 que permitiría controlar un equipo sin contraseña; afecta a las versiones anteriores a la 15.84.7, también Host y QuickSupport; no hay ataques conocidos; la protección provisional de TeamViewer no sustituye a la actualización. Tercera, qué hacer: inventario de equipos con TeamViewer, comprobar la versión en Ayuda › Acerca de, actualizar a la 15.84.7 y borrar accesos antiguos o desinstalarlo si no se usa. Última: Javertix revisa el acceso remoto de tu empresa.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Ciberseguridad · Acceso remoto",
+     "titulo": "¿Usas TeamViewer?\nActualiza esta semana",
+     "subtitulo": "Corrige un fallo de gravedad 10 sobre 10: control del equipo sin contraseña",
+     "foto": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo esencial",
+     "puntos": [
+      "Fallo de gravedad **10 sobre 10**: permitiría controlar un equipo **sin contraseña**",
+      "Afecta a las versiones anteriores a la **15.84.7**, también **Host** y **QuickSupport**",
+      "De momento **no hay ataques conocidos**: hay tiempo, pero poco",
+      "La protección provisional de TeamViewer **no sustituye** a actualizar"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer esta semana",
+     "puntos": [
+      "**Inventario**: ¿en qué equipos está instalado? Recepción, servidor, TPV…",
+      "Mira la versión en **Ayuda › Acerca de TeamViewer**",
+      "Actualiza a la **15.84.7** en los dos lados: tu equipo y el de quien te da soporte",
+      "Borra accesos que ya no reconozcas y, si no lo usas, **desinstálalo**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "texto": "¿Sabes en cuántos equipos de tu negocio hay acceso remoto?",
+     "subtexto": "En Javertix lo revisamos, lo actualizamos y cerramos los accesos antiguos.",
+     "cta": "Soporte informático en javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-09-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-09-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-09-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-09-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-reel-estafa",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-09T19:00:00+01:00",
+   "texto": "📱 «Mamá, se me ha roto el móvil. Este es mi número nuevo». Si te llega este mensaje desde un número desconocido, para: es la estafa del «hijo en apuros». Te llevan a WhatsApp y, al rato, piden dinero urgente por Bizum o transferencia; en un caso real que recoge INCIBE eran 350 € «para la grúa». Antes de nada, llama a tu hijo a su número de siempre o pregúntale algo que solo él sepa, y bloquea el número. ¿Ya has pagado? Avisa a tu banco cuanto antes, guarda las capturas y denuncia. El 017 de INCIBE te ayuda gratis. Mándaselo a tus padres 🙏 ¿Os ha llegado alguno así? 👇",
+   "hashtags": [
+    "#esunaestafa",
+    "#ciberseguridad",
+    "#estafas",
+    "#whatsapp",
+    "#bizum",
+    "#fraude",
+    "#incibe",
+    "#017",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix sobre la estafa del «hijo en apuros». Gancho: «Mamá, se me ha roto el móvil», con el sello «¿Estafa?». La mascota Jota tranquiliza: tu hijo está bien y su móvil también. Escena del engaño: un mensaje y dinero que vuela. Señales: número desconocido, mucha prisa y petición de dinero por Bizum o transferencia. Un contador llega a 350 euros, lo que pedían «para la grúa» en un caso real recogido por INCIBE. Qué hacer: llamar a su número de siempre, preguntar algo que solo él sepa y bloquear el número. Aviso en rojo: si ya has pagado, avisa al banco. El 017 de INCIBE ayuda gratis.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-09-reel-estafa.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-09-reel-estafa.mp4",
+    "portada": "redes/img/2026-12-09-reel-estafa.jpg"
+   }
+  },
+  {
+   "id": "2026-12-09-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-09T17:30:00+01:00",
+   "texto": "Pregunta para la comunidad: ¿qué programa o app te ha ahorrado más tiempo este año? ⏱️ Respóndenos por privado, que queremos apuntarnos las mejores 👇",
+   "hashtags": [
+    "#preguntadelasemana",
+    "#productividad",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con la etiqueta «Pregunta para la comunidad» y el texto: ¿Qué programa o app te ha ahorrado más tiempo este año? Ese sin el que ya no sabrías trabajar. Invita a responder por privado.",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "Pregunta para la comunidad 💬",
+     "titulo": "¿Qué **programa o app** te ha ahorrado más tiempo este año? ⏱️",
+     "texto": "Ese sin el que ya no sabrías trabajar… 👀\n\n**Respóndenos por privado** 👇"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-09-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-09T13:30:00+01:00",
+   "texto": "🐍 «ModuleNotFoundError: No module named 'requests'»… ¡si lo acabas de instalar! Casi siempre significa que lo has instalado en otro Python: en tu equipo conviven varias versiones y el pip a secas puede ser de una distinta de la que ejecuta tu programa. Se arregla pidiéndoselo al mismo intérprete: python3 -m pip install requests (en Windows, py -3 -m pip). Mejor aún: un entorno virtual por proyecto. Y nada de sudo pip install. Guárdalo para la próxima 📌 Reto: ¿cuántos Python tienes instalados ahora mismo? 👇",
+   "hashtags": [
+    "#errordeldia",
+    "#python",
+    "#pip",
+    "#programacion",
+    "#programadores",
+    "#terminal",
+    "#devtips",
+    "#aprendeaprogramar",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix sobre el error «ModuleNotFoundError» de Python. Una terminal instala requests con pip, ejecuta app.py y muestra en rojo «ModuleNotFoundError: No module named 'requests'», con el título «¡Si lo acabo de instalar!». La mascota Jota avisa: está instalado en otro Python. Otra terminal muestra que pip pertenece a Python 3.10 y el programa usa Python 3.12. Solución: python3 -m pip install requests, y el programa ya funciona. Lista: en Windows, py -3 -m pip; y un entorno virtual por proyecto con python3 -m venv. Aviso en rojo: nada de sudo pip install. Cierre: un error resuelto cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-09-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-09-reel-error.mp4",
+    "portada": "redes/img/2026-12-09-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-09-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-09T10:30:00+01:00",
+   "texto": "🌐 La primera página web de la historia se publicó en 1991 en info.cern.ch. La creó Tim Berners-Lee en el CERN, estaba alojada en su propio ordenador NeXT y explicaba… qué era la web y cómo usarla. ¿Cuál es la primera web que recuerdas haber visitado? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#internet",
+    "#historiadelaweb",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «1991» y el texto: es el año de la primera página web, info.cern.ch; la publicó Tim Berners-Lee el 6 de agosto desde un ordenador NeXT del CERN y trataba de qué era la web y cómo usarla.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "1991",
+     "texto": "🌐 Es el año de la **primera página web**: **info.cern.ch**. La publicó **Tim Berners-Lee** el **6 de agosto** desde un ordenador NeXT del CERN. ¿De qué trataba? De **qué era la web** y cómo usarla.",
+     "fuente": "CERN · History.com"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-09-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-09T09:00:00+01:00",
+   "texto": "📦 El código QR no nació para la carta del bar: nació en 1994 en Japón para seguir piezas de coche. En la fábrica de Denso, cada caja llevaba varios códigos de barras y en cada uno cabían unos 20 caracteres. El ingeniero Masahiro Hara se inspiró en el go, el juego de fichas blancas y negras, y creó un código cuadrado en el que caben unas 7.000 cifras y que se lee cinco veces más rápido. Reto: ¿qué es lo último que has escaneado con un QR? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#codigoqr",
+    "#qr",
+    "#tecnologia",
+    "#historiadelainformatica",
+    "#curiosidades",
+    "#sabiasque",
+    "#inventos",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «El QR nació para piezas de coche». La mascota Jota adelanta que la idea salió de un juego de mesa. Escena «Japón, 1994» con una fábrica, un coche y una caja. Un contador llega a 20: los caracteres que caben en un código de barras. Escena del juego del go, con fichas negras y blancas, que inspiró al ingeniero Masahiro Hara. Una barra con suspense revela que en un código QR caben unas 7.000 cifras y que se lee 5 veces más rápido. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-09-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-09-reel-dato.mp4",
+    "portada": "redes/img/2026-12-09-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-08-app-chistera",
    "tipo": "presentacion",
@@ -3831,126 +4047,6 @@
    "video": {
     "src": "redes/img/2026-11-18-reel-dato.mp4",
     "portada": "redes/img/2026-11-18-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-17-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-17T19:00:00+01:00",
-   "texto": "🧱 El Tetris nació en Moscú en 1984, en un ordenador sin gráficos: las piezas eran corchetes. Se copió de disquete en disquete por media ciudad, vendió millones… y su creador no cobró nada hasta que recuperó los derechos a finales de 1995. Reto: ¿cuál es tu récord de líneas? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#tetris",
-    "#videojuegos",
-    "#retroinformatica",
-    "#sabiasque",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix que cuenta la historia del Tetris: Moscú, 1984, un informático lo crea en un ordenador sin gráficos y dibuja las piezas con corchetes en una terminal. El nombre viene de tetra (cuatro) y tenis. Se copió de disquete en disquete. Los derechos eran del Estado y él no cobró nada; solo la versión de consola portátil vendió 35 millones de copias. Recuperó los derechos a finales de 1995, once años después. La mascota Jota bromea: once años esperando la pieza larga.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-17-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-17-reel-datazo.mp4",
-    "portada": "redes/img/2026-11-17-reel-datazo.jpg"
-   }
-  },
-  {
-   "id": "2026-11-17-meme",
-   "tipo": "meme",
-   "formato": "historia",
-   "publicar": "2026-11-17T17:30:00+01:00",
-   "texto": "Revisión de código, edición 2026: todo automatizado menos la guardia 🙃 Etiqueta a quien le va a tocar el sábado.",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#codereview",
-    "#javertix"
-   ],
-   "alt": "Meme en forma de terminal sobre fondo oscuro, titulado «Revisión de código, 2026». Se sube un cambio de 4.812 líneas hecho con IA; un revisor automático lo aprueba en 0,8 segundos con un «¡Gran trabajo!». El resumen dice: escrito por una IA, revisado por otra IA, de guardia este sábado: tú.",
-   "tendencia": {
-    "formato": "La IA escribe y la IA revisa los cambios enormes; el humano carga con las consecuencias (tema de la semana: revisión de código en 2026 y la «era de los agentes») · plantilla terminal",
-    "fuente": "https://programmerhumor.io/"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "terminal",
-     "fondo": "oscuro",
-     "titulo": "Revisión de código, 2026",
-     "ventana": "martes-17-28",
-     "lineas": [
-      {
-       "cmd": "git push  # 4.812 líneas (IA)"
-      },
-      {
-       "cmd": "revisor-ia --pr 214"
-      },
-      {
-       "out": "✅ Aprobado en 0,8 s",
-       "color": "ok"
-      },
-      {
-       "out": "«¡Gran trabajo!»",
-       "color": "gris"
-      },
-      {
-       "cmd": "resumen --pr 214"
-      },
-      {
-       "out": "Escrito por: una IA",
-       "color": "gris"
-      },
-      {
-       "out": "Revisado por: otra IA",
-       "color": "gris"
-      },
-      {
-       "out": "De guardia este sábado: tú",
-       "color": "error"
-      }
-     ],
-     "prompt": "$"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-17-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-17-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-11-17T13:30:00+01:00",
-   "texto": "🧾 Si haces las facturas a mano en una hoja de cálculo, a 10 minutos por factura y 40 al mes, se te van 80 horas al año: diez jornadas enteras copiando y pegando. Con un programa de facturación a tu medida, el cliente se rellena solo y la numeración no falla. ¿Cuántas facturas haces al mes? Cuéntanoslo en comentarios 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
-   "hashtags": [
-    "#pymes",
-    "#autonomos",
-    "#facturacion",
-    "#softwaredegestion",
-    "#digitalizacion",
-    "#negocios",
-    "#madrid",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/",
-   "alt": "Vídeo animado de Javertix: ¿facturas a mano? A 10 minutos por factura y 40 facturas al mes son 80 horas al año, diez jornadas enteras copiando y pegando. Aviso: un error sale caro. Lista de soluciones con un programa de facturación a medida: clientes guardados, numeración automática y factura en un clic. Cierre: pide presupuesto sin compromiso en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-17-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-17-reel-pyme.mp4",
-    "portada": "redes/img/2026-11-17-reel-pyme.jpg"
    }
   }
  ]

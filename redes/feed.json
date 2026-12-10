@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-10T07:14:45+00:00",
+ "updated": "2026-12-10T11:54:22+00:00",
  "posts": [
+  {
+   "id": "2026-12-10-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-10T21:00:00+01:00",
+   "texto": "Cinco primos, un amigo invisible y ni un solo papelito 🎩 Ana apunta a la familia, le da a sortear y el reparto lo hace el servidor: nadie lo ve, ni siquiera ella. Luego cada uno toca su chistera y descubre a quién le regala, con confeti incluido 🎉 Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿En tu familia quién organiza el amigo invisible? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#regalos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android: en el sorteo «Navidad con los primos» se apunta a Nuria, Alex, Dani y Lorena, se pulsa hacer el sorteo, aparece «¡Sorteo hecho!» y al tocar la chistera sale con confeti «Le regalas a Alex».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-10-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-10-app-chistera.mp4",
+    "portada": "redes/img/2026-12-10-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-10-chuleta",
    "tipo": "tip",
@@ -4024,64 +4051,6 @@
    "video": {
     "src": "redes/img/2026-11-19-reel-sysadmin.mp4",
     "portada": "redes/img/2026-11-19-reel-sysadmin.jpg"
-   }
-  },
-  {
-   "id": "2026-11-19-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-19T10:30:00+01:00",
-   "texto": "¿Sabías que el primer ordenador «portátil» que triunfó pesaba 11 kilos? 💼 Era el Osborne 1, de 1981, y ni siquiera llevaba batería. ¿Cuánto pesaba tu primer portátil? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#historiadelainformatica",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo y la cifra 11 kg: es lo que pesaba el Osborne 1, de 1981, el primer ordenador portátil con éxito comercial. Tenía una pantalla de 5 pulgadas y no llevaba batería: había que enchufarlo.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "11 kg",
-     "texto": "💼 Es lo que pesaba el **Osborne 1** (1981), el primer **ordenador portátil** con éxito comercial. Pantalla de **5 pulgadas**… y **sin batería**: había que enchufarlo.",
-     "fuente": "Wikipedia · Osborne 1"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-19-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-19-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-19T09:00:00+01:00",
-   "texto": "🎵 El sonido de arranque de Windows 95 se compuso… en un Mac. Su autor, el músico Brian Eno, reconoció que no había usado un PC en su vida. Le pidieron una melodía de 3,25 segundos exactos y entregó 84 versiones; la elegida duraba casi el doble y desde 2025 se conserva en la Biblioteca del Congreso de EE. UU. Reto: ¿qué sonido de ordenador o de móvil no se te va a olvidar nunca? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#windows95",
-    "#historiadelainformatica",
-    "#sabiasque",
-    "#tecnologia",
-    "#informatica",
-    "#curiosidades",
-    "#retro",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «Tono de Windows 95: hecho en un Mac». La mascota Jota avisa de que su autor decía no haber usado nunca un PC. Para el estreno de 1995, Microsoft encargó la melodía al músico Brian Eno: tenía que durar exactamente 3,25 segundos. Compuso 84 piezas. La elegida duraba casi el doble de lo pedido y en 2025 entró en el registro de grabaciones de la Biblioteca del Congreso de Estados Unidos. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-19-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-19-reel-dato.mp4",
-    "portada": "redes/img/2026-11-19-reel-dato.jpg"
    }
   }
  ]

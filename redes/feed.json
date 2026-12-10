@@ -1,6 +1,231 @@
 {
- "updated": "2026-12-09T11:50:54+00:00",
+ "updated": "2026-12-10T07:14:45+00:00",
  "posts": [
+  {
+   "id": "2026-12-10-chuleta",
+   "tipo": "tip",
+   "formato": "post",
+   "publicar": "2026-12-10T20:00:00+01:00",
+   "texto": "🔌 «¿Y eso en qué puerto escucha?» Los 20 puertos que acabas sabiéndote de memoria: acceso remoto, web, archivos, correo, red y bases de datos, con tres avisos para no dejar ninguno abierto donde no toca. Guárdalo 📌 y pásaselo a quien siempre busca «puerto de MySQL». ¿Cuál te sabes desde el primer día? 👇",
+   "hashtags": [
+    "#chuleta",
+    "#puertos",
+    "#redes",
+    "#sysadmin",
+    "#linux",
+    "#ciberseguridad",
+    "#programacion",
+    "#devops",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Carrusel de Javertix: chuleta de 20 puertos. Acceso remoto: 22 SSH y SFTP, 3389 RDP, 23 Telnet. Web: 80 HTTP, 443 HTTPS, 8080 HTTP alternativo. Archivos: 21 FTP, 445 SMB. Correo: 25 y 587 SMTP, 993 IMAP cifrado, 995 POP3 cifrado. Red: 53 DNS, 67/68 DHCP, 123 NTP. Bases de datos: 3306 MySQL y MariaDB, 5432 PostgreSQL, 1433 SQL Server, 27017 MongoDB, 6379 Redis. Ojo: 3389, 445 y las bases de datos, nunca abiertos a internet; cambiar SSH de puerto no es seguridad; mira qué escucha tu equipo con ss -tulpn o netstat -ano.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Chuleta",
+     "emoji": "🔌",
+     "titulo": "**20 puertos** que todo informático se sabe de memoria",
+     "texto": "Acceso, web, correo y bases de datos. Guárdala 📌 y desliza →"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Acceso, web y archivos",
+     "archivo": "puertos-1.txt",
+     "codigo": "# ACCESO REMOTO\n22     SSH / SFTP\n3389   RDP (Escritorio remoto)\n23     Telnet (sin cifrar: evítalo)\n# WEB\n80     HTTP\n443    HTTPS\n8080   HTTP alternativo / pruebas\n# ARCHIVOS\n21     FTP (sin cifrar)\n445    SMB (carpetas de Windows)"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Correo, red y bases de datos",
+     "archivo": "puertos-2.txt",
+     "codigo": "# CORREO\n25     SMTP (entre servidores)\n587    SMTP (envío con usuario)\n993    IMAP cifrado\n995    POP3 cifrado\n# RED\n53     DNS\n67/68  DHCP\n123    NTP (la hora)\n# BASES DE DATOS\n3306   MySQL / MariaDB\n5432   PostgreSQL\n1433   SQL Server\n27017  MongoDB · 6379  Redis"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "azul",
+     "titulo": "Ojo con esto",
+     "puntos": [
+      "**3389, 445 y las bases de datos**, nunca abiertos a internet: detrás de una **VPN**",
+      "Cambiar SSH del 22 quita ruido, pero **no es seguridad**: usa **claves**",
+      "Mira qué escucha tu equipo: **ss -tulpn** (Linux) o **netstat -ano** (Windows)"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "azul",
+     "texto": "¿Cuál te sabes desde el primer día?",
+     "subtexto": "Guárdala 📌 y compártela con tu equipo."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-10-chuleta-1.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-10-chuleta-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-10-chuleta-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-10-chuleta-4.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-10-chuleta-5.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-10T19:00:00+01:00",
+   "texto": "🐌 Si la web de tu negocio tarda más de 3 segundos en abrir en el móvil, más de la mitad de las visitas se va antes de verla: el 53 %, según datos de Google. Casi siempre es por lo mismo: fotos sin comprimir, un alojamiento lento y añadidos que sobran. Se mide en un minuto y tiene arreglo. Pide presupuesto sin compromiso en javertix.site. Reto: abre tu web en el móvil con datos y cuenta los segundos… ¿cuántos te salen? 👇",
+   "hashtags": [
+    "#pymeen30s",
+    "#pymes",
+    "#autonomos",
+    "#paginaweb",
+    "#velocidadweb",
+    "#negociolocal",
+    "#digitalizacion",
+    "#desarrolloweb",
+    "#javertix"
+   ],
+   "alt": "Vídeo de Javertix. Gancho: «¿Tu web tarda más de 3 segundos?». La mascota Jota: la mitad ya se ha ido. Una barra sube hasta el 53 %: las visitas que se abandonan si la página tarda más de 3 segundos en el móvil, según Google. Aviso en rojo: visitas que no vuelven. Los culpables: fotos enormes, alojamiento lento y demasiados añadidos. Qué hacemos: medimos tu web, la optimizamos y la alojamos bien. Cierre: pide presupuesto sin compromiso en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-10-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-10-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-10-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-10-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-10T17:30:00+01:00",
+   "texto": "Tip rápido: ¿has cerrado una pestaña sin querer? Ctrl + Mayús + T la devuelve tal cual estaba, y si repites, van volviendo las anteriores 🗂️ ¿Lo conocías? Respóndenos por privado 👇",
+   "hashtags": [
+    "#tipsinformaticos",
+    "#chrome",
+    "#atajosdeteclado",
+    "#javertix"
+   ],
+   "alt": "Historia de fondo azul con el texto: ¿Pestaña cerrada? Ctrl + Mayús + T. La reabre tal cual; en Mac, Cmd + Mayús + T. Repite y vuelven las anteriores. Vale en Chrome, Edge y Firefox.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "🗂️",
+     "titulo": "¿Pestaña cerrada?\n**Ctrl + Mayús + T**",
+     "puntos": [
+      "La **reabre** tal cual (en Mac: **⌘ + Mayús + T**)",
+      "Repite y vuelven **las anteriores**",
+      "Vale en **Chrome, Edge y Firefox**"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-10-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-reel-sysadmin",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-10T13:30:00+01:00",
+   "texto": "🧱 Activas el firewall del servidor… y ya no puedes volver a entrar. Normal: por defecto, ufw deniega todo lo que entra, y eso incluye tu SSH. Antes de «ufw enable», abre el acceso con «ufw allow OpenSSH» y compruébalo con «ufw status verbose». Y ojo con Docker: los puertos que publicas con -p se saltan las reglas de ufw (lo dice su propia documentación), así que una base de datos puede quedar abierta a internet sin que te enteres. Publica en 127.0.0.1 lo que no deba verse y revisa los puertos desde fuera. Guárdalo 📌 Reto: ¿te has quedado alguna vez fuera de tu propio servidor? 👇",
+   "hashtags": [
+    "#modosysadmin",
+    "#sysadmin",
+    "#ufw",
+    "#firewall",
+    "#linux",
+    "#docker",
+    "#ssh",
+    "#ciberseguridad",
+    "#servidores",
+    "#javertix"
+   ],
+   "alt": "Vídeo con una terminal que se escribe sola. Título: «Firewall activado. Tú, fuera.»; tras sudo ufw enable, el ssh al servidor da Connection timed out. La mascota Jota explica: por defecto lo cierra todo. Solución: sudo ufw allow OpenSSH antes de sudo ufw enable, y comprobar con sudo ufw status verbose (deny incoming, 22/tcp ALLOW IN). Aviso en rojo: Docker se salta el firewall; docker ps muestra 0.0.0.0:3306. Lista final: abrir SSH antes, publicar Docker solo en local y probar desde fuera.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-10-reel-sysadmin.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-10-reel-sysadmin.mp4",
+    "portada": "redes/img/2026-12-10-reel-sysadmin.jpg"
+   }
+  },
+  {
+   "id": "2026-12-10-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-10T10:30:00+01:00",
+   "texto": "¿Sabías que el primer vídeo de YouTube dura 19 segundos y sale un chico delante de unos elefantes? 🐘 Se subió el 23 de abril de 2005 y lleva más de 400 millones de visitas. ¿Cuál es el vídeo más antiguo que recuerdas haber visto? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#youtube",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo y la cifra «19 s»: es lo que dura el primer vídeo de YouTube, «Me at the zoo», subido el 23 de abril de 2005. Sale uno de los fundadores delante de los elefantes del zoo de San Diego. Hoy supera los 400 millones de visitas.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "19 s",
+     "texto": "🐘 Es lo que dura el **primer vídeo de YouTube**: «Me at the zoo», subido el **23 de abril de 2005**. Sale uno de los fundadores delante de los **elefantes** del zoo de San Diego. Hoy supera los **400 millones** de visitas.",
+     "fuente": "Wikipedia · «Me at the zoo»"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-10-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-10T09:00:00+01:00",
+   "texto": "👩‍💻 El primer programa de la historia se escribió en 1843… para un ordenador que no existía. Lo firmó Ada Lovelace, que nació tal día como hoy, un 10 de diciembre de 1815: al traducir un artículo sobre la Máquina Analítica de Babbage añadió unas notas más del doble de largas, y en la última, la Nota G, explicó paso a paso cómo calcular los números de Bernoulli. La máquina nunca se terminó y los primeros ordenadores llegaron un siglo después. Reto: ¿cuál fue el primer programa que escribiste tú? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#adalovelace",
+    "#historiadelainformatica",
+    "#programacion",
+    "#mujeresentecnologia",
+    "#sabiasque",
+    "#informatica",
+    "#talDiaComoHoy",
+    "#javertix"
+   ],
+   "alt": "Vídeo de Javertix. Gancho: «El primer programa es de 1843». La mascota Jota avisa: el ordenador no existía. Ada Lovelace nació el 10 de diciembre de 1815. Sus notas eran más del doble de largas que el artículo que traducía; en la Nota G explicó cómo calcular los números de Bernoulli. Aviso en rojo: la máquina nunca se terminó. Una barra cuenta hasta 100 años: lo que tardaron en llegar los primeros ordenadores. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-10-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-10-reel-dato.mp4",
+    "portada": "redes/img/2026-12-10-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-09-app-cesta",
    "tipo": "presentacion",
@@ -3857,165 +4082,6 @@
    "video": {
     "src": "redes/img/2026-11-19-reel-dato.mp4",
     "portada": "redes/img/2026-11-19-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-18-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-11-18T20:00:00+01:00",
-   "texto": "🔗 ¿Tienes un QR impreso en la carta, el escaparate o las tarjetas? Si lleva un enlace corto, su destino no lo decides tú. Un fallo de Bitly ha permitido reactivar enlaces de hace más de diez años y mandarlos a otras páginas: esta vez fue una gamberrada, pero el mismo truco sirve para llevar a tus clientes a una web falsa. Cómo revisarlos en cinco minutos, en el carrusel 👉 y el artículo completo, en el blog (enlace en la bio). ¿Sabes a dónde apuntan los QR de tu negocio?",
-   "hashtags": [
-    "#codigoqr",
-    "#ciberseguridad",
-    "#enlaces",
-    "#pymes",
-    "#autonomos",
-    "#hosteleria",
-    "#paginasweb",
-    "#negociolocal",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/enlaces-bitly-antiguos-secuestrados-mcdonalds-burger-king-revisar-enlaces-cortos-codigos-qr-negocio",
-   "alt": "Carrusel de Javertix. Portada: foto de una persona trabajando con un portátil y el titular «El QR de tu negocio puede acabar en otra web». Segunda imagen: lo esencial, un fallo de Bitly permitió reactivar enlaces cortos antiguos y cambiar su destino. Tercera: qué hacer, probar cada enlace y cada QR, añadir un signo más al enlace de Bitly para ver su destino, no borrar la cuenta del acortador y usar el dominio propio. Última: Javertix monta las redirecciones en tu web.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Actualidad · Enlaces y QR",
-     "titulo": "El QR de tu negocio puede\nacabar en otra web",
-     "subtitulo": "Secuestran enlaces cortos antiguos de grandes marcas",
-     "foto": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "Un fallo de **Bitly** permitió reactivar enlaces cortos **antiguos e inactivos**",
-      "Publicaciones de 2009 a 2014 de grandes marcas pasaron a llevar **a otras páginas**",
-      "Muchos **QR impresos** guardan un enlace corto, no la dirección de tu web",
-      "El riesgo está en **lo olvidado**: cuentas borradas y material de hace años"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer",
-     "puntos": [
-      "**Prueba** cada enlace corto y escanea cada QR impreso",
-      "En Bitly, añade un **+** al final del enlace: verás su destino y su fecha",
-      "**No borres** la cuenta del acortador si tienes enlaces repartidos",
-      "Para lo nuevo, **tu dominio**: tunegocio.es/carta"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿A dónde llevan los QR de tu negocio?",
-     "subtexto": "Montamos en tu web direcciones cortas que controlas tú, para siempre.",
-     "cta": "Páginas web en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-18-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-11-18-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-18-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-18-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-18-reel-estafa",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-18T19:00:00+01:00",
-   "texto": "📦 «Tu paquete está retenido: paga 1,99 € de tasas». Si te llega este SMS, no hay paquete: la web es una copia y va a por tu tarjeta, con CVV y hasta el PIN del cajero. Con las compras de estas semanas, van a llover. Te contamos las señales y qué hacer; y si dudas, el 017 de INCIBE ayuda gratis. Mándaselo a quien compra todo por internet 🙏 ¿Te ha llegado ya alguno? 👇",
-   "hashtags": [
-    "#esunaestafa",
-    "#ciberseguridad",
-    "#smishing",
-    "#estafas",
-    "#fraude",
-    "#comprasonline",
-    "#incibe",
-    "#017",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre la estafa del SMS del paquete retenido: el mensaje dice ser de una empresa de paquetería y pide pagar 1,99 euros de tasas en un enlace. La mascota Jota avisa de que no hay paquete: van a por tu tarjeta. Aviso en rojo: la web copiada pide hasta el PIN del cajero. Señales: no esperabas nada, el enlace es raro y piden PIN o CVV. Qué hacer: no pulsar el enlace, mirar el envío en la web oficial y, si has pagado, llamar al banco. El 017 de INCIBE ayuda gratis.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-18-reel-estafa.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-18-reel-estafa.mp4",
-    "portada": "redes/img/2026-11-18-reel-estafa.jpg"
-   }
-  },
-  {
-   "id": "2026-11-18-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-18T17:30:00+01:00",
-   "texto": "Pregunta del miércoles: ¿qué tarea de tu trabajo automatizarías mañana mismo? 🤖 Respóndenos por privado 👇",
-   "hashtags": [
-    "#automatizacion",
-    "#informatica",
-    "#comunidad",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la pregunta del miércoles: ¿qué tarea de tu trabajo automatizarías mañana mismo? Facturas, informes, citas… Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta del miércoles 💬",
-     "titulo": "¿Qué **tarea** de tu trabajo automatizarías mañana mismo? 🤖",
-     "texto": "Facturas, informes, citas… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-18-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-18-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-18T13:30:00+01:00",
-   "texto": "😱 «You are in 'detached HEAD' state». Cambias a un commit antiguo, sigues trabajando… y al volver a tu rama los cambios han desaparecido. No están perdidos: crea una rama antes de moverte con git switch -c y, si ya te fuiste, git reflog te los devuelve. Guárdalo para la próxima 📌 Reto: ¿qué mensaje de git te da más miedo? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#git",
-    "#detachedhead",
-    "#terminal",
-    "#programacion",
-    "#desarrolladores",
-    "#github",
-    "#devtips",
-    "#javertix"
-   ],
-   "alt": "Vídeo con una terminal que se escribe sola: tras git checkout a un commit antiguo aparece en rojo «You are in 'detached HEAD' state». La mascota Jota avisa de que no se ha roto nada. git status muestra «HEAD detached at a1b2c3d»: no estás en ninguna rama. Aviso en rojo: si cambias de rama, lo que guardes se queda huérfano. Solución: git switch -c rescate crea una rama ahí mismo; si ya te habías ido, git reflog muestra el commit y git branch lo recupera. Lista final: crea una rama o mira el diario.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-18-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-18-reel-error.mp4",
-    "portada": "redes/img/2026-11-18-reel-error.jpg"
    }
   }
  ]

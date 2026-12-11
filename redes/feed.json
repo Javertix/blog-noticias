@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-11T07:09:12+00:00",
+ "updated": "2026-12-11T11:52:35+00:00",
  "posts": [
+  {
+   "id": "2026-12-11-app-cuadrilla",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-11T21:00:00+01:00",
+   "texto": "Volvéis del viaje y nadie sabe quién debe a quién 🧳💸 Con Cuadrilla creas el grupo, apuntas los gastos y la app reparte sola y te dice cómo dejarlo en paz con el mínimo de pagos. Sin cuentas, sin Excel y sin discusiones. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Y en tu grupo quién es el que siempre «ya te lo pago luego»? 👀 (enlace en la bio)",
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cuadrilla",
+   "alt": "Reel de Cuadrilla, app de gastos en grupo, grabada en un móvil Android: se crea el grupo «Viaje a Lisboa» con cuatro personas, se apuntan el alojamiento (48 €) y el supermercado (40 €) repartidos a partes iguales, y la app muestra 88 € de gasto del grupo y cómo saldarlo en tres pagos.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-app-cuadrilla.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-11-app-cuadrilla.mp4",
+    "portada": "redes/img/2026-12-11-app-cuadrilla.jpg"
+   }
+  },
   {
    "id": "2026-12-11-meme",
    "tipo": "meme",
@@ -4086,65 +4112,6 @@
    "video": {
     "src": "redes/img/2026-11-20-reel-truco.mp4",
     "portada": "redes/img/2026-11-20-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-11-20-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-20T10:30:00+01:00",
-   "texto": "¿Sabías que Python no se llama así por la serpiente? 🐍 Su creador estaba leyendo los guiones de una serie de humor británica cuando empezó a programarlo. ¿Cuál fue tu primer lenguaje? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#python",
-    "#programacion",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo y una serpiente: Python no se llama así por la serpiente. Guido van Rossum leía los guiones de Monty Python's Flying Circus, una serie de humor de la BBC, cuando empezó a crearlo, y quería un nombre corto, único y algo misterioso.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "emoji": "🐍",
-     "texto": "**Python** no se llama así por la serpiente. Su creador, Guido van Rossum, leía los guiones de **Monty Python's Flying Circus**, una serie de humor de la BBC. Quería un nombre **corto, único y algo misterioso**.",
-     "fuente": "docs.python.org · General Python FAQ"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-20-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-20-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-20T09:00:00+01:00",
-   "texto": "🎴 Nintendo nació en 1889, cuando faltaba casi un siglo para su primera consola. Fusajiro Yamauchi empezó en Kioto fabricando hanafuda, unas cartas japonesas, y la empresa no lanzó sus primeras máquinas de videojuegos domésticas hasta 1977: 88 años después. Reto: ¿cuál fue tu primera consola? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#nintendo",
-    "#videojuegos",
-    "#historiadelainformatica",
-    "#sabiasque",
-    "#tecnologia",
-    "#curiosidades",
-    "#retro",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix de la serie Dato curioso: ¿en qué año nació Nintendo? En 1889, en Kioto, cuando Fusajiro Yamauchi empezó a fabricar y vender cartas japonesas hanafuda. Sus primeras consolas domésticas, TV Game 15 y TV Game 6, llegaron en 1977: 88 años después de la primera baraja.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-20-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-20-reel-dato.mp4",
-    "portada": "redes/img/2026-11-20-reel-dato.jpg"
    }
   }
  ]

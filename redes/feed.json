@@ -1,6 +1,268 @@
 {
- "updated": "2026-12-10T11:54:22+00:00",
+ "updated": "2026-12-11T07:09:12+00:00",
  "posts": [
+  {
+   "id": "2026-12-11-meme",
+   "tipo": "meme",
+   "formato": "post",
+   "publicar": "2026-12-11T21:00:00+01:00",
+   "texto": "El plan de diciembre, tal y como lo ve mi gestor de tareas 🎄 Etiqueta a quien ya ha dicho «esto lo cerramos antes de las fiestas».",
+   "hashtags": [
+    "#humorinformatico",
+    "#programacion",
+    "#oficina",
+    "#diciembre",
+    "#desarrolladores",
+    "#memesdeprogramacion",
+    "#javertix"
+   ],
+   "alt": "Meme con una ventana de error inventada titulada «gestor-de-tareas.exe» y un calendario. Encima se lee: «Viernes, 11 de diciembre». El mensaje dice: «Quedan 8 días laborables para Navidad. Tareas para antes de las fiestas: 47». Los tres botones dicen lo mismo: «Pasar a enero». Debajo: «Enero ya contiene 112 tareas de diciembre de 2025».",
+   "tendencia": {
+    "formato": "Las dos últimas semanas de trabajo antes de las vacaciones y los planes imposibles de fin de año (tema muy votado estos días); remate en la línea de abajo · plantilla error",
+    "fuente": "https://nord.pub/c/programmer_humor@programming.dev"
+   },
+   "diapositivas": [
+    {
+     "plantilla": "error",
+     "fondo": "oscuro",
+     "titulo": "Viernes, 11 de diciembre",
+     "ventana": "gestor-de-tareas.exe",
+     "emoji": "🗓️",
+     "mensaje": "Quedan **8 días laborables** para Navidad.\n\nTareas «para antes de las fiestas»: **47**.",
+     "botones": [
+      "Pasar a enero",
+      "Pasar a enero",
+      "Pasar a enero"
+     ],
+     "abajo": "Enero ya contiene 112 tareas de diciembre de 2025"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-meme-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2026-12-11T20:00:00+01:00",
+   "texto": "📧 ¿Tu correo tiene reglas que no has puesto tú? A una empresa de Bilbao le robaron 3,36 millones de euros así: consiguieron la contraseña del director financiero con un correo falso, ordenaron doce transferencias desde su buzón real y crearon reglas que borraban solos los mensajes del banco. Nadie vio nada en más de veinte días. Comprobarlo en tu Outlook o tu Gmail lleva dos minutos: los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿En tu empresa basta un correo para ordenar un pago?",
+   "hashtags": [
+    "#ciberseguridad",
+    "#correoelectronico",
+    "#outlook",
+    "#gmail",
+    "#fraude",
+    "#pymes",
+    "#autonomos",
+    "#soporteinformatico",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/estafa-3-3-millones-empresa-bilbao-correo-director-financiero-reglas-ocultas-como-revisar-reglas-outlook-gmail",
+   "alt": "Carrusel de Javertix. Portada con el titular «¿Tu correo tiene reglas que no has puesto tú?». Segunda imagen, lo esencial: robaron la contraseña del director financiero con un correo falso; desde su buzón ordenaron 12 transferencias, 3,36 millones de euros; crearon reglas que borraban los correos del banco; nadie vio nada en más de 20 días. Tercera, revísalo hoy: en Outlook, Configuración, Correo, Reglas y Reenvío; en Gmail, Filtros y direcciones bloqueadas y Reenvío; si hay una regla rara, captura, cambia la contraseña y cierra sesiones; los cambios de cuenta, siempre con una llamada. Última: Javertix revisa los buzones de tu empresa.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Ciberseguridad · Correo",
+     "titulo": "¿Tu correo tiene reglas\nque no has puesto tú?",
+     "subtitulo": "Así taparon un robo de 3,3 millones a una empresa de Bilbao",
+     "foto": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo esencial",
+     "puntos": [
+      "Robaron la contraseña del **director financiero** con un correo falso",
+      "Desde su buzón real ordenaron **12 transferencias**: 3,36 millones de euros",
+      "Crearon **reglas** que borraban solos los correos del banco",
+      "Nadie vio nada en **más de 20 días**"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Revísalo hoy: 2 minutos",
+     "puntos": [
+      "**Outlook**: Configuración › Correo › **Reglas**. Mira también **Reenvío**",
+      "**Gmail**: Ajustes › **Filtros y direcciones bloqueadas**, y Reenvío",
+      "¿Una regla rara? Captura, **cambia la contraseña** y cierra sesiones",
+      "Cambios de cuenta y pagos raros: **siempre con una llamada**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "texto": "¿En tu empresa basta un correo para mover dinero?",
+     "subtexto": "En Javertix revisamos los buzones y dejamos bien puesta la doble verificación.",
+     "cta": "Soporte informático en javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-11-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-11-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-11-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-11T19:00:00+01:00",
+   "texto": "💻 «Los Mac no tienen virus». Pues la propia Apple les pone un antivirus de fábrica: se llama XProtect y su guía de seguridad dice que detecta y elimina programas maliciosos. ¿Y qué se cuela? Según el informe de Bitdefender de 2026, el 45 % de lo que detecta en Mac son troyanos y otro 34 %, publicidad no deseada. Casi nunca entran solos: los instala el usuario con una app falsa o pegando un comando que le piden en una web. Reto: ¿Mac, Windows o Linux en tu trabajo? 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#mac",
+    "#macos",
+    "#ciberseguridad",
+    "#virus",
+    "#tecnologia",
+    "#informatica",
+    "#pymes",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «¿Los Mac no tienen virus?», con el sello «¿Mito?». La mascota Jota avisa: llevan antivirus de fábrica. Apple incluye en el sistema un antivirus integrado, XProtect. Una barra con suspense revela que el 45,2 % de las detecciones en Mac son troyanos, y otro 34,4 %, publicidad no deseada. Aviso en rojo: los instalas tú, con apps falsas o comandos pegados. Qué hacer: descargar solo de sitios oficiales, no pegar comandos y actualizar.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-11-reel-mito.mp4",
+    "portada": "redes/img/2026-12-11-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2026-12-11-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-11T17:30:00+01:00",
+   "texto": "Tip rápido: ¿haces captura de toda la pantalla y luego la recortas? Windows + Mayús + S captura solo el trozo que quieres ✂️ ¿Lo conocías? Respóndenos por privado 👇",
+   "hashtags": [
+    "#tiprapido",
+    "#windows",
+    "#atajosdeteclado",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo azul. Tip rápido: «¿Capturar solo un trozo? Windows + Mayús + S». Arrastra con el ratón y captura solo lo que quieres; se copia sola y se pega con Control + V; también captura una ventana o la pantalla completa.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "✂️",
+     "titulo": "¿Captura de un trozo?\n**Win + Mayús + S**",
+     "puntos": [
+      "**Arrastra** y elige el trozo",
+      "Se copia sola: pega con **Ctrl + V**",
+      "También **una ventana** entera"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-11T13:30:00+01:00",
+   "texto": "😱 ¿Has guardado encima del documento bueno? Si el archivo está en la nube, tiene arreglo: Word y Excel guardan las últimas 25 versiones (con cuenta personal, en OneDrive) y Google Drive conserva las versiones antiguas de tus PDF y fotos 30 días o hasta que haya 100 más nuevas. Búscalo como «Historial de versiones»: en Word, pulsando el título del archivo; en Documentos de Google, en el menú Archivo; en OneDrive, con el botón derecho. Ojo: si el archivo solo está en tu disco, este truco no funciona. ¿Cuál ha sido tu peor «Guardar» sin querer? 👇",
+   "hashtags": [
+    "#trucousuario",
+    "#word",
+    "#excel",
+    "#googledrive",
+    "#onedrive",
+    "#ofimatica",
+    "#productividad",
+    "#pymes",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «¿Has guardado encima?», con el sello «tiene arreglo». La mascota Jota dice que la nube tiene máquina del tiempo. En la nube las versiones anteriores se guardan solas: Word y Excel, las últimas 25 con cuenta personal; Google Drive, 30 días o 100 versiones. Dónde está: en Word y Excel, título del archivo, Historial de versiones; en Documentos de Google, Archivo, Historial de versiones; en OneDrive, clic derecho. Aviso en rojo: si el archivo solo está en tu disco, no funciona.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-11-reel-truco.mp4",
+    "portada": "redes/img/2026-12-11-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2026-12-11-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-11T10:30:00+01:00",
+   "texto": "¿Sabías que el sonido de inicio de Windows 95 se compuso… en un Mac? 🎵 Brian Eno hizo 84 piezas y Microsoft se quedó con una. ¿Te acuerdas de cómo sonaba? Respóndenos por privado 👇",
+   "hashtags": [
+    "#sabiasque",
+    "#datocurioso",
+    "#windows95",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo amarillo. Cifra grande: 84. Texto: son las piezas que compuso Brian Eno para el sonido de inicio de Windows 95; Microsoft eligió una y él las escribió todas en un Mac. Desde 2025 se conserva en la Biblioteca del Congreso de Estados Unidos.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "84",
+     "texto": "🎵 Son las piezas que compuso **Brian Eno** para el sonido de inicio de **Windows 95**. Microsoft eligió una… y él las escribió todas **en un Mac**. Desde **2025** se conserva en la Biblioteca del Congreso estadounidense.",
+     "fuente": "Popular Science · Library of Congress (2025)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-11T09:00:00+01:00",
+   "texto": "🔑 La contraseña más usada del mundo en 2026 es… 123456. Apareció más de 7,2 millones de veces en las claves filtradas de 44 países y ha quedado primera en siete de las últimas ocho ediciones del estudio de NordPass. La segunda es «admin». Si alguna de las tuyas se parece, hoy es buen día para cambiarla por una frase larga. Reto: sin decir cuál es, ¿cuántos años tiene tu contraseña más vieja? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#contraseñas",
+    "#ciberseguridad",
+    "#sabiasque",
+    "#tecnologia",
+    "#informatica",
+    "#seguridadinformatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «La contraseña más usada del mundo, ¿cuál?». La mascota Jota avisa de que se adivina con una mano. Tras un suspense aparece la cifra 123456. Apareció 7,2 millones de veces en las filtraciones de 44 países y ha sido la número uno en 7 de 8 ediciones del estudio. Aviso en rojo: la segunda es «admin». Qué hacer: una frase larga, una clave distinta en cada sitio y doble verificación.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-11-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-11-reel-dato.mp4",
+    "portada": "redes/img/2026-12-11-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-10-app-chistera",
    "tipo": "presentacion",
@@ -3883,174 +4145,6 @@
    "video": {
     "src": "redes/img/2026-11-20-reel-dato.mp4",
     "portada": "redes/img/2026-11-20-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-19-chuleta",
-   "tipo": "tip",
-   "formato": "post",
-   "publicar": "2026-11-19T20:00:00+01:00",
-   "texto": "🌐 «No hay internet». Antes de reiniciar el router por tercera vez, estos 14 comandos te dicen dónde está el fallo: tu equipo, la red, el DNS o un puerto. En Windows y en Linux/macOS, con una guía para leer el resultado. Guárdalo 📌 y pásaselo a quien siempre dice «será el wifi». ¿Cuál usas más? 👇",
-   "hashtags": [
-    "#chuleta",
-    "#redes",
-    "#comandos",
-    "#sysadmin",
-    "#informatica",
-    "#soporteinformatico",
-    "#linux",
-    "#windows",
-    "#devops",
-    "#javertix"
-   ],
-   "alt": "Carrusel de Javertix: chuleta de 14 comandos de red. Windows: ipconfig /all, ping 1.1.1.1, tracert 1.1.1.1, nslookup, ipconfig /flushdns, netstat -ano con findstr y tnc con -Port. Linux y macOS: ip a, ping -c 4, traceroute, dig +short, ss -tulpn con grep, nc -zv y curl ifconfig.me. Cómo leerlo: si falla el ping a 1.1.1.1 no sales a internet; si va la IP pero no el nombre es el DNS; si tracert se corta en el primer salto es tu red, y más lejos, la operadora. Cierre: ¿cuál usas más?",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Chuleta",
-     "emoji": "🌐",
-     "titulo": "**14 comandos de red** para saber por qué «no hay internet»",
-     "texto": "Windows, Linux y macOS. Guárdala 📌 y desliza →"
-    },
-    {
-     "plantilla": "codigo",
-     "titulo": "En Windows",
-     "archivo": "red-windows.txt",
-     "codigo": "# MI IP, PUERTA DE ENLACE Y DNS\nipconfig /all\n# ¿SALGO A INTERNET?\nping 1.1.1.1\n# ¿DÓNDE SE CORTA?\ntracert 1.1.1.1\n# ¿RESUELVE NOMBRES?\nnslookup javertix.site\n# LIMPIAR LA CACHÉ DE DNS\nipconfig /flushdns\n# ¿QUIÉN USA ESE PUERTO?\nnetstat -ano | findstr :3306\n# ¿PUERTO ABIERTO? (PowerShell)\ntnc javertix.site -Port 443"
-    },
-    {
-     "plantilla": "codigo",
-     "titulo": "En Linux y macOS",
-     "archivo": "red-linux.txt",
-     "codigo": "# MI IP (en macOS: ifconfig)\nip a\n# ¿SALGO A INTERNET?\nping -c 4 1.1.1.1\n# ¿DÓNDE SE CORTA?\ntraceroute 1.1.1.1\n# ¿RESUELVE NOMBRES?\ndig +short javertix.site\n# ¿QUIÉN USA ESE PUERTO? (Linux)\nsudo ss -tulpn | grep :3306\n# ¿PUERTO ABIERTO?\nnc -zv javertix.site 443\n# MI IP PÚBLICA\ncurl ifconfig.me"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "azul",
-     "titulo": "Cómo leerlo",
-     "puntos": [
-      "Falla el ping a **1.1.1.1**: no sales a internet (cable, wifi o router)",
-      "Va la IP pero no el nombre: es el **DNS**",
-      "tracert se corta en el **salto 1**: tu red. Más lejos: la operadora"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "azul",
-     "texto": "¿Cuál usas más?",
-     "subtexto": "Guárdala 📌 y compártela con tu equipo."
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-19-chuleta-1.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-19-chuleta-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-19-chuleta-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-19-chuleta-4.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-19-chuleta-5.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-19-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-11-19T19:00:00+01:00",
-   "texto": "📦 Vendes un producto… y resulta que ya no quedaba. Es lo que pasa cuando el inventario vive en una libreta. Y además cuesta tiempo: 15 minutos al día contando y buscando género, si abres 300 días, son 75 horas al año, más de nueve jornadas enteras. ¿Cómo llevas el stock en tu negocio: papel, hoja de cálculo o programa? Cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
-   "hashtags": [
-    "#pymes",
-    "#autonomos",
-    "#inventario",
-    "#controldestock",
-    "#softwaredegestion",
-    "#digitalizacion",
-    "#comercio",
-    "#madrid",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/servicios",
-   "alt": "Vídeo animado de Javertix: «¿Vendes algo que ya no tienes?». Llevar el inventario en una libreta o en una hoja de cálculo que nadie actualiza: la libreta no avisa. Quince minutos al día durante 300 días son 75 horas al año; la mascota Jota calcula que son más de 9 jornadas contando cajas. Lista de soluciones: stock al día que se descuenta con cada venta, aviso de mínimos y consulta desde el móvil. Cierre: pide presupuesto en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-19-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-19-reel-pyme.mp4",
-    "portada": "redes/img/2026-11-19-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-11-19-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-19T17:30:00+01:00",
-   "texto": "Tip rápido: ¿te piden un documento escaneado y no tienes escáner? Tu móvil lo hace sin instalar nada 📄 ¿Lo conocías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#tipsinformaticos",
-    "#movil",
-    "#productividad",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo azul con el texto: ¿Escáner? Ya lo llevas encima. En iPhone: Notas, clip, Escanear documentos. En Android: Google Drive, botón de la cámara. Endereza y recorta la hoja él solo, y la puedes enviar en PDF.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "📄",
-     "titulo": "¿Escáner?\n**Ya lo llevas encima**",
-     "puntos": [
-      "**iPhone:** Notas › clip › **Escanear documentos**",
-      "**Android:** Google Drive › botón de la **cámara**",
-      "Endereza y recorta la hoja **él solo**, y sale en **PDF**"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-19-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-19-reel-sysadmin",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-19T13:30:00+01:00",
-   "texto": "💽 El disco del servidor al 100 % y tú no has subido nada. Antes de borrar a ciegas, mira el diario de systemd: por defecto puede ocupar hasta el 10 % del disco, con un tope de 4 GB. Con journalctl --disk-usage ves cuánto pesa, con --vacuum-size lo recortas y con SystemMaxUse en journald.conf no vuelve a crecer. Guárdalo 📌 Reto: ¿qué fue lo que te llenó un disco la última vez? 👇",
-   "hashtags": [
-    "#modosysadmin",
-    "#sysadmin",
-    "#linux",
-    "#systemd",
-    "#journalctl",
-    "#servidores",
-    "#devops",
-    "#ubuntu",
-    "#debian",
-    "#javertix"
-   ],
-   "alt": "Vídeo con una terminal que se escribe sola. Título: «Disco al 100 %: ¿y si son los logs?»; df -h muestra el disco lleno. La mascota Jota avisa de que el diario de journald puede ocupar hasta 4 GB. Con journalctl --disk-usage se ve que ocupa 3,9 GB; con journalctl --vacuum-size=200M se liberan 3,7 GB. Aviso en rojo: sin límite, vuelve a llenarse. Solución fija: SystemMaxUse=200M en /etc/systemd/journald.conf y reiniciar systemd-journald. Lista final: mira cuánto ocupa, recorta y pon un límite fijo.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-19-reel-sysadmin.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-19-reel-sysadmin.mp4",
-    "portada": "redes/img/2026-11-19-reel-sysadmin.jpg"
    }
   }
  ]

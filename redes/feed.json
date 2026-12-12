@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-12T06:50:51+00:00",
+ "updated": "2026-12-12T11:49:25+00:00",
  "posts": [
+  {
+   "id": "2026-12-12-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-12T21:00:00+01:00",
+   "texto": "Tres trucos para un amigo invisible sin trampas 🎩 Con Chistera fijas el día y el presupuesto para todos, quien organiza también juega sin ver el reparto, y cada persona recibe su propio enlace secreto, sin cuentas ni contraseñas. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Cuánto ponéis vosotros de presupuesto? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#regalos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android: se crea el sorteo «Navidad con los primos» para el 24 de diciembre con presupuesto de 30 €, la organizadora Alba activa «Yo también participo», se apunta a siete personas y aparece la pantalla de gestionar con un enlace secreto para cada una.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-12-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-12-app-chistera.mp4",
+    "portada": "redes/img/2026-12-12-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-12-reel-datazo",
    "tipo": "dato",
@@ -3936,63 +3963,6 @@
     "src": "redes/img/2026-11-21-reel-datazo.mp4",
     "portada": "redes/img/2026-11-21-reel-datazo.jpg"
    }
-  },
-  {
-   "id": "2026-11-21-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-21T12:00:00+01:00",
-   "texto": "👶 La primera foto digital de la historia fue de un bebé y tenía 0,03 megapíxeles. En 1957, Russell Kirsch escaneó un retrato de su hijo Walden, de tres meses: 176 píxeles de lado, 30.976 en total. Una foto de 12 megapíxeles de tu móvil tiene casi 400 veces más 📸 Reto: ¿cuántas fotos llevas en el móvil ahora mismo? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#fotografia",
-    "#fotodigital",
-    "#historiadelainformatica",
-    "#pixeles",
-    "#tecnologia",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: la primera foto digital fue de un bebé. En 1957, en Estados Unidos, Russell Kirsch escanea una foto de su hijo Walden, de tres meses. Un contador muestra que cada lado medía 176 píxeles y una barra revela el total: 30.976 píxeles, es decir, 0,03 megapíxeles. Otra cifra indica que una foto de 12 megapíxeles tiene 387 veces más. Cierra la mascota Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-21-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-21-reel-dato.mp4",
-    "portada": "redes/img/2026-11-21-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-21-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-21T10:30:00+01:00",
-   "texto": "¿Sabías que lo primero que se vendió en eBay estaba roto… y se anunciaba así? 🔦 Un puntero láser, por 14,83 dólares, en 1995. ¿Qué es lo más raro que has comprado o vendido por internet? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#ebay",
-    "#historiadeinternet",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo amarillo con la cifra 14,83 dólares en grande y el texto: es lo que se pagó en 1995 por el primer artículo vendido en eBay, un puntero láser roto, que se anunciaba así. La web todavía se llamaba Auction Web.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "14,83 $",
-     "texto": "🔦 Es lo que se pagó por el **primer artículo vendido en eBay**, en **1995**: un **puntero láser roto**… y se anunciaba así, roto. La web aún se llamaba **Auction Web**.",
-     "fuente": "eBay Inc. · Meet the Buyer of the Broken Laser Pointer (2015)"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-21-dato-historia-1.jpg"
-    }
-   ]
   }
  ]
 }

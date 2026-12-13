@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-13T06:52:01+00:00",
+ "updated": "2026-12-13T11:46:14+00:00",
  "posts": [
+  {
+   "id": "2026-12-13-app-cesta",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-13T21:00:00+01:00",
+   "texto": "La lista de la compra del piso, montada en 30 segundos ⏱️ Con Cesta creas la lista, escribes varios productos de golpe y cada uno se coloca solo en su categoría. Luego invitas a los de casa con un código o un enlace y la lista es de todos. Muy pronto en Google Play. ¿En tu piso quién se encarga de la compra? 👇",
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "alt": "Reel de Cesta, app de lista de la compra compartida, grabada en un móvil Android: se crea la lista «Casa de la playa» eligiendo un icono, se escriben de golpe manzanas, galletas y zumo y aparecen ordenados por categorías (fruta y verdura, despensa); arriba se ve el aviso para invitar a los demás con un código; después se escribe una segunda tanda con detergente, papel de cocina y lejía.",
+   "enlace": "https://javertix.site/proyectos/cesta",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-13-app-cesta.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-13-app-cesta.mp4",
+    "portada": "redes/img/2026-12-13-app-cesta.jpg"
+   }
+  },
   {
    "id": "2026-12-13-pregunta",
    "tipo": "tip",
@@ -3991,35 +4017,6 @@
    "video": {
     "src": "redes/img/2026-11-22-reel-error.mp4",
     "portada": "redes/img/2026-11-22-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-11-22-reel-noticias",
-   "tipo": "noticia",
-   "formato": "reel",
-   "publicar": "2026-11-22T12:00:00+01:00",
-   "texto": "📰 Cuatro noticias de esta semana que tocan a cualquier negocio, en 30 segundos: la policía recupera 6,4 millones de contraseñas robadas (y puedes comprobar gratis si está tu correo), un fallo sin parche permite usar un Windows 11 con la pantalla bloqueada, Windows 11 26H2 empieza a instalarse solo y Gmail activa por defecto los resúmenes con IA en las cuentas de empresa. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Cuál te pilla más de cerca? 👇",
-   "hashtags": [
-    "#noticiasdelasemana",
-    "#pymes",
-    "#autonomos",
-    "#ciberseguridad",
-    "#windows11",
-    "#gmail",
-    "#informatica",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog",
-   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes: la policía recupera 6,4 millones de contraseñas robadas y se puede comprobar si está la tuya; un fallo sin parche permite ejecutar programas en un Windows 11 bloqueado, por lo que conviene apagar o hibernar los portátiles; Windows 11 26H2 empieza a instalarse solo y conviene probarlo antes en un equipo; y Gmail activa por defecto los resúmenes con inteligencia artificial en Google Workspace. Cierre: todas en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-22-reel-noticias.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-22-reel-noticias.mp4",
-    "portada": "redes/img/2026-11-22-reel-noticias.jpg"
    }
   }
  ]

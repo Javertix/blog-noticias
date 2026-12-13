@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-12T11:49:25+00:00",
+ "updated": "2026-12-13T06:52:01+00:00",
  "posts": [
+  {
+   "id": "2026-12-13-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-13T19:30:00+01:00",
+   "texto": "Pregunta de la semana: ¿qué les pides a los Reyes para tu escritorio? 🎁 Respóndenos por privado, que queremos copiar ideas 👇",
+   "hashtags": [
+    "#preguntadelasemana",
+    "#informatica",
+    "#setup",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con la etiqueta Pregunta de la semana y el texto: ¿Qué les pides a los Reyes para tu escritorio? Monitor, teclado, silla… o un compañero que documente. Invita a responder por privado.",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "PREGUNTA DE LA SEMANA 💬",
+     "titulo": "¿Qué les pides a los Reyes para tu escritorio? 🎁",
+     "texto": "Monitor, teclado, silla… o un compañero que documente 👀\n\n**Respóndenos por privado 👇**"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-13-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-13T18:30:00+01:00",
+   "texto": "💾 «No space left on device». El servidor se para y nadie ha subido nada. Casi siempre son los registros (logs), que crecen solos: confirma qué disco está lleno con df -h, busca la carpeta culpable con du y, si es el diario de systemd, redúcelo con journalctl --vacuum-size=500M. Lo que no: borrar a mano un log que un programa tiene abierto, porque el espacio no se libera. Guárdalo para la próxima 📌 Reto: ¿cuánto ocupa tu /var/log ahora mismo? 👇",
+   "hashtags": [
+    "#errordeldia",
+    "#linux",
+    "#sysadmin",
+    "#servidores",
+    "#terminal",
+    "#programadores",
+    "#devops",
+    "#devtips",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix sobre el error «No space left on device» de Linux. Una terminal intenta crear un archivo y muestra el error en rojo, bajo el título «No space left on device». La mascota Jota avisa: casi siempre son los logs. Otra terminal ejecuta df -h y muestra el disco al 100 %; después du ordena las carpetas de /var/log por tamaño y el diario ocupa 28 GB; journalctl --vacuum-size=500M libera 27,4 GB. Aviso en rojo: no borres a mano logs en uso. Lista para que no vuelva: límite al diario con SystemMaxUse, rotación de logs y un aviso al 80 %. Cierre: un error resuelto cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-13-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-13-reel-error.mp4",
+    "portada": "redes/img/2026-12-13-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-13-reel-noticias",
+   "tipo": "noticia",
+   "formato": "reel",
+   "publicar": "2026-12-13T12:00:00+01:00",
+   "texto": "📰 A una empresa de Bilbao le han robado 3,3 millones desde el correo de su director financiero: los ladrones crearon reglas que borraban los avisos del banco. Y tres noticias más de esta semana para cualquier negocio: TeamViewer corrige un fallo de gravedad 10 sobre 10 (actualiza a la 15.84.7), la cuota de autónomos de 2027 sigue sin aprobarse pero los societarios pagarán unos 25 € más al mes, y fichar con huella vuelve a ser posible con condiciones, según la nueva guía de la AEPD. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Has mirado alguna vez las reglas de tu correo? 👇",
+   "hashtags": [
+    "#noticiasdelasemana",
+    "#pymes",
+    "#autonomos",
+    "#ciberseguridad",
+    "#teamviewer",
+    "#registrohorario",
+    "#informatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog",
+   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes y autónomos: a una empresa de Bilbao le roban 3,3 millones de euros desde el correo de su director financiero, con reglas ocultas que borraban los avisos del banco; TeamViewer corrige un fallo de gravedad 10 sobre 10 y hay que actualizar a la versión 15.84.7; la cuota de autónomos de 2027 sigue sin aprobarse, pero los societarios pagarán unos 25 euros más al mes; y la nueva guía de la AEPD vuelve a permitir fichar con huella, con condiciones y ofreciendo una alternativa. Cierre: todas en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-13-reel-noticias.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-13-reel-noticias.mp4",
+    "portada": "redes/img/2026-12-13-reel-noticias.jpg"
+   }
+  },
   {
    "id": "2026-12-12-app-chistera",
    "tipo": "presentacion",
@@ -3934,34 +4020,6 @@
    "video": {
     "src": "redes/img/2026-11-22-reel-noticias.mp4",
     "portada": "redes/img/2026-11-22-reel-noticias.jpg"
-   }
-  },
-  {
-   "id": "2026-11-21-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-21T18:30:00+01:00",
-   "texto": "🕹️ En 1972, la primera máquina de Pong se «averió» en un bar de California… porque no le cabía ni una moneda más. Era un prototipo de Atari con un cartón de leche para recoger las monedas; dos años después ya se habían vendido más de 8.000 máquinas. Reto: ¿cuál fue el primer videojuego al que jugaste? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#pong",
-    "#atari",
-    "#videojuegos",
-    "#retro",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: en 1972 un ingeniero de Atari monta un juego de prueba con dos palas y una pelota y lo dejan en un bar de California. Al poco tiempo llaman del bar: la máquina no funciona. El ingeniero la abre y la mascota Jota desvela que no estaba rota, estaba llena: el cartón de leche que recogía las monedas estaba atascado. Era el Pong; en 1974 Atari había vendido más de 8.000 máquinas.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-21-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-21-reel-datazo.mp4",
-    "portada": "redes/img/2026-11-21-reel-datazo.jpg"
    }
   }
  ]

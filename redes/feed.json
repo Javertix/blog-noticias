@@ -1,6 +1,227 @@
 {
- "updated": "2026-12-13T11:46:14+00:00",
+ "updated": "2026-12-14T07:01:09+00:00",
  "posts": [
+  {
+   "id": "2026-12-14-noticia",
+   "tipo": "noticia",
+   "publicar": "2026-12-14T20:00:00+01:00",
+   "texto": "📩 Dos SMS falsos están circulando con fuerza esta Navidad: una supuesta multa de la DGT (avisa la Guardia Civil) y un paquete de Correos retenido que se «libera» pagando 1,79 o 2,64 € (avisa el INCIBE). Los dos buscan lo mismo: que metas la tarjeta en una web falsa. Y en un negocio, la tarjeta que hay a mano suele ser la de la empresa. Cómo reconocerlos y qué hacer si ya has pagado, en el carrusel 👉 y en el blog (enlace en la bio). ¿Te ha llegado alguno estos días?",
+   "hashtags": [
+    "#ciberseguridad",
+    "#estafas",
+    "#smishing",
+    "#phishing",
+    "#navidad",
+    "#pymes",
+    "#autonomos",
+    "#incibe",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/sms-falsos-multa-dgt-paquete-correos-1-79-euros-navidad-2026-guardia-civil-incibe-que-hacer-empresa",
+   "alt": "Carrusel de Javertix. Portada con el titular «Dos SMS falsos van a por tu tarjeta». Segunda imagen, lo esencial: una falsa multa de la DGT por SMS o correo que mete prisa con un recargo; un falso paquete retenido que pide 1,79 o 2,64 euros; los dos llevan a una web falsa que pide la tarjeta; la DGT no envía multas por SMS ni correo pidiendo un pago. Tercera, qué hacer: no pulses el enlace; comprueba multas en miDGT y envíos en la web oficial; en la empresa, una sola persona paga multas y aduanas; si ya pusiste la tarjeta, llama al banco y al 017. Última: Javertix revisa la protección de móviles y correo de tu equipo.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Ciberseguridad · Estafas",
+     "titulo": "Dos SMS falsos van\na por tu tarjeta",
+     "subtitulo": "Esta Navidad: una multa de tráfico y un paquete retenido por 1,79 €",
+     "foto": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo esencial",
+     "puntos": [
+      "Falsa **multa de la DGT** por SMS o correo: mete prisa con un recargo",
+      "Falso **paquete retenido**: pide **1,79 o 2,64 €** para liberarlo",
+      "Los dos llevan a una web falsa que pide **la tarjeta**",
+      "La DGT **no envía multas** por SMS ni correo pidiendo un pago"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer",
+     "puntos": [
+      "**No pulses el enlace**: borra el mensaje y bloquea el remitente",
+      "Multas, en **miDGT**; envíos, en la web oficial. Entrando tú",
+      "En la empresa, **una sola persona** paga multas y aduanas",
+      "¿Ya pusiste la tarjeta? **Llama al banco** y al **017**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Tu equipo sabría reconocerlos?",
+     "subtexto": "Revisamos cómo están protegidos los móviles y el correo de tu empresa y preparamos una charla corta para la plantilla.",
+     "cta": "Soporte informático en javertix.site"
+    }
+   ],
+   "formato": "post",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-14-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-14-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-14-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-14-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-14T19:00:00+01:00",
+   "texto": "🔋 ¿Cuánta vida le queda a la batería de tu portátil? Windows lo lleva apuntado y te lo enseña con un comando: «powercfg /batteryreport». Te crea el archivo battery-report.html en tu carpeta de usuario; ábrelo y compara dos cifras: DESIGN CAPACITY (la capacidad de fábrica) y FULL CHARGE CAPACITY (la de hoy). Divide la segunda entre la primera y tienes su salud. Según Dell, por debajo del 40 % toca cambiarla. Guárdalo 📌 Reto: haz la cuenta y dinos qué porcentaje te sale 👇",
+   "hashtags": [
+    "#trucopro",
+    "#windows",
+    "#bateria",
+    "#portatil",
+    "#terminal",
+    "#cmd",
+    "#soporteinformatico",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Una terminal con el título «¿Cuánta vida le queda a tu batería?» escribe powercfg /batteryreport. La mascota Jota dice que Windows lo apunta todo. Otra terminal ejecuta el comando y responde que el informe se guardó en la carpeta de usuario como battery-report.html. Una lista indica las dos cifras que hay que buscar: Design Capacity, la capacidad de fábrica, y Full Charge Capacity, la de hoy. Una barra con suspense revela que, en el ejemplo, queda el 82 % de la batería original. Alerta: con menos del 40 %, a cambiarla. Cierre: un truco pro cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-14-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-14-reel-truco.mp4",
+    "portada": "redes/img/2026-12-14-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2026-12-14-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-14T17:30:00+01:00",
+   "texto": "Tip rápido: ¿copias un texto de una web y al pegarlo se te descoloca todo el documento? Pega con Ctrl + Mayús + V: entra solo el texto, sin colores, tamaños ni tipos de letra raros. Funciona en Chrome, Gmail, Documentos de Google, Teams y Word de Microsoft 365 📋 ¿Lo conocías? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#tips",
+    "#productividad",
+    "#atajosdeteclado",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿Pegas y se descoloca todo? Ctrl + Mayús + V». Tres puntos: pega solo el texto, sin formato; funciona en Chrome, Gmail, Docs y Word; en Mac, Cmd + Mayús + V.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "📋",
+     "titulo": "¿Pegas y se descoloca todo?\n**Ctrl + Mayús + V**",
+     "puntos": [
+      "Pega **solo el texto**, sin formato",
+      "En **Chrome, Gmail, Docs y Word**",
+      "En Mac: **Cmd + Mayús + V**"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-14-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-14T13:30:00+01:00",
+   "texto": "🗑️ «Vacío la papelera y ya está borrado». Pues no: el ordenador solo marca ese espacio como libre, y los datos siguen en el disco hasta que algo se escribe encima. En 2019, Blancco y Ontrack compraron 159 discos usados por internet: el 42 % guardaba datos sensibles (pasaportes escaneados, correos de empresa…), y eso que los vendedores decían haberlos borrado. En los SSD modernos se recupera mucho menos, pero no te la juegues: antes de vender o tirar un equipo, cifra el disco y restablécelo eligiendo «Limpiar la unidad». Reto: ¿qué hiciste con tu último ordenador viejo? 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#ciberseguridad",
+    "#privacidad",
+    "#borradoseguro",
+    "#protecciondedatos",
+    "#pymes",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «¿Vaciar la papelera lo borra?», con el sello «¿Mito?». La mascota Jota avisa: sigue ahí, escondido. Una lista explica que al vaciarla solo se marca el hueco como libre y los datos siguen en el disco. Un contador llega a 159 discos usados comprados por internet en un estudio de 2019 y una barra con suspense revela que el 42 % guardaba datos sensibles. Alerta en rojo: dentro había pasaportes. Lista final, antes de vender el PC: cifra el disco y restablece limpiando la unidad. Cierre: un mito informático cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-14-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-14-reel-mito.mp4",
+    "portada": "redes/img/2026-12-14-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2026-12-14-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-14T10:30:00+01:00",
+   "texto": "🔎 ¿Sabías que «Google» es un juego de palabras con el nombre de un número? Un 1 seguido de 100 ceros. Antes de llamarse así, el buscador se llamaba Backrub. ¿Te imaginas decir «búscalo en Backrub»? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#google",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «100 ceros» y el texto: son los que lleva el número que da nombre a Google, un 1 seguido de 100 ceros; antes, el buscador se llamaba Backrub.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "100 ceros",
+     "texto": "🔎 Son los que lleva el número que da nombre a **Google**: un **1 seguido de 100 ceros**. Antes, el buscador se llamaba **Backrub**.",
+     "fuente": "Google · Nuestra historia (about.google)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-14-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-14T09:00:00+01:00",
+   "texto": "🎴 Nintendo nació en 1889, el mismo año que se inauguró la Torre Eiffel. Y no, no vendía consolas: Fusajiro Yamauchi empezó fabricando en Kioto unas cartas japonesas llamadas hanafuda. En 1902 hizo las primeras cartas occidentales de Japón y hasta 1977 no lanzó sus primeras consolas domésticas: 88 años después. Reto: ¿cuál fue tu primera consola? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#nintendo",
+    "#videojuegos",
+    "#historiadelatecnologia",
+    "#sabiasque",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «Nintendo nació en 1889». Una escena sitúa París en 1889, el año de la Torre Eiffel. La mascota Jota avisa: no vendía consolas, vendía cartas. Escena en Kioto con las cartas japonesas hanafuda. Un contador llega a 1902, año de las primeras cartas occidentales de Japón. Una barra con suspense revela que tardó 88 años en lanzar su primera consola, en 1977. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-14-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-14-reel-dato.mp4",
+    "portada": "redes/img/2026-12-14-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-13-app-cesta",
    "tipo": "presentacion",
@@ -3960,63 +4181,6 @@
    "video": {
     "src": "redes/img/2026-11-23-reel-dato.mp4",
     "portada": "redes/img/2026-11-23-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-22-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-22T19:30:00+01:00",
-   "texto": "Pregunta de la semana: ¿cuántas pestañas tienes abiertas ahora mismo? 🗂️ Respóndenos por privado, que no juzgamos 👇",
-   "hashtags": [
-    "#preguntadelasemana",
-    "#productividad",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la etiqueta Pregunta de la semana y el texto: ¿Cuántas pestañas tienes abiertas ahora mismo? Sin cerrar ninguna antes de contar. Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta de la semana 💬",
-     "titulo": "¿Cuántas **pestañas** tienes abiertas ahora mismo? 🗂️",
-     "texto": "No vale cerrar ninguna antes de contar… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-22-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-22-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-22T18:30:00+01:00",
-   "texto": "🚫 «Blocked by CORS policy»: en Postman funciona y en el navegador no. Tu servidor no está roto: el navegador solo deja leer respuestas de otro origen si el servidor le da permiso, y otro puerto ya es otro origen. Se arregla en el servidor, con la cabecera Access-Control-Allow-Origin y el origen exacto de tu web (el asterisco, mejor no: abre la puerta a cualquier web). Guárdalo para la próxima 📌 Reto: ¿cuántas horas te ha robado CORS en tu vida? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#cors",
-    "#programacion",
-    "#desarrolloweb",
-    "#desarrolladores",
-    "#backend",
-    "#frontend",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre el error de CORS. La consola del navegador muestra en rojo que una petición a localhost:8080 ha sido bloqueada por la política CORS. Se explica que la web en localhost:3000 y el servidor en localhost:8080 son orígenes distintos, se comprueba con curl que falta la cabecera Access-Control-Allow-Origin y se muestra la respuesta ya corregida. Aviso final: no usar el asterisco.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-22-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-22-reel-error.mp4",
-    "portada": "redes/img/2026-11-22-reel-error.jpg"
    }
   }
  ]

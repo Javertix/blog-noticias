@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-14T07:01:09+00:00",
+ "updated": "2026-12-14T11:46:45+00:00",
  "posts": [
+  {
+   "id": "2026-12-14-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-14T21:00:00+01:00",
+   "texto": "Antes: papelitos en un bol y alguien que siempre miraba 🙈 Ahora: Ana apunta a la familia en Chistera, le da a sortear y el reparto lo hace el servidor, sin que nadie lo vea, ni siquiera ella. Cada uno toca su chistera, descubre a quién le regala y rellena su lista de deseos 🎩 Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Vosotros seguís con papelitos o ya os habéis pasado al móvil? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#regalos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android: empieza con «Antes: papelitos en un bol»; después, en el sorteo «Navidad con los primos», Ana se apunta y escribe de golpe a Nuria, Alex, Dani y Lorena, pulsa hacer el sorteo, aparece «¡Sorteo hecho!» y al tocar la chistera sale con confeti «Le regalas a Alex», con la lista de deseos debajo.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-14-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-14-app-chistera.mp4",
+    "portada": "redes/img/2026-12-14-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-14-noticia",
    "tipo": "noticia",
@@ -4124,63 +4151,6 @@
    "video": {
     "src": "redes/img/2026-11-23-reel-mito.mp4",
     "portada": "redes/img/2026-11-23-reel-mito.jpg"
-   }
-  },
-  {
-   "id": "2026-11-23-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-23T10:30:00+01:00",
-   "texto": "💬 El primer mensaje de la red que dio origen a internet fue «LO»… porque el sistema se colgó a media palabra. ¿Lo sabías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#internet",
-    "#arpanet",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo. En grande, las letras «LO». Debajo: es el primer mensaje enviado por ARPANET, la red que dio origen a internet, el 29 de octubre de 1969; querían escribir «LOG» y el sistema se colgó antes de la tercera letra. Fuente: UCLA.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "Dato curioso",
-     "cifra": "«LO»",
-     "texto": "Es el **primer mensaje** de la red que dio origen a internet (ARPANET), el **29 de octubre de 1969**. Querían escribir **«LOG»**… y el sistema **se colgó** antes de la tercera letra.",
-     "fuente": "UCLA · historia de ARPANET"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-23-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-23-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-23T09:00:00+01:00",
-   "texto": "🐧 Los 500 superordenadores más potentes del mundo usan el mismo sistema operativo… y es gratis. Desde noviembre de 2017, todos funcionan con Linux, que nació en 1991 como el pasatiempo de un estudiante finlandés. El número 1 de la lista de este mes hace 2,2 trillones de operaciones por segundo. Reto: ¿has usado Linux alguna vez? Cuéntanos con cuál empezaste 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#linux",
-    "#superordenadores",
-    "#top500",
-    "#softwarelibre",
-    "#tecnologia",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Pregunta inicial: los 500 ordenadores más potentes, ¿qué sistema usan? La mascota Jota avisa de que no es el de tu oficina. Un contador muestra los 2,2 exaflops del número 1, en China. Una barra con suspense revela que los 500 usan Linux, desde 2017. Una escena recuerda que nació en Helsinki en 1991 como un pasatiempo y una lista indica que también es el núcleo de Android. Cierra Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-23-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-23-reel-dato.mp4",
-    "portada": "redes/img/2026-11-23-reel-dato.jpg"
    }
   }
  ]

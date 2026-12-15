@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-15T07:00:09+00:00",
+ "updated": "2026-12-15T11:52:19+00:00",
  "posts": [
+  {
+   "id": "2026-12-15-app-cuadrilla",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-15T21:00:00+01:00",
+   "texto": "Viaje a Lisboa, cuatro amigos y a la vuelta nadie se acuerda de quién pagó qué 🧳💶 Con Cuadrilla, Diego monta el grupo en segundos, apunta el alojamiento y la app lo reparte sola entre los cuatro: al momento ve lo que le deben y cómo saldarlo con el mínimo de pagos. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿En tu grupo quién adelanta siempre el dinero del viaje? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cuadrilla",
+   "alt": "Reel de la app Cuadrilla grabada en un móvil Android: se crea el grupo «Viaje a Lisboa» con cuatro personas, se apunta un alojamiento de 48 euros que se reparte a 12 euros por cabeza y el grupo muestra un saldo de +36 euros y el botón «Cómo saldar · 3 pagos». Cierra con el logo de Javertix.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-15-app-cuadrilla.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-15-app-cuadrilla.mp4",
+    "portada": "redes/img/2026-12-15-app-cuadrilla.jpg"
+   }
+  },
   {
    "id": "2026-12-15-reel-datazo",
    "tipo": "dato",
@@ -4080,63 +4106,6 @@
    "video": {
     "src": "redes/img/2026-11-24-reel-pyme.mp4",
     "portada": "redes/img/2026-11-24-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-11-24-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-24T10:30:00+01:00",
-   "texto": "🖱️ El 44 % de quienes vieron uno de los primeros anuncios de la web hicieron clic. Era 1994 y un banner todavía era una novedad. ¿Cuándo fue la última vez que pulsaste un anuncio a propósito? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#internet",
-    "#publicidad",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo. Cifra grande: 44 %. Texto: es la gente que hizo clic en uno de los primeros anuncios de la web, publicado en HotWired el 27 de octubre de 1994, según la agencia que lo creó. Decía: «¿Alguna vez has hecho clic aquí? Lo harás».",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "44 %",
-     "texto": "🖱️ Es la gente que **hizo clic** en uno de los **primeros anuncios de la web**, el **27 de octubre de 1994**, según la agencia que lo creó. Decía: «¿Alguna vez has hecho clic aquí? **Lo harás**».",
-     "fuente": "Digiday · Guinness World Records"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-24-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-24-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-24T09:00:00+01:00",
-   "texto": "🏝️ Hay un país que vive, en parte, de dos letras: .tv. Tuvalu, un archipiélago del Pacífico con unos 11.000 habitantes, alquila su dominio de internet a webs de vídeo de todo el mundo por unos 5 millones de dólares al año: en 2020, una doceava parte de la renta del país. Con el primer millón pagó su entrada en la ONU. Reto: ¿qué dominio raro has visto últimamente? Cuéntanoslo 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#internet",
-    "#dominios",
-    "#tuvalu",
-    "#tecnologia",
-    "#sabiasque",
-    "#curiosidades",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Texto inicial: «Un país vive de dos letras». La mascota Jota revela que son .tv. Un contador muestra los 11.000 habitantes de Tuvalu, una escena explica que .tv es su código de país en internet, una barra con suspense revela que cobra unos 5 millones de dólares al año por alquilarlo, una cifra indica que era 1 de cada 12 dólares de la renta nacional y una escena recuerda que con el primer millón entró en la ONU en 2000. Cierra Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-24-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-24-reel-dato.mp4",
-    "portada": "redes/img/2026-11-24-reel-dato.jpg"
    }
   }
  ]

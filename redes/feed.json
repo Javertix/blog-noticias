@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-14T11:46:45+00:00",
+ "updated": "2026-12-15T07:00:09+00:00",
  "posts": [
+  {
+   "id": "2026-12-15-reel-datazo",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-15T19:00:00+01:00",
+   "texto": "🧱 El Tetris se creó en un ordenador sin gráficos… y su autor tardó doce años en cobrar. En 1984, Alexéi Pázhitnov lo programó en un Electronika 60 de la Academia de Ciencias soviética, dibujando las piezas con caracteres del teclado. El nombre mezcla «tetra» (cuatro) y tenis, su deporte favorito. Los derechos eran del Estado, así que no vio un rublo hasta 1996. Reto: ¿cuál es tu récord de líneas? 👇",
+   "hashtags": [
+    "#datazoit",
+    "#tetris",
+    "#historiadelainformatica",
+    "#videojuegos",
+    "#retro",
+    "#datoscuriosos",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix que cuenta la historia del Tetris: «Tetris se creó sin gráficos», Moscú, 1984. Un programador soviético inventa un juego de piezas que caen y las dibuja con caracteres del teclado en una terminal. La mascota Jota explica que el nombre mezcla tetra y tenis. Sus compañeros lo copian por toda la Academia. Una alerta roja: él no cobró nada. Un contador marca 12 años hasta que empezó a cobrar, en 1996.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-15-reel-datazo.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-15-reel-datazo.mp4",
+    "portada": "redes/img/2026-12-15-reel-datazo.jpg"
+   }
+  },
+  {
+   "id": "2026-12-15-meme",
+   "tipo": "meme",
+   "formato": "historia",
+   "publicar": "2026-12-15T17:30:00+01:00",
+   "texto": "«Humano en el bucle», lo llaman 🙃 Etiqueta a quien hoy solo ha pulsado «Aceptar».",
+   "hashtags": [
+    "#humorinformatico",
+    "#programacion",
+    "#inteligenciaartificial",
+    "#javertix"
+   ],
+   "alt": "Meme con aspecto de editor de código sobre fondo oscuro, titulado «Humano en el bucle, 2026». El archivo jornada.py define una función en la que, mientras haya café, la IA escribe el código, la IA lo revisa, la IA escribe los tests y yo pulso «Aceptar». Los comentarios finales dicen: «Cargo: ingeniero sénior. Mi suplente en vacaciones: un pisapapeles sobre el Intro».",
+   "tendencia": {
+    "formato": "El programador reducido a pulsar «aprobar» para la IA («humano en el bucle») y la revisión de código hecha por IA, de lo más visto estas semanas; remate en el comentario final · plantilla codigo",
+    "fuente": "https://programmerhumor.io/memes/2026"
+   },
+   "diapositivas": [
+    {
+     "plantilla": "codigo",
+     "fondo": "oscuro",
+     "titulo": "«Humano en el bucle», 2026",
+     "archivo": "jornada.py",
+     "codigo": "def jornada_2026():\n    while cafe:\n        ia.escribir_codigo()\n        ia.revisar_codigo()\n        ia.escribir_tests()\n        yo.pulsar(\"Aceptar\")\n\n# Cargo: ingeniero sénior\n# Mi suplente en vacaciones:\n# un pisapapeles sobre el Intro"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-15-meme-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-15T13:30:00+01:00",
+   "enlace": "https://javertix.site/servicios",
+   "texto": "🔎 Si tu negocio sale en la segunda página de Google, casi nadie lo ve: solo el 0,63 % de quienes buscan hace clic en algo de la página 2, según un estudio con 4 millones de resultados. El primer resultado se lleva el 27,6 % de los clics. Tres cosas que ayudan a subir: la ficha de Google completa (es gratis), una web rápida en el móvil y una página por cada servicio. ¿En qué página sales tú si buscas tu oficio y tu barrio? Haz la prueba y cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
+   "hashtags": [
+    "#pymes",
+    "#autonomos",
+    "#posicionamientoweb",
+    "#seo",
+    "#paginasweb",
+    "#negociolocal",
+    "#marketingdigital",
+    "#madrid",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿Sales en la página 2 de Google?». La mascota Jota avisa de que ahí no mira casi nadie. Un estudio analizó 4 millones de resultados y una barra con suspense revela que solo el 0,63 % hace clic en la segunda página, mientras que el primer resultado se lleva el 27,6 %. Lista de soluciones: ficha de Google, web rápida y una página por servicio. Cierre: pide presupuesto en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-15-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-15-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-15-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-15-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-15T10:30:00+01:00",
+   "texto": "📶 «Wi-Fi» no son las siglas de nada. ¿Tú también creías que era «Wireless Fidelity»? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datoscuriosos",
+    "#wifi",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo y un emoji de señal inalámbrica. Dato curioso: «Wi-Fi» no son las siglas de nada. Es una marca inventada en 1999 porque el nombre técnico, IEEE 802.11b Direct Sequence, no había quien lo dijera. Lo de «Wireless Fidelity» fue un eslogan añadido después.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "emoji": "📶",
+     "texto": "**«Wi-Fi» no son las siglas de nada.** Es una marca inventada en **1999** porque el nombre técnico, «IEEE 802.11b Direct Sequence», no había quien lo dijera. Lo de **«Wireless Fidelity»** fue un eslogan que se añadió después.",
+     "fuente": "Merriam-Webster · Phil Belanger (Wi-Fi Alliance)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-15-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-15T09:00:00+01:00",
+   "texto": "⏰ El 19 de enero de 2038, a las 03:14:07 (UTC), millones de relojes informáticos se quedan sin números. Muchos sistemas cuentan el tiempo en segundos desde 1970 y, con 32 bits, el contador solo llega a 2.147.483.647: un segundo después, el reloj salta a diciembre de 1901. Tu móvil y tu PC actuales ya usan 64 bits y están a salvo; el riesgo está en aparatos antiguos que nadie actualiza. Reto: ¿qué edad tendrás tú ese día? Cuéntanoslo 👇",
+   "hashtags": [
+    "#datoscuriosos",
+    "#informatica",
+    "#efecto2038",
+    "#tecnologia",
+    "#programacion",
+    "#sabiasque",
+    "#curiosidades",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «En 2038 se acaba el tiempo». La mascota Jota aclara que a muchos relojes informáticos no les caben más segundos. Cuentan el tiempo desde 1970 y, con 32 bits, una barra con suspense revela el tope: 2.147 millones de segundos. Una alerta roja avisa de que el reloj salta a 1901. Lista final: móviles y ordenadores actuales, a salvo con 64 bits; aparatos antiguos, en riesgo.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-15-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-15-reel-dato.mp4",
+    "portada": "redes/img/2026-12-15-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-14-app-chistera",
    "tipo": "presentacion",
@@ -3990,167 +4137,6 @@
    "video": {
     "src": "redes/img/2026-11-24-reel-dato.mp4",
     "portada": "redes/img/2026-11-24-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-23-noticia",
-   "tipo": "noticia",
-   "publicar": "2026-11-23T20:00:00+01:00",
-   "texto": "🗄️ ¿Tienes un NAS Synology en la oficina? Toca actualizar: el fabricante ha corregido un fallo crítico (9,8 sobre 10) que permite leer y escribir archivos del equipo sin usuario ni contraseña. Y, la misma semana, se ha confirmado que se está atacando un fallo de 2024 en los NAS que nunca se actualizaron. Qué versión instalar, en el carrusel 👉 y el paso a paso completo, en el blog (enlace en la bio). ¿Cuánto lleva el tuyo sin actualizar?",
-   "hashtags": [
-    "#synology",
-    "#nas",
-    "#ciberseguridad",
-    "#copiasdeseguridad",
-    "#actualizaciones",
-    "#pymes",
-    "#autonomos",
-    "#soporteinformatico",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/synology-dsm-fallo-critico-oauth-cve-2026-120382-sa-26-21-actualizar-7-4-1-90080-2-nas",
-   "alt": "Carrusel de Javertix. Portada con el titular «¿Tienes un NAS Synology? Actualízalo hoy». Segunda imagen: lo esencial, un fallo crítico de 9,8 sobre 10 permite leer y escribir archivos sin contraseña, afecta a DSM 7.1 a 7.4 y a BeeStation, y se está atacando un fallo de 2024 en los NAS sin actualizar. Tercera: qué hacer, mirar la versión en el Centro de información, instalar la 7.4.1-90080-2 o la 7.3.2-86009-6, y hacerlo fuera del horario de trabajo. Última: Javertix revisa y actualiza tu NAS.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Sistemas · Seguridad",
-     "titulo": "¿Tienes un NAS Synology?\nActualízalo hoy",
-     "subtitulo": "Un fallo crítico deja leer y escribir tus archivos sin contraseña",
-     "foto": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "Fallo **crítico (9,8 sobre 10)**: leer y escribir archivos del NAS **sin contraseña**",
-      "Afecta a **DSM 7.1 a 7.4** y a BeeStation",
-      "Además, se está atacando un fallo de **2024** en los NAS que nunca se actualizaron"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer",
-     "puntos": [
-      "Mira tu versión: Panel de control › **Centro de información**",
-      "DSM 7.4: instala la **7.4.1-90080-2** o posterior",
-      "DSM 7.3: la **7.3.2-86009-6**. ¿DSM 7.2? Sube a esa",
-      "Hazlo **fuera del horario**: el NAS se reinicia"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿Cuánto lleva tu NAS sin actualizar?",
-     "subtexto": "Lo revisamos, lo actualizamos y comprobamos que tus copias funcionan.",
-     "cta": "Servidores y soporte en javertix.site"
-    }
-   ],
-   "formato": "post",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-23-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-11-23-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-23-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-23-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-23-reel-truco",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-23T19:00:00+01:00",
-   "texto": "🔎 100 commits desde la última versión que funcionaba y uno lo ha roto todo. No los revises uno a uno: git bisect hace una búsqueda binaria y lo encuentra en unas 7 pruebas. Y con «git bisect run» más tu comando de tests, lo hace él solo. Al terminar, «git bisect reset». Guárdalo para el próximo fallo misterioso 📌 Reto: ¿cuál es el fallo que más te ha costado encontrar?",
-   "hashtags": [
-    "#trucopro",
-    "#git",
-    "#gitbisect",
-    "#programacion",
-    "#desarrolloweb",
-    "#devtips",
-    "#terminal",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Una terminal con el título «100 commits. ¿Cuál lo rompió?» muestra un test fallido y 100 commits desde la versión 1.0. La mascota Jota dice que no hay que revisarlos uno a uno. Otra terminal escribe git bisect start, bad y good, y Git responde que quedan 49 revisiones y unos 6 pasos. Una barra revela que bastan 7 pruebas. Después, git bisect run npm test señala el primer commit malo. Una alerta recuerda terminar con git bisect reset. Cierra Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-23-reel-truco.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-23-reel-truco.mp4",
-    "portada": "redes/img/2026-11-23-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-11-23-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-23T17:30:00+01:00",
-   "texto": "📊 ¿Separando nombres y apellidos a mano en Excel? Escribe el primero y pulsa Ctrl + E: el resto se rellena solo. ¿Lo conocías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#excel",
-    "#trucosexcel",
-    "#productividad",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo azul. Tip rápido: «¿Separar datos a mano en Excel? Ctrl + E». Tres puntos: escribe tú el primer ejemplo, pulsa Ctrl + E y Excel rellena el resto, y sirve para separar, unir o dar formato a nombres, teléfonos o fechas.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "📊",
-     "titulo": "¿Separar datos a mano en Excel?\n**Ctrl + E**",
-     "puntos": [
-      "Escribe tú el **primer ejemplo**",
-      "**Ctrl + E** y Excel **rellena el resto**",
-      "También **une** y **da formato**"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-23-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-23-reel-mito",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-23T13:30:00+01:00",
-   "texto": "🔑 «Cambia la contraseña cada 90 días». Pues la guía oficial de Estados Unidos (NIST, 2025) dice justo lo contrario: nada de cambios por calendario, porque acabamos poniendo la misma con un 1 al final. Lo que protege es la longitud (15 caracteres o más si solo usas contraseña) y cambiarla solo cuando se filtra. Reto: sin decirnos cuál, ¿cuántos caracteres tiene tu contraseña más larga? 👇",
-   "hashtags": [
-    "#mitooverdad",
-    "#contraseñas",
-    "#ciberseguridad",
-    "#seguridadinformatica",
-    "#pymes",
-    "#autonomos",
-    "#tecnologia",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Pregunta con sello «¿Mito?»: ¿cambiar la clave cada 90 días? La mascota Jota avisa: acabas poniendo la misma con un 1 al final. Se cita la guía del NIST de 2025: sin cambios por calendario. Una barra con suspense revela el mínimo recomendado: 15 caracteres. Una alerta roja: si se ha filtrado, cámbiala ya. Lista final: frase larga, gestor de contraseñas y verificación en dos pasos. Cierra Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-23-reel-mito.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-23-reel-mito.mp4",
-    "portada": "redes/img/2026-11-23-reel-mito.jpg"
    }
   }
  ]

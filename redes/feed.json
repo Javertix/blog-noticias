@@ -1,6 +1,219 @@
 {
- "updated": "2026-12-15T11:52:19+00:00",
+ "updated": "2026-12-16T06:59:46+00:00",
  "posts": [
+  {
+   "id": "2026-12-16-noticia",
+   "tipo": "noticia",
+   "publicar": "2026-12-16T20:00:00+01:00",
+   "texto": "📈 Tu factura de móvil y fibra sube en enero: Vodafone el día 1 (3,1 % de media), Orange el 11 (3 %) y Movistar el 13 (3,2 %). La tarifa Negocio Ilimitable de Vodafone, pensada para autónomos, es de las que más suben: 3,48 € al mes, casi 42 € al año. Es el mejor momento para revisar qué pagas, tachar lo que ya no usas y negociar. Lo contamos paso a paso (enlace en la bio). ¿Ya te ha llegado el aviso? 👇",
+   "hashtags": [
+    "#autonomos",
+    "#pymes",
+    "#telefonia",
+    "#fibra",
+    "#subidadeprecios",
+    "#ahorro",
+    "#negocios",
+    "#actualidad",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/vodafone-sube-precios-1-enero-2027-orange-11-enero-negocio-ilimitable-que-revisar-factura-autonomos-pymes",
+   "alt": "Carrusel de Javertix en cuatro diapositivas. Portada sobre una foto de un portátil: «Tu factura de móvil y fibra sube en enero: revísala ya». Segunda, «Cuánto y cuándo»: Vodafone el 1 de enero, 3,1 % de media; Negocio Ilimitable, 3,48 euros más al mes; Orange el 11 de enero, 3 %; Movistar el 13 de enero, 3,2 %. Tercera, «Qué hacer esta semana»: localizar el aviso, tachar lo que no se usa, llamar y negociar, y recordar que hay un mes para irse sin penalización. Cierre: Javertix deja la red como estaba si cambias de operador.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Actualidad",
+     "titulo": "Tu factura de móvil y fibra sube en enero: revísala ya",
+     "subtitulo": "Vodafone el día 1, Orange el 11 y Movistar el 13",
+     "foto": "https://images.unsplash.com/photo-1784334312040-5b3d4cf78b88?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Cuánto y cuándo",
+     "puntos": [
+      "**Vodafone:** 1 de enero, +3,1 % de media",
+      "**Negocio Ilimitable:** +3,48 € al mes, casi 42 € al año",
+      "**Orange:** 11 de enero, +3 % (de 1 a 7 € al mes)",
+      "**Movistar:** 13 de enero, +3,2 %"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer esta semana",
+     "puntos": [
+      "**Busca el aviso:** fecha exacta e importe nuevo",
+      "**Tacha lo que no usas:** líneas, tele y extras",
+      "**Llama y negocia:** qué te ofrecen por quedarte",
+      "**¿Te vas?** Hay un mes sin penalización tras el aviso"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Cambias de operador? Dejamos tu red como estaba",
+     "subtexto": "Router, Wi-Fi, IP fija, datáfono y centralita: soporte informático para pymes y autónomos",
+     "cta": "javertix.site"
+    }
+   ],
+   "formato": "post",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-16-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1784334312040-5b3d4cf78b88?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-16-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-16-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-16-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-reel-estafa",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-16T19:00:00+01:00",
+   "texto": "📞 «Le llamamos del soporte técnico: su ordenador tiene un virus». Si tú no has pedido ayuda, es una estafa: el falso técnico te hace instalar un programa de control remoto y, con él, ve tus archivos, tus contraseñas guardadas y hasta tu banco. Cuelga, no instales nada y llama tú a tu informático de confianza. ¿Ya les diste acceso? Desconecta internet, cambia las contraseñas y llama al 017 de INCIBE: es gratis. ¿Te han llamado alguna vez? Cuéntanoslo 👇",
+   "hashtags": [
+    "#ciberseguridad",
+    "#estafas",
+    "#falsotecnico",
+    "#pymes",
+    "#autonomos",
+    "#seguridadinformatica",
+    "#incibe",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «Su ordenador tiene un virus», con un teléfono y el sello «¿Estafa?». La mascota Jota avisa de que el virus lo traen ellos. Una escena muestra al falso técnico pidiendo instalar un programa de control remoto y una alerta roja avisa de que así les das el control total. Una lista da las señales (llaman sin pedirlo, meten prisa y miedo, piden acceso remoto) y otra qué hacer (cuelga, no instales nada, llama tú al técnico). Después aparece el 017, la línea gratuita de ayuda de INCIBE. Cierra Jota: una estafa desmontada cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-16-reel-estafa.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-16-reel-estafa.mp4",
+    "portada": "redes/img/2026-12-16-reel-estafa.jpg"
+   }
+  },
+  {
+   "id": "2026-12-16-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-16T17:30:00+01:00",
+   "texto": "Pregunta del miércoles: ¿qué fallo o avería te ha costado más horas este año? 🐛 Respóndenos por privado, que aquí nadie juzga 👇",
+   "hashtags": [
+    "#informatica",
+    "#programacion",
+    "#soporteinformatico",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo claro. Etiqueta «Pregunta para la comunidad» y, en grande: «¿Qué fallo o avería te ha costado más horas este año?». Debajo: «Ese que al final era una tontería…» y «Respóndenos por privado».",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "PREGUNTA PARA LA COMUNIDAD 💬",
+     "titulo": "¿Qué fallo o avería te ha costado más horas este año? 🐛",
+     "texto": "Ese que al final era una tontería… 👀\n\n**Respóndenos por privado 👇**"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-16-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-16T13:30:00+01:00",
+   "texto": "😱 «You are in 'detached HEAD' state». Git te suelta esto y parece que has roto el repositorio. No has roto nada: estás mirando un commit antiguo, fuera de cualquier rama. El peligro viene después: lo que guardes ahí se queda huérfano al salir. Si has hecho cambios, «git switch -c rescate» los mete en una rama; si solo mirabas, «git switch -» te devuelve a la tuya. Reto: ¿cuántos commits has perdido así? Confiesa 👇",
+   "hashtags": [
+    "#git",
+    "#programacion",
+    "#desarrolloweb",
+    "#errordeldia",
+    "#developers",
+    "#devtips",
+    "#terminal",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Arranca con una terminal: tras «git checkout 1edd78a» aparece en rojo «You are in 'detached HEAD' state» bajo el título «¿Detached HEAD?». La mascota Jota aclara que no has roto nada. Una escena explica que estás en un commit suelto, sin rama, y una alerta avisa de que los commits que hagas ahí se quedan huérfanos. Dos terminales enseñan la solución: «git switch -c rescate» para guardar los cambios en una rama y «git switch -» para volver. Una lista lo resume y cierra Jota: un error resuelto cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-16-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-16-reel-error.mp4",
+    "portada": "redes/img/2026-12-16-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-16-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-16T10:30:00+01:00",
+   "texto": "🙂 El primer emoticono tiene fecha y hora: 19 de septiembre de 1982, a las 11:44. Lo propuso un profesor para marcar las bromas en un foro de su universidad. ¿Tú eres más de :-) o de emoji? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Historia con fondo amarillo de Javertix. En grande, el emoticono :-) y el texto: «El primer emoticono se escribió el 19 de septiembre de 1982, a las 11:44. Lo propuso Scott Fahlman para marcar las bromas en un foro de su universidad». Fuente: Carnegie Mellon University.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "etiqueta": "¿SABÍAS QUE…?",
+     "cifra": ":-)",
+     "texto": "El primer emoticono se escribió el **19 de septiembre de 1982**, a las 11:44. Lo propuso Scott Fahlman para marcar las bromas en un foro de su universidad.",
+     "fuente": "Carnegie Mellon University (cs.cmu.edu)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-16-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-16T09:00:00+01:00",
+   "texto": "🐧 Los 500 superordenadores más potentes del mundo usan el mismo sistema operativo: Linux. Los 500, sin excepción, y así en todas las listas desde noviembre de 2017. En 1998 solo había uno. El número uno actual, en China, supera los 2 trillones de operaciones por segundo… y también lleva Linux. Reto: ¿en cuántos aparatos de tu casa crees que hay un Linux escondido? Cuéntanoslo 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#linux",
+    "#superordenadores",
+    "#informatica",
+    "#tecnologia",
+    "#sabiasque",
+    "#top500",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «Los 500 más potentes usan lo mismo». La mascota Jota avisa de que no es el sistema de tu portátil. Una barra con suspense revela que 500 de los 500 superordenadores más potentes usan Linux. Después se ve que el pleno dura desde noviembre de 2017, que en junio de 1998 solo había 1 de 500 y que el número uno, LineShine (China), alcanza 2,2 exaflops. Una escena recuerda que Android también lleva Linux. Cierra Jota: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-16-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-16-reel-dato.mp4",
+    "portada": "redes/img/2026-12-16-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-15-app-cuadrilla",
    "tipo": "presentacion",
@@ -3991,121 +4204,6 @@
    "video": {
     "src": "redes/img/2026-11-25-reel-dato.mp4",
     "portada": "redes/img/2026-11-25-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-24-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-24T19:00:00+01:00",
-   "texto": "🎩 El primer hackeo público de la historia fue en 1903, sin un solo ordenador… y lo hizo un mago. Marconi aseguraba que nadie podía colarse en su telégrafo sin hilos; en plena demostración en Londres, el aparato empezó a escribir «ratas» y un poema burlándose de él. El culpable, Nevil Maskelyne, lo confesó en el periódico: quería demostrar que no era tan seguro. Reto: ¿qué cosa «imposible de piratear» crees que caerá la próxima? 👇",
-   "hashtags": [
-    "#historiadelainformatica",
-    "#ciberseguridad",
-    "#hacking",
-    "#marconi",
-    "#datocurioso",
-    "#tecnologia",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Texto inicial: «El primer hackeo fue en 1903». La mascota Jota adelanta que el pirata era un mago. Varias escenas con emojis cuentan que Marconi decía que nadie podía interceptar su telégrafo sin hilos, que en la demostración de Londres el aparato empezó a escribir solo la palabra «RATS» y un poema contra él, y que el culpable fue el mago e inventor Nevil Maskelyne, que lo confesó en el periódico. Cierra Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-24-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-24-reel-datazo.mp4",
-    "portada": "redes/img/2026-11-24-reel-datazo.jpg"
-   }
-  },
-  {
-   "id": "2026-11-24-meme",
-   "tipo": "meme",
-   "formato": "historia",
-   "publicar": "2026-11-24T17:30:00+01:00",
-   "texto": "«Yo no he tocado nada», versión con pruebas 🙃 Etiqueta a quien lo dice siempre con total seguridad.",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#git",
-    "#javertix"
-   ],
-   "alt": "Meme con forma de terminal titulado «Yo no he tocado nada». El primer comando de git muestra que el último cambio es de «yo, hace 6 minutos». El segundo muestra su mensaje: «cambio mínimo, no hace falta probar». El tercero deshace el cambio y la última línea dice: «y aquí no ha pasado nada».",
-   "tendencia": {
-    "formato": "Producción que se rompe «sin que nadie haya tocado nada» y la fragilidad de los despliegues (tema repetido esta semana) · plantilla terminal",
-    "fuente": "https://thecodinglove.com/"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "terminal",
-     "fondo": "oscuro",
-     "titulo": "«Yo no he tocado nada»",
-     "ventana": "martes-17-30",
-     "prompt": "$",
-     "lineas": [
-      {
-       "cmd": "git log -1 --format=\"%an · %ar\""
-      },
-      {
-       "out": "yo · hace 6 minutos",
-       "color": "warn"
-      },
-      {
-       "cmd": "git log -1 --format=%s"
-      },
-      {
-       "out": "cambio mínimo, no hace falta probar",
-       "color": "error"
-      },
-      {
-       "cmd": "git revert HEAD --no-edit"
-      },
-      {
-       "out": "[main 4f2a9c1] Revert \"cambio…\"",
-       "color": "gris"
-      },
-      {
-       "out": "# y aquí no ha pasado nada",
-       "color": "ok"
-      }
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-24-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-24-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-11-24T13:30:00+01:00",
-   "texto": "⌨️ Si copias a mano los pedidos de un programa a otro, a 3 minutos por pedido y 20 al día, se te van 250 horas al año: más de 30 jornadas enteras tecleando lo que ya estaba escrito. Y cada copia es una ocasión para equivocarse. Cuando los programas se pasan los datos solos, ese tiempo vuelve a ser tuyo. ¿Qué dato copias tú a mano todos los días? Cuéntanoslo 👇",
-   "hashtags": [
-    "#pymes",
-    "#autonomos",
-    "#automatizacion",
-    "#integraciones",
-    "#softwaredegestion",
-    "#productividad",
-    "#negocios",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Pregunta inicial: «¿Copias pedidos a mano?». La mascota Jota avisa de que eso es regalar un mes al año. Una lista hace la cuenta: 3 minutos por pedido, 20 pedidos al día, 250 días al año. Una barra con suspense revela 250 horas al año, que son 31 jornadas de 8 horas. Una alerta recuerda que cada copia es un posible error y una lista explica la solución: programas conectados, datos que pasan solos y menos errores. Cierra Jota invitando a pedir presupuesto en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-24-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-24-reel-pyme.mp4",
-    "portada": "redes/img/2026-11-24-reel-pyme.jpg"
    }
   }
  ]

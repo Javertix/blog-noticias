@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-16T06:59:46+00:00",
+ "updated": "2026-12-16T11:47:07+00:00",
  "posts": [
+  {
+   "id": "2026-12-16-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-16T21:00:00+01:00",
+   "texto": "Faltan ocho días para Nochebuena y el amigo invisible sigue sin montar 😬 Tranquilidad: con Chistera le pones nombre, día y presupuesto, apuntas a la gente y en un par de minutos cada persona tiene su enlace secreto, sin cuentas ni contraseñas. Y el reparto no lo ve nadie, ni quien organiza 🎩 Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Vosotros ya lo tenéis montado o vais a última hora como siempre? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#regalos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android: empieza con «¿Amigo invisible sin montar? Faltan 8 días»; después se crea el sorteo «Navidad con los primos» con el estilo Medianoche, el jueves 24 de diciembre y 30 € de presupuesto, la organizadora Alba se apunta y añade a los demás hasta ser siete, y aparece la pantalla de gestionar con un enlace secreto para cada persona. Cierra con el logo de Javertix y el botón «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-16-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-16-app-chistera.mp4",
+    "portada": "redes/img/2026-12-16-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-16-noticia",
    "tipo": "noticia",
@@ -4147,63 +4174,6 @@
    "video": {
     "src": "redes/img/2026-11-25-reel-error.mp4",
     "portada": "redes/img/2026-11-25-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-11-25-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-25T10:30:00+01:00",
-   "texto": "💾 8 MB: es lo que cabía en los primeros pendrives, que salieron a la venta en el año 2000. Como cinco disquetes y medio… y parecía magia. ¿De cuántos megas era tu primer pendrive? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#pendrive",
-    "#hardware",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo. Cifra grande: 8 MB. Texto: es lo que cabía en los primeros pendrives, que salieron a la venta en el año 2000, como cinco disquetes y medio. Hoy se venden de 1 TB: 125.000 veces más.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "8 MB",
-     "texto": "💾 Es lo que cabía en los **primeros pendrives**, que salieron a la venta en el año **2000**: como **cinco disquetes y medio**. Hoy se venden de 1 TB: **125.000 veces más**.",
-     "fuente": "IEEE Spectrum · Computer History Museum"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-25-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-25-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-25T09:00:00+01:00",
-   "texto": "🤖 La palabra «robot» significa «trabajo forzado». Viene del checo «robota» y no salió de un laboratorio, sino de una obra de teatro publicada en 1920: «R.U.R.», de Karel Čapek. Y aquellos primeros robots ni siquiera eran de metal: eran personas artificiales… que acababan rebelándose. Reto: ¿qué tarea le encasquetarías tú a un robot mañana mismo? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#robot",
-    "#historiadelatecnologia",
-    "#curiosidades",
-    "#sabiasque",
-    "#tecnologia",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «Robot» significa «trabajo forzado». La mascota Jota, que es un robot, bromea con que lo suyo viene de lejos. Se explica que la palabra viene del checo «robota», el trabajo obligatorio de los siervos, y que apareció en una obra de teatro publicada en 1920, «R.U.R.», de Karel Čapek, estrenada en Praga en 1921. Aviso en rojo: aquellos robots no eran de metal, eran personas artificiales, y en la obra se rebelan.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-25-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-25-reel-dato.mp4",
-    "portada": "redes/img/2026-11-25-reel-dato.jpg"
    }
   }
  ]

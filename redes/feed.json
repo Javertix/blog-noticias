@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-17T06:54:46+00:00",
+ "updated": "2026-12-17T11:48:00+00:00",
  "posts": [
+  {
+   "id": "2026-12-17-app-cesta",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-17T21:00:00+01:00",
+   "texto": "¿Aún apuntas la compra en un papel que se queda pegado en la nevera? 📝 Antes: el papelito que nadie se lleva al súper. Ahora: creas la lista en Cesta, escribes varios productos de golpe y cada uno se coloca solo en su categoría. Compartes el código con los de casa y todos apuntan en la misma lista 🛒 Muy pronto en Google Play. ¿En tu casa seguís con el papel en la nevera o ya os habéis pasado al móvil? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cesta",
+   "alt": "Reel de Cesta, app de lista de la compra compartida, grabada en un móvil Android: empieza con «¿Aún apuntas la compra en un papel?»; después se crea la lista «Casa de la playa», se escriben de golpe manzanas, galletas y zumo y aparecen ordenados por categorías (fruta y verdura, despensa), con el aviso para invitar a los demás con un código mientras se escribe una segunda tanda (detergente, papel de cocina). Luego una lista con el modo súper, la despensa y los gastos del mes, y cierra con el logo de Javertix y el botón «Dale a seguir».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-17-app-cesta.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-17-app-cesta.mp4",
+    "portada": "redes/img/2026-12-17-app-cesta.jpg"
+   }
+  },
   {
    "id": "2026-12-17-chuleta",
    "tipo": "tip",
@@ -4189,64 +4215,6 @@
    "video": {
     "src": "redes/img/2026-11-26-reel-sysadmin.mp4",
     "portada": "redes/img/2026-11-26-reel-sysadmin.jpg"
-   }
-  },
-  {
-   "id": "2026-11-26-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-26T10:30:00+01:00",
-   "texto": "¿Sabías que el MP3 se afinó con una sola canción? 🎧 «Tom's Diner», de Suzanne Vega, cantada sin instrumentos: por eso la llaman «la madre del MP3». ¿Cuál fue tu primer MP3? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#mp3",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo y unos auriculares: el MP3 se afinó con una sola canción, «Tom's Diner», de Suzanne Vega, cantada sin instrumentos. Karlheinz Brandenburg, uno de sus creadores, la eligió porque esa voz era casi imposible de comprimir.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "emoji": "🎧",
-     "texto": "El **MP3** se afinó con **una sola canción**: «Tom's Diner», de Suzanne Vega, cantada **sin instrumentos**. Karlheinz Brandenburg, uno de sus creadores, la eligió porque esa voz era **casi imposible de comprimir**.",
-     "fuente": "Mental Floss · KEF"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-26-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-26-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-26T09:00:00+01:00",
-   "texto": "🛰️ Lo más lejos que ha llegado algo hecho por humanos: 25.900 millones de kilómetros. La sonda Voyager 1, lanzada en 1977, cruzó el 18 de noviembre la marca de un día luz: la señal de radio, a la velocidad de la luz, tarda un día entero en llegarle. Le mandas una orden hoy y la recibe mañana 📡 Reto: ¿qué le escribirías tú sabiendo que tarda un día en leerlo? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#voyager1",
-    "#nasa",
-    "#espacio",
-    "#tecnologia",
-    "#sabiasque",
-    "#ciencia",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «Lo más lejos que hemos llegado», con un satélite y el sello «récord». Es la sonda Voyager 1, lanzada en 1977, que sigue viajando a 61.000 km/h. Una barra con suspense revela la distancia: 25.900 millones de kilómetros de la Tierra, un día luz. La mascota Jota lo resume: le escribes hoy, lo lee mañana. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-26-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-26-reel-dato.mp4",
-    "portada": "redes/img/2026-11-26-reel-dato.jpg"
    }
   }
  ]

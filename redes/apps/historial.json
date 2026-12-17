@@ -52,5 +52,11 @@
   "app": "chistera",
   "angulo": "crear-sorteo",
   "grabacion": "chistera-crear-sorteo-20261208-0323"
+ },
+ {
+  "fecha": "2026-12-17",
+  "app": "cesta",
+  "angulo": "lista",
+  "grabacion": "cesta-lista-20261208-1857"
  }
 ]

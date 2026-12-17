@@ -1,6 +1,238 @@
 {
- "updated": "2026-12-16T11:47:07+00:00",
+ "updated": "2026-12-17T06:54:46+00:00",
  "posts": [
+  {
+   "id": "2026-12-17-chuleta",
+   "tipo": "tip",
+   "formato": "post",
+   "publicar": "2026-12-17T20:00:00+01:00",
+   "texto": "🌐 «No va internet». Vale, pero ¿qué no va: la red, el DNS o el servicio? Los 10 comandos de red que lo aclaran en un minuto, con sus equivalentes en Windows y el orden para no dar palos de ciego. Guárdalo 📌 y pásaselo a quien reinicia el router antes de mirar nada. ¿Cuál es el primero que tecleas tú? 👇",
+   "hashtags": [
+    "#chuleta",
+    "#redes",
+    "#linux",
+    "#windows",
+    "#sysadmin",
+    "#terminal",
+    "#soporteinformatico",
+    "#devops",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Carrusel de Javertix: chuleta de 10 comandos de red. ¿Hay conexión?: ping a 1.1.1.1 y a un nombre, traceroute, ip a, ip route y dig +short. Puertos y servicios: ss -tulpn, nc -zv a una IP y un puerto, curl -I, ip neigh y mtr. En Windows: ping, tracert, ipconfig /all, nslookup, netstat -ano, tnc con -Port e ipconfig /flushdns. Orden para no perderte: si falla el ping a una IP, es la red o el router; si la IP va y el nombre no, es el DNS; si el nombre va y la web no, es el puerto o el servicio. Cierre: ¿cuál es el primero que tecleas tú?",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Chuleta",
+     "emoji": "🌐",
+     "titulo": "**10 comandos de red** para saber qué falla",
+     "texto": "Red, DNS o servicio. Guárdala 📌 y desliza →"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "¿Hay conexión?",
+     "archivo": "red-1.txt",
+     "codigo": "# ¿LLEGO A INTERNET?\nping -c 4 1.1.1.1\n# ¿Y POR NOMBRE? SI NO, ES EL DNS\nping -c 4 javertix.site\n# ¿DÓNDE SE CORTA EL CAMINO?\ntraceroute javertix.site\n# MI IP Y MIS INTERFACES\nip a\n# MI PUERTA DE ENLACE (EL ROUTER)\nip route\n# ¿QUÉ RESPONDE EL DNS?\ndig +short javertix.site"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Puertos y servicios",
+     "archivo": "red-2.txt",
+     "codigo": "# ¿QUÉ ESCUCHA EN MI EQUIPO?\nss -tulpn\n# ¿ESTÁ ABIERTO ESE PUERTO?\nnc -zv 192.168.1.10 443\n# ¿RESPONDE LA WEB? SOLO CABECERAS\ncurl -I https://javertix.site\n# ¿QUIÉN HAY EN MI RED LOCAL?\nip neigh\n# PING Y TRACEROUTE A LA VEZ\nmtr javertix.site"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Lo mismo en Windows",
+     "archivo": "red-windows.txt",
+     "codigo": "# CONEXIÓN Y CAMINO\nping 1.1.1.1\ntracert javertix.site\n# MI IP, ROUTER Y DNS\nipconfig /all\n# ¿QUÉ RESPONDE EL DNS?\nnslookup javertix.site\n# ¿QUÉ ESCUCHA Y QUÉ PROCESO ES?\nnetstat -ano\n# ¿ESTÁ ABIERTO ESE PUERTO?\ntnc 192.168.1.10 -Port 443\n# VACIAR LA CACHÉ DE DNS\nipconfig /flushdns"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "azul",
+     "titulo": "Orden para no perderte",
+     "puntos": [
+      "¿Falla el **ping a una IP**? Es la **red o el router**",
+      "¿La IP va y el **nombre no**? Es el **DNS**",
+      "¿El nombre va y la **web no**? Es el **puerto o el servicio**: nc y curl"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "azul",
+     "texto": "¿Cuál es el primero que tecleas tú?",
+     "subtexto": "Guárdala 📌 y compártela con tu equipo."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-17-chuleta-1.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-17-chuleta-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-17-chuleta-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-17-chuleta-4.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-17-chuleta-5.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-17-chuleta-6.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-17T19:00:00+01:00",
+   "texto": "🧾 Si haces cada factura a mano en una hoja de cálculo, a 8 minutos por factura y 30 al mes, se te van 48 horas al año: seis jornadas enteras copiando datos de clientes y repasando sumas. Y basta un número repetido para tener que rehacerla. Con un programa de facturación a tu medida, los clientes y precios ya están guardados y la numeración va sola. Pide presupuesto sin compromiso en javertix.site (enlace en la bio). ¿Cuántas facturas haces tú al mes? 👇",
+   "hashtags": [
+    "#pymes",
+    "#autonomos",
+    "#facturacion",
+    "#softwaredegestion",
+    "#digitalizacion",
+    "#negocios",
+    "#madrid",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/servicios",
+   "alt": "Vídeo animado con voz. Empieza con «¿Facturas a mano?» y un sello de «¡Ojo!». Cuenta: 30 facturas por 8 minutos son 4 horas al mes; una barra con suspense revela 48 horas al año, seis jornadas de trabajo. Aviso en rojo: un número repetido y toca rehacerla. La mascota Jota bromea con el archivo «factura_final_v2_BUENA.xlsx». Lista de cómo se arregla: clientes guardados, numeración automática, PDF y envío en un par de clics. Termina con «Pide presupuesto: javertix.site» y el logo de Javertix.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-17-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-17-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-17-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-17-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-17T17:30:00+01:00",
+   "texto": "Tip rápido: ¿un correo largo y cero ganas de teclear? Pulsa Windows + H y díctalo: Windows 11 escribe lo que dices en cualquier cuadro de texto, también en español, y en sus ajustes puedes activar la puntuación automática. Solo necesitas micrófono y conexión a internet 🎙️ ¿Lo conocías? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#tips",
+    "#productividad",
+    "#windows11",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿Pereza de escribir? Windows + H». Tres puntos: dicta en cualquier cuadro de texto; en Windows 11, también en español; necesita micrófono e internet.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "🎙️",
+     "titulo": "¿Pereza de escribir?\n**Windows + H**",
+     "puntos": [
+      "**Dicta** en cualquier cuadro de texto",
+      "En Windows 11, **también en español**",
+      "Necesita **micrófono e internet**"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-17-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-reel-sysadmin",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-17T13:30:00+01:00",
+   "texto": "⏰ Tu script de copias funciona a mano… y de madrugada, con cron, no hace nada. Casi siempre es el entorno: en Debian y Ubuntu, cron arranca con un PATH mínimo (/usr/bin:/bin) y, si tu comando vive en /usr/local/bin, no lo encuentra. Usa rutas completas o define PATH en el crontab, manda la salida a un registro con «>> archivo.log 2>&1» (si no, cron intenta enviarla por correo y se pierde) y comprueba con «journalctl -u cron» que de verdad se ejecutó. Guárdalo 📌 Reto: ¿cuánto tardaste en descubrir que tu cron llevaba semanas sin correr? 👇",
+   "hashtags": [
+    "#modosysadmin",
+    "#sysadmin",
+    "#cron",
+    "#linux",
+    "#servidores",
+    "#devops",
+    "#copiasdeseguridad",
+    "#terminal",
+    "#debian",
+    "#javertix"
+   ],
+   "alt": "Vídeo con una terminal que se escribe sola. Título: «A mano, sí. Con cron, no.»; ./backup.sh termina bien, pero la tarea de las 3:00 del crontab no deja copia. La mascota Jota explica: cron no es tú. Dentro de cron el PATH es /usr/bin:/bin y el script falla con «restic: not found». Solución: definir PATH en el crontab y enviar la salida a /var/log/backup.log con 2>&1. Aviso en rojo: falla en silencio. Se comprueba con journalctl -u cron. Lista final: rutas completas, salida a un registro y revisar que corrió.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-17-reel-sysadmin.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-17-reel-sysadmin.mp4",
+    "portada": "redes/img/2026-12-17-reel-sysadmin.jpg"
+   }
+  },
+  {
+   "id": "2026-12-17-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-17T10:30:00+01:00",
+   "texto": "🖱️ La publicidad en internet tiene fecha de nacimiento: el 27 de octubre de 1994 se estrenaron los primeros banners de la web. Uno preguntaba si habías hecho clic justo ahí… y avisaba: «Lo harás». ¿Tú haces clic en algún anuncio? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#internet",
+    "#javertix"
+   ],
+   "alt": "Historia con fondo amarillo de Javertix. En grande, la cifra 1994 y el texto: «Los primeros banners de la web se estrenaron el 27 de octubre en la revista digital HotWired. Uno decía: “¿Alguna vez has hecho clic justo aquí? Lo harás”». Fuente: Guinness World Records.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "etiqueta": "¿SABÍAS QUE…?",
+     "cifra": "1994",
+     "texto": "Los **primeros banners** de la web se estrenaron el **27 de octubre** en la revista digital HotWired. Uno decía: «¿Alguna vez has hecho clic justo aquí? **Lo harás**».",
+     "fuente": "Guinness World Records"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-17-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-17T09:00:00+01:00",
+   "texto": "📱 El primer móvil que se pudo comprar costaba 3.995 dólares… y la batería tardaba 10 horas en cargarse para darte media hora de conversación. Era el Motorola DynaTAC 8000X, de 1984: rondaba el kilo, lo llamaban «el ladrillo» y en la agenda cabían 30 números. Reto: ¿cuál fue tu primer móvil? Te leemos 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#moviles",
+    "#tecnologia",
+    "#historiadelatecnologia",
+    "#informatica",
+    "#curiosidades",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado con voz. Empieza con el texto «El primer móvil: 3.995 $». Después: Motorola DynaTAC 8000X, Estados Unidos, 1984; pesaba alrededor de 1 kg y lo llamaban «el ladrillo»; una barra con suspense revela que cargar la batería llevaba 10 horas; la mascota Jota cuenta que solo daba para 30 minutos de conversación; en la agenda cabían 30 números. Cierre con el logo de Javertix: «Un dato curioso cada día».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-17-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-17-reel-dato.mp4",
+    "portada": "redes/img/2026-12-17-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-16-app-chistera",
    "tipo": "presentacion",
@@ -4015,165 +4247,6 @@
    "video": {
     "src": "redes/img/2026-11-26-reel-dato.mp4",
     "portada": "redes/img/2026-11-26-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-25-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-11-25T20:00:00+01:00",
-   "texto": "🕘 ¿Fichas en papel o en Excel? Todavía es legal: el nuevo registro horario digital se queda sin aprobar, sin texto definitivo ni fecha. Lo que sí sigue en vigor desde 2019 es fichar entrada y salida cada día y guardar los registros cuatro años (multa de 751 a 7.500 € si no lo tienes). Y ojo con quien te venda un programa que «cumple la nueva norma»: esa norma aún no existe. Qué revisar hoy, en el carrusel 👉 y todo el detalle en el blog (enlace en la bio). ¿Cómo ficháis en tu negocio?",
-   "hashtags": [
-    "#registrohorario",
-    "#fichaje",
-    "#controlhorario",
-    "#pymes",
-    "#autonomos",
-    "#gestion",
-    "#softwaredegestion",
-    "#negocios",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/registro-horario-digital-no-se-aprueba-antes-elecciones-que-es-obligatorio-hoy-fichaje-pymes",
-   "alt": "Carrusel de Javertix. Portada con el titular «¿Fichas en papel o Excel? Todavía es legal». Segunda imagen: lo esencial, el registro horario digital se queda sin aprobar, sin texto ni fecha; fichar entrada y salida cada día sigue siendo obligatorio desde 2019; los registros se guardan cuatro años y no tenerlos supone una multa de 751 a 7.500 euros. Tercera: qué hacer, comprobar que todos fichan cada día, que el papel o Excel refleje la hora real con firma, no comprar a contrarreloj y mirar si el programa de gestión ya incluye fichaje. Última: Javertix integra el fichaje en el software que ya usas.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Actualidad · Pymes",
-     "titulo": "¿Fichas en papel o Excel?\nTodavía es legal",
-     "subtitulo": "El registro horario digital se queda sin aprobar: qué es obligatorio hoy",
-     "foto": "https://images.unsplash.com/photo-1784334312040-5b3d4cf78b88?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "El **registro horario digital** se queda sin aprobar: **sin texto ni fecha**",
-      "Fichar **sigue siendo obligatorio** desde 2019: entrada y salida, cada día",
-      "Hay que guardar los registros **4 años**",
-      "No tenerlo es infracción grave: de **751 a 7.500 €**"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer",
-     "puntos": [
-      "Comprueba que **todos fichan** cada día, también en teletrabajo",
-      "Papel o Excel: **hora real** y firma del trabajador",
-      "**No compres a contrarreloj**: la nueva norma aún no existe",
-      "Mira si tu programa de gestión **ya trae fichaje**"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿Cómo ficháis en tu negocio?",
-     "subtexto": "Integramos el fichaje en el software que ya usas, sin añadir otra herramienta.",
-     "cta": "Software de gestión en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-25-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1784334312040-5b3d4cf78b88?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-11-25-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-25-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-25-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-25-reel-estafa",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-25T19:00:00+01:00",
-   "texto": "🛒 Un móvil de 1.000 € por 89 €. Si lo ves esta semana en una tienda que no conoces, no es un chollo: es una tienda falsa, y el paquete no llega nunca. Las señales: precio imposible, ni rastro de la empresa (NIF, dirección, teléfono) y textos legales que faltan o están mal escritos. ¿Dudas? El 017 de INCIBE ayuda gratis, todos los días de 8 a 23 h. Mándaselo a quien ya tiene el carrito lleno 🙏 ¿Has visto alguna oferta sospechosa estos días? 👇",
-   "hashtags": [
-    "#esunaestafa",
-    "#ciberseguridad",
-    "#blackfriday",
-    "#comprasonline",
-    "#estafas",
-    "#fraude",
-    "#incibe",
-    "#017",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre las tiendas online falsas. Gancho: un móvil de 1.000 euros por 89, con el sello «¿Estafa?». La mascota Jota avisa de que el chollo es para el estafador. Señales: precio imposible, sin datos de empresa y textos legales raros. Antes de pagar: buscar opiniones y usar un pago protegido. Aviso en rojo: si ya has pagado, avisa al banco y denuncia. El 017 de INCIBE ayuda gratis y de forma confidencial, de 8 a 23 horas.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-25-reel-estafa.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-25-reel-estafa.mp4",
-    "portada": "redes/img/2026-11-25-reel-estafa.jpg"
-   }
-  },
-  {
-   "id": "2026-11-25-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-25T17:30:00+01:00",
-   "texto": "Pregunta del miércoles: ¿qué es lo más raro que te han pedido arreglar «porque eres informático»? 🛠️ Respóndenos por privado, que la tostadora cuenta 👇",
-   "hashtags": [
-    "#preguntadelasemana",
-    "#informaticos",
-    "#soporteinformatico",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la etiqueta Pregunta del miércoles y el texto: ¿Qué es lo más raro que te han pedido arreglar «porque eres informático»? La tostadora cuenta. Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta del miércoles 💬",
-     "titulo": "¿Qué es lo más **raro** que te han pedido arreglar «porque eres informático»? 🛠️",
-     "texto": "La tostadora cuenta… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-25-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-25-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-25T13:30:00+01:00",
-   "texto": "🚫 «! [rejected] main -> main». Vas a subir tus cambios y git te los rechaza. No has roto nada: un compañero subió antes que tú y el servidor tiene commits que tú no tienes. Se arregla con git pull --rebase y otro git push. Lo que nunca: git push --force, que borra su trabajo. Guárdalo para el próximo viernes por la tarde 📌 ¿A quién le has pisado tú un commit? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#git",
-    "#github",
-    "#programacion",
-    "#desarrolloweb",
-    "#programadores",
-    "#devtips",
-    "#terminal",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre el error de git «rejected» al hacer push. Una terminal muestra git push y, en rojo, «! [rejected] main -> main» y «error: failed to push some refs». La mascota Jota explica que alguien subió antes que tú. La pista de git dice que el remoto tiene trabajo que no tienes en local. Solución en la terminal: git pull --rebase origin main y de nuevo git push. Aviso en rojo: nunca --force. Resumen: primero trae, luego sube y, si hay que forzar, con --force-with-lease.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-25-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-25-reel-error.mp4",
-    "portada": "redes/img/2026-11-25-reel-error.jpg"
    }
   }
  ]

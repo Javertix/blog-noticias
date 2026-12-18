@@ -1,6 +1,281 @@
 {
- "updated": "2026-12-17T11:48:00+00:00",
+ "updated": "2026-12-18T07:08:48+00:00",
  "posts": [
+  {
+   "id": "2026-12-18-meme",
+   "tipo": "meme",
+   "formato": "post",
+   "publicar": "2026-12-18T21:00:00+01:00",
+   "texto": "Viernes, 12:40. Se acabaron los tokens y toca recordar cómo se hacía 🙃 Etiqueta a quien hoy se ha quedado sin límite antes de comer.",
+   "hashtags": [
+    "#humorinformatico",
+    "#programacion",
+    "#desarrolladores",
+    "#inteligenciaartificial",
+    "#memesdeprogramacion",
+    "#viernes",
+    "#javertix"
+   ],
+   "alt": "Meme con una terminal oscura titulada «Se acabaron los tokens». Primer comando: ia «termina tú la tarea». Respuesta en rojo: «Límite semanal alcanzado», y en gris: «Se renueva el lunes a las 9:00». Segundo comando: programar --a-mano. Última línea, en rojo: «bash: programar: orden no encontrada».",
+   "tendencia": {
+    "formato": "Límites de uso y coste de los asistentes de IA para programar (quedarse sin tokens a mitad de tarea), el tema más repetido estas semanas; remate en la última línea · plantilla terminal",
+    "fuente": "https://vibecodingislife.com/memes"
+   },
+   "diapositivas": [
+    {
+     "plantilla": "terminal",
+     "fondo": "oscuro",
+     "titulo": "Se acabaron los tokens",
+     "ventana": "viernes-12-40",
+     "prompt": "$",
+     "lineas": [
+      {
+       "cmd": "ia \"termina tú la tarea\""
+      },
+      {
+       "out": "❌ Límite semanal alcanzado",
+       "color": "error"
+      },
+      {
+       "out": "→ Se renueva el lunes a las 9:00",
+       "color": "gris"
+      },
+      {
+       "cmd": "programar --a-mano"
+      },
+      {
+       "out": "bash: programar: orden no encontrada",
+       "color": "error"
+      }
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-meme-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2026-12-18T20:00:00+01:00",
+   "texto": "💳 ¿Pagaste algo por internet en el Black Friday tecleando la tarjeta? Redsys, la pasarela con la que cobra la mayoría de tiendas online españolas, ha confirmado que unos atacantes pudieron llevarse los datos de unas 500.000 tarjetas: número, caducidad y CVV. No afecta a los pagos en tiendas físicas, a Bizum ni a las tarjetas que ya estaban guardadas en la tienda. Qué revisar hoy, tanto si pagaste como si cobras por internet, paso a paso (enlace en la bio). ¿Tu banco te ha avisado de algo? 👇",
+   "hashtags": [
+    "#ciberseguridad",
+    "#tarjetas",
+    "#comprasonline",
+    "#tiendaonline",
+    "#pymes",
+    "#autonomos",
+    "#blackfriday",
+    "#actualidad",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/ciberataque-redsys-500000-tarjetas-cvv-black-friday-que-hacer-tarjeta-empresa-tienda-online-tpv-virtual",
+   "alt": "Carrusel de Javertix en cuatro diapositivas. Portada sobre una foto de una tarjeta y un portátil: «¿Pagaste online en el Black Friday? Revisa tu tarjeta». Segunda, «Qué ha pasado»: 500.000 tarjetas expuestas con número, caducidad y CVV; compras online tecleando la tarjeta entre el 27 y el 30 de noviembre; no afecta a tiendas físicas, Bizum ni tarjetas guardadas; Redsys no tiene constancia de fraude. Tercera, «Qué hacer hoy»: hacer memoria, preguntar al banco y pedir tarjeta nueva, activar avisos y repasar movimientos, y colgar si llaman «por lo de Redsys». Cierre: Javertix ayuda a revisar la tienda online.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Ciberseguridad",
+     "titulo": "¿Pagaste online en el Black Friday? Revisa tu tarjeta",
+     "subtitulo": "Ciberataque a Redsys: 500.000 tarjetas expuestas",
+     "foto": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué ha pasado",
+     "puntos": [
+      "**500.000 tarjetas** expuestas: número, caducidad y CVV",
+      "Compras online **tecleando la tarjeta**, del 27 al 30 de noviembre",
+      "**No afecta** a tiendas físicas, Bizum ni tarjetas ya guardadas",
+      "Redsys dice que **no le consta ningún fraude**"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer hoy",
+     "puntos": [
+      "**Haz memoria:** ¿tecleaste la tarjeta esos días?",
+      "**Pregunta a tu banco** y pide una tarjeta nueva",
+      "**Activa los avisos** y repasa los movimientos",
+      "**¿Te llaman «por lo de Redsys»?** Cuelga y llama tú"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Cobras por internet? Te ayudamos a revisar tu tienda online",
+     "subtexto": "Desarrollo web, integraciones y soporte informático para pymes y autónomos",
+     "cta": "javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-18-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-18-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-18-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-18T19:00:00+01:00",
+   "texto": "🔋 «Deja que el móvil se descargue del todo antes de cargarlo». Pues no: la propia Apple dice que puedes cargarlo cuando quieras, sin esperar a que baje al 0 %. Lo que cuenta son los ciclos, y un ciclo es gastar el 100 % de la batería aunque sea en varios días (75 % hoy y 25 % mañana). Un iPhone 15 está diseñado para conservar el 80 % de su capacidad tras 1.000 ciclos completos; los modelos anteriores, tras 500. Eterna no es, pero no hace falta hacerle pasar hambre. Reto: ¿con qué porcentaje pones tú el móvil a cargar? 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#bateria",
+    "#movil",
+    "#iphone",
+    "#trucosmovil",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «¿Descargarlo del todo?», con el sello «¿Mito?». La mascota Jota avisa: tu batería no tiene que pasar hambre. El fabricante dice «cárgalo cuando quieras». Un ciclo es gastar el 100 %: 75 % hoy más 25 % mañana es un ciclo. Una barra con suspense revela cuántos aguanta un iPhone 15: 1.000 ciclos conservando el 80 % de la capacidad. Aviso en rojo: eterna no es. Qué hacer: cargar cuando quieras, sin esperar al 0 %, y mirar la salud de la batería en los ajustes.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-18-reel-mito.mp4",
+    "portada": "redes/img/2026-12-18-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2026-12-18-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-18T17:30:00+01:00",
+   "texto": "Tip rápido: ¿separas nombres y apellidos en Excel copiando celda a celda? Escribe el primero a mano y pulsa Ctrl + E: Excel pilla el patrón y rellena el resto (se llama Relleno rápido, en el menú Datos) ⚡ ¿Lo conocías? Respóndenos por privado 👇",
+   "hashtags": [
+    "#tiprapido",
+    "#excel",
+    "#ofimatica",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo azul. Tip rápido: «¿Separar nombre y apellidos? Ctrl + E». Tres pasos: escribe el primer nombre al lado, pulsa Intro y luego Control + E, y Excel rellena el resto solo.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "⚡",
+     "titulo": "¿Separar nombre y apellidos?\n**Ctrl + E**",
+     "puntos": [
+      "Escribe el **primer nombre** al lado",
+      "Pulsa **Intro** y luego **Ctrl + E**",
+      "Excel **rellena el resto** solo"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-18T13:30:00+01:00",
+   "texto": "📵 ¿No encuentras el móvil y encima está en silencio? Llamarlo no sirve, pero puedes hacerlo sonar igual. En Android, entra en android.com/find con tu cuenta de Google y pulsa «Reproducir sonido»: suena a todo volumen durante 5 minutos aunque esté en silencio o en vibración. En iPhone, lo mismo en icloud.com/find: unos 2 minutos, también en silencio. Ojo: el móvil tiene que estar encendido y con conexión, y la función de localizar, activada. Compruébalo hoy, antes de necesitarlo. ¿Dónde ha aparecido tu móvil «perdido» más veces? 👇",
+   "hashtags": [
+    "#trucousuario",
+    "#movil",
+    "#android",
+    "#iphone",
+    "#trucosmovil",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «¿Móvil perdido y en silencio?», con el sello «suena igual». La mascota Jota dice que llamarlo no sirve, pero hacerlo gritar sí. En Android: android.com/find con la cuenta de Google y Reproducir sonido; suena a todo volumen durante 5 minutos aunque esté en silencio. En iPhone: icloud.com/find y Reproducir sonido, unos 2 minutos, también en silencio. Aviso en rojo: tiene que estar encendido y con conexión. Hazlo hoy: comprueba que localizar está activado y pruébalo una vez.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-18-reel-truco.mp4",
+    "portada": "redes/img/2026-12-18-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2026-12-18-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-18T10:30:00+01:00",
+   "texto": "🛒 ¿Sabías que lo primero que se cobró con un código de barras fue un paquete de chicles? Fue el 26 de junio de 1974 en un supermercado de Ohio. ¿Tú eres de caja de toda la vida o de autocobro? Respóndenos por privado 👇",
+   "hashtags": [
+    "#sabiasque",
+    "#datocurioso",
+    "#codigodebarras",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo amarillo. Cifra grande: 1974. Texto: el 26 de junio de ese año se cobró el primer producto con código de barras, un paquete de chicles, en un supermercado de Troy (Ohio). El paquete nunca llegó al museo: se lo quedó la cadena de supermercados.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "1974",
+     "texto": "🛒 El **26 de junio** de ese año se cobró el primer producto con **código de barras**: un **paquete de chicles**, en un supermercado de Troy (Ohio). El paquete nunca llegó al museo: se lo quedó la cadena.",
+     "fuente": "Smithsonian · National Museum of American History"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-18T09:00:00+01:00",
+   "texto": "🛰️ Hay un aparato al que le mandas un mensaje a la velocidad de la luz… y tarda 24 horas en llegar. Es la Voyager 1: salió en 1977 y el 18 de noviembre de 2026 se convirtió en el primer objeto humano a un día luz de la Tierra, unos 25.900 millones de kilómetros. Preguntarle algo y recibir la respuesta lleva 48 horas. Su gemela, la Voyager 2, no llegará hasta 2035. Reto: ¿cuál es el aparato más viejo que te sigue funcionando? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#voyager",
+    "#nasa",
+    "#espacio",
+    "#tecnologia",
+    "#informatica",
+    "#ciencia",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «24 horas en llegar», con un satélite y el sello «a la velocidad de la luz». La mascota Jota bromea con que ella se queja de su wifi. Es la Voyager 1, sonda de la NASA lanzada en 1977, que viaja a 61.000 km/h. Una barra con suspense revela la distancia tras 49 años de viaje: 25.900 millones de kilómetros, un día luz. Aviso en rojo: ida y vuelta, 48 horas. Su gemela, la Voyager 2, llegará en 2035.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-18-reel-dato.mp4",
+    "portada": "redes/img/2026-12-18-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-17-app-cesta",
    "tipo": "presentacion",
@@ -4048,173 +4323,6 @@
    "video": {
     "src": "redes/img/2026-11-27-reel-dato.mp4",
     "portada": "redes/img/2026-11-27-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-26-chuleta",
-   "tipo": "tip",
-   "formato": "post",
-   "publicar": "2026-11-26T20:00:00+01:00",
-   "texto": "🐳 Los 12 comandos de Docker que acabas tecleando todos los días: ver qué corre, leer logs, entrar en un contenedor, levantar el compose y recuperar disco. Con tres avisos para no borrar la base de datos por accidente. Guárdalo 📌 y pásaselo a quien aún busca «docker logs» en Google. ¿Cuál usas más? 👇",
-   "hashtags": [
-    "#chuleta",
-    "#docker",
-    "#dockercompose",
-    "#devops",
-    "#sysadmin",
-    "#programacion",
-    "#backend",
-    "#linux",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Carrusel de Javertix: chuleta de 12 comandos de Docker. Contenedores: docker ps -a, docker logs -f --tail 50, docker exec -it con sh, docker stats, docker inspect y docker cp. Compose y limpieza: docker compose up -d, compose logs -f, up -d --build, compose down, docker system df y docker system prune. Ojo con esto: down -v borra también los volúmenes; prune -a borra todas las imágenes sin usar; y sin --tail, logs -f vuelca todo el historial. Cierre: ¿cuál usas más?",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Chuleta",
-     "emoji": "🐳",
-     "titulo": "**12 comandos de Docker** que usas todos los días",
-     "texto": "Contenedores, compose y limpieza. Guárdala 📌"
-    },
-    {
-     "plantilla": "codigo",
-     "titulo": "Contenedores",
-     "archivo": "docker.txt",
-     "codigo": "# ¿QUÉ ESTÁ CORRIENDO? (-a: TODO)\ndocker ps -a\n# LOGS EN DIRECTO (ÚLTIMAS 50)\ndocker logs -f --tail 50 web\n# ENTRAR EN EL CONTENEDOR\ndocker exec -it web sh\n# CPU Y MEMORIA EN VIVO\ndocker stats\n# PUERTOS, RED, VOLÚMENES…\ndocker inspect web\n# COPIAR UN ARCHIVO FUERA\ndocker cp web:/app/log.txt ."
-    },
-    {
-     "plantilla": "codigo",
-     "titulo": "Compose y limpieza",
-     "archivo": "compose.txt",
-     "codigo": "# LEVANTAR TODO EN SEGUNDO PLANO\ndocker compose up -d\n# LOGS DE UN SERVICIO\ndocker compose logs -f api\n# RECONSTRUIR TRAS UN CAMBIO\ndocker compose up -d --build\n# PARAR Y BORRAR CONTENEDORES\ndocker compose down\n# ¿CUÁNTO DISCO OCUPA DOCKER?\ndocker system df\n# LIMPIAR LO QUE NO SE USA\ndocker system prune"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "azul",
-     "titulo": "Ojo con esto",
-     "puntos": [
-      "**compose down -v** borra también los **volúmenes**: adiós a la base de datos",
-      "**system prune -a** borra **todas** las imágenes sin usar",
-      "Sin **--tail**, **logs -f** te vuelca **todo** el historial"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "azul",
-     "texto": "¿Cuál usas más?",
-     "subtexto": "Guárdala 📌 y compártela con tu equipo."
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-26-chuleta-1.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-26-chuleta-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-26-chuleta-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-26-chuleta-4.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-26-chuleta-5.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-26-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-11-26T19:00:00+01:00",
-   "enlace": "https://javertix.site/servicios",
-   "texto": "📝 Si haces cada presupuesto a mano, a 15 minutos por presupuesto y 10 a la semana, se te van 120 horas al año: quince jornadas enteras copiando, pegando y repasando precios. Con plantillas con tus tarifas sale en minutos y se convierte en factura sin repetir datos. ¿Cuánto tardas tú en preparar un presupuesto? Cuéntanoslo 👇 Pide el tuyo sin compromiso en javertix.site (enlace en la bio).",
-   "hashtags": [
-    "#pymes",
-    "#autonomos",
-    "#presupuestos",
-    "#softwaredegestion",
-    "#digitalizacion",
-    "#productividad",
-    "#negocios",
-    "#madrid",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «¿Presupuestos a mano?». Copiar el anterior, cambiar el nombre y repasar precios: 15 minutos cada uno. Con 10 a la semana, una barra revela 120 horas al año; la mascota Jota calcula que son 15 jornadas enteras. Lista de soluciones: plantillas con precios, listo en minutos desde el móvil y pasa a factura con un clic. Cierre: pide presupuesto en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-26-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-26-reel-pyme.mp4",
-    "portada": "redes/img/2026-11-26-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-11-26-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-26T17:30:00+01:00",
-   "texto": "Tip rápido: ¿la pantalla del PC se queda en negro o congelada? Antes de apagar a lo bruto, prueba Windows + Ctrl + Mayús + B: reinicia el controlador gráfico 🖥️ ¿Lo conocías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#tipsinformaticos",
-    "#windows",
-    "#atajosdeteclado",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo azul con el texto: ¿Pantalla en negro? Windows + Ctrl + Mayús + B. Reinicia el controlador gráfico sin apagar el PC. Un pitido o un parpadeo: ha funcionado. Vale para Windows 10 y 11.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "🖥️",
-     "titulo": "¿Pantalla en negro?\n**Win + Ctrl + Mayús + B**",
-     "puntos": [
-      "Reinicia el **controlador gráfico** sin apagar el PC",
-      "Un **pitido** o un **parpadeo**: ha funcionado",
-      "Vale para **Windows 10 y 11**"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-26-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-26-reel-sysadmin",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-26T13:30:00+01:00",
-   "texto": "💥 Tu servicio se cae a las 3 de la mañana… ¿y quién lo levanta? Por defecto, nadie: en systemd, Restart vale «no». Con dos líneas (Restart=on-failure y RestartSec=5) vuelve solo. Ojo: sin esa espera reintenta cada 100 ms y, a los 5 arranques en 10 segundos, systemd se rinde y lo deja caído. Y recuerda: reiniciar no arregla el fallo, mira el registro con journalctl -u. Guárdalo 📌 Reto: ¿qué servicio te ha despertado de madrugada? 👇",
-   "hashtags": [
-    "#modosysadmin",
-    "#sysadmin",
-    "#linux",
-    "#systemd",
-    "#servidores",
-    "#devops",
-    "#ubuntu",
-    "#debian",
-    "#javertix"
-   ],
-   "alt": "Vídeo con una terminal que se escribe sola. Título: «Se cae a las 3:00. ¿Quién lo levanta?»; systemctl status muestra el servicio tienda-api en estado failed. La mascota Jota avisa: por defecto, Restart=no. Con sudo systemctl edit se añaden Restart=on-failure y RestartSec=5; al matar el proceso, cinco segundos después vuelve a estar activo. Aviso en rojo: 5 fallos en 10 segundos y se rinde. Lista final: Restart=on-failure, RestartSec=5 y mirar por qué se cae con journalctl -u.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-26-reel-sysadmin.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-26-reel-sysadmin.mp4",
-    "portada": "redes/img/2026-11-26-reel-sysadmin.jpg"
    }
   }
  ]

@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18T07:08:48+00:00",
+ "updated": "2026-12-18T11:46:42+00:00",
  "posts": [
+  {
+   "id": "2026-12-18-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-18T21:00:00+01:00",
+   "texto": "¿Quién organiza vuestro amigo invisible? Porque esa persona suele verlo todo 👀 Con Chistera, Ana apunta a la familia, le da a sortear y el reparto lo hace el servidor: ni siquiera ella sabe a quién le toca cada uno. Luego cada persona toca su chistera y descubre a quién le regala 🎩 Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. Y en tu grupo, ¿quién se encarga siempre del sorteo? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android. Empieza con la pregunta «Amigo invisible: ¿quién lo ve todo?». Después Ana crea el sorteo «Navidad con los primos» con cinco personas, pulsa hacer el sorteo, aparece «¡Sorteo hecho!» y al tocar la chistera sale con confeti «Le regalas a Alex». Al final, tres tarjetas: listas de deseos, chat anónimo y parejas que no se tocan.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-18-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-18-app-chistera.mp4",
+    "portada": "redes/img/2026-12-18-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-18-meme",
    "tipo": "meme",
@@ -4265,64 +4291,6 @@
    "video": {
     "src": "redes/img/2026-11-27-reel-truco.mp4",
     "portada": "redes/img/2026-11-27-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-11-27-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-27T10:30:00+01:00",
-   "texto": "👋 El primer «hello, world» conocido se escribió en 1972, en un tutorial del lenguaje B. Más de medio siglo después sigue siendo el primer programa de casi todo el que aprende a programar. ¿En qué lenguaje escribiste el tuyo? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#holamundo",
-    "#programacion",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra 1972 y el texto: el primer «hello, world» conocido está en un tutorial del lenguaje B escrito por Brian Kernighan en los Laboratorios Bell; más de 50 años después sigue siendo el primer programa de casi todo el que aprende.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1972",
-     "texto": "👋 Es el año del primer **«hello, world»** conocido: un ejemplo del tutorial del lenguaje **B** que escribió Brian Kernighan en los Laboratorios Bell. Más de **50 años** después, sigue siendo el **primer programa** de casi todo el que aprende.",
-     "fuente": "Wikipedia · «Hello, World!» program"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-27-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-27-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-27T09:00:00+01:00",
-   "texto": "🛒 La primera compra segura por internet fue un CD de Sting: 12,48 dólares más gastos de envío. Fue el 11 de agosto de 1994, se pagó con tarjeta y con los datos cifrados, y la tienda la había montado un estudiante de 21 años. Hoy, 32 años después, es Black Friday 💿 Reto: ¿qué fue lo primero que compraste tú por internet? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#blackfriday",
-    "#comercioelectronico",
-    "#historiadeinternet",
-    "#sabiasque",
-    "#tecnologia",
-    "#internet",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «La primera compra por internet», con un carrito y el sello «1994». El 11 de agosto de 1994 un chico de Filadelfia compró un CD de Sting pagando con tarjeta y con los datos cifrados. Una barra con suspense revela el precio: 12,48 dólares. La mascota Jota añade que la tienda la montó un estudiante de 21 años. Al día siguiente un periódico tituló «Atención, compradores: internet está abierto». Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-27-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-27-reel-dato.mp4",
-    "portada": "redes/img/2026-11-27-reel-dato.jpg"
    }
   }
  ]

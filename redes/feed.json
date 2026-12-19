@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-19T06:51:03+00:00",
+ "updated": "2026-12-19T11:48:11+00:00",
  "posts": [
+  {
+   "id": "2026-12-19-app-cuadrilla",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-19T21:00:00+01:00",
+   "texto": "Tres trucos para que las cuentas del viaje no acaben en bronca 🧳 Con Cuadrilla nadie se crea una cuenta, cada gasto se reparte solo entre todos (cuarenta y ocho euros entre cuatro, doce por cabeza) y la app te dice cómo dejarlo en paz con el mínimo de pagos. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Cuál de los tres os habría ahorrado la última discusión? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cuadrilla",
+   "alt": "Reel de Cuadrilla, app de gastos en grupo, grabada en un móvil Android. Empieza con «Cuentas del viaje sin broncas · 3 trucos». Uno: Diego entra solo con su nombre, sin cuenta. Dos: apunta un alojamiento de 48 euros y se reparte a 12 euros entre Diego, Alex, Laura y Raúl. Tres: tras apuntar el supermercado, el grupo «Viaje a Lisboa» muestra 88 euros de gasto y el botón «Cómo saldar · 3 pagos». Después, tres tarjetas: sin conexión, bote común y gastos fijos.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-19-app-cuadrilla.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-19-app-cuadrilla.mp4",
+    "portada": "redes/img/2026-12-19-app-cuadrilla.jpg"
+   }
+  },
   {
    "id": "2026-12-19-reel-datazo",
    "tipo": "dato",
@@ -4121,63 +4147,6 @@
     "src": "redes/img/2026-11-28-reel-datazo.mp4",
     "portada": "redes/img/2026-11-28-reel-datazo.jpg"
    }
-  },
-  {
-   "id": "2026-11-28-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-28T12:00:00+01:00",
-   "texto": "🔌 El USB nunca entra a la primera… y fue a propósito. Hacerlo reversible exigía el doble de cables y circuitos, y eso duplicaba el coste, así que el equipo de Intel eligió el barato. Su creador, Ajay Bhatt, reconoce que es «la mayor molestia» del invento, y no ganó ni un céntimo con él. Reto: ¿cuántos intentos necesitas tú, dos o tres? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#usb",
-    "#tecnologia",
-    "#hardware",
-    "#historiadelainformatica",
-    "#informatica",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: por qué el USB nunca entra a la primera. Un contador muestra el 50 % de probabilidad de acertar; una barra revela que un conector reversible habría costado el doble, un 200 %, porque necesitaba el doble de cables y circuitos. Se eligió el diseño barato. Su creador, Ajay Bhatt, admite que es la mayor molestia y ganó 0 dólares porque la patente es de Intel. El USB-C reversible llegó en 2014. Cierra la mascota Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-28-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-28-reel-dato.mp4",
-    "portada": "redes/img/2026-11-28-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-28-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-28T10:30:00+01:00",
-   "texto": "¿Sabías que toda la Wikipedia en inglés cabe en un pendrive? 📚 Más de 7 millones de artículos, solo texto y comprimidos, ocupan unos 24 GB. ¿Cuál es el último artículo en el que te perdiste una hora? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#wikipedia",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo amarillo con la cifra 24 GB en grande y el texto: es lo que ocupa toda la Wikipedia en inglés, más de 7 millones de artículos, solo texto y comprimida. Cabe en un pendrive de 32 GB.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "24 GB",
-     "texto": "📚 Es lo que ocupa **toda la Wikipedia en inglés**: más de **7 millones de artículos**, solo texto y comprimidos. Cabe en un **pendrive de 32 GB**.",
-     "fuente": "Wikipedia · Size of Wikipedia (datos de 2024-2025)"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-28-dato-historia-1.jpg"
-    }
-   ]
   }
  ]
 }

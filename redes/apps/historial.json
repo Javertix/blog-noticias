@@ -70,5 +70,11 @@
   "app": "cuadrilla",
   "angulo": "viaje",
   "grabacion": "cuadrilla-viaje-20261208-0325"
+ },
+ {
+  "fecha": "2026-12-20",
+  "app": "chistera",
+  "angulo": "crear-sorteo",
+  "grabacion": "chistera-crear-sorteo-20261208-0323"
  }
 ]

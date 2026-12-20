@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-20T06:45:04+00:00",
+ "updated": "2026-12-20T11:49:04+00:00",
  "posts": [
+  {
+   "id": "2026-12-20-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-20T21:00:00+01:00",
+   "texto": "Te ha tocado organizar el amigo invisible y faltan cuatro días para Nochebuena 😱 Tranquilidad: Alba lo montó en Chistera en un par de minutos. Nombre, día, presupuesto, los siete primos… y cada uno con su enlace secreto, sin cuentas. El reparto no lo ve nadie, ni siquiera ella 🎩 Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿En tu familia a quién le toca siempre organizarlo? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#nochebuena",
+    "#regalos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android. Empieza con «¿Organizas el amigo invisible? Quedan 4 días». Después Alba crea el sorteo «Navidad con los primos» con el estilo Medianoche, el jueves 24 de diciembre y 30 € por regalo, activa «Yo también participo» y apunta a Clara, Dani y los demás hasta ser siete; al crear aparece la pantalla de gestionar con un enlace secreto para cada persona y el código del sorteo. Cierra con el logo de Javertix y el botón «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-20-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-20-app-chistera.mp4",
+    "portada": "redes/img/2026-12-20-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-20-pregunta",
    "tipo": "tip",
@@ -4174,35 +4202,6 @@
    "video": {
     "src": "redes/img/2026-11-29-reel-error.mp4",
     "portada": "redes/img/2026-11-29-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-11-29-reel-noticias",
-   "tipo": "noticia",
-   "formato": "reel",
-   "publicar": "2026-11-29T12:00:00+01:00",
-   "texto": "📰 Cuatro noticias de esta semana que tocan a cualquier negocio, en 30 segundos: Verifactu ya está aplazado a octubre de 2028 en el BOE, el permiso por fallecimiento de un familiar cercano pasa de 2 a 10 días laborables (toca cambiarlo en el programa de nóminas), circula un correo falso de la Seguridad Social sobre tu pensión y roban nombres y correos de clientes de 1Password, aunque las contraseñas siguen a salvo. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Cuál te pilla más de cerca? 👇",
-   "hashtags": [
-    "#noticiasdelasemana",
-    "#pymes",
-    "#autonomos",
-    "#verifactu",
-    "#nominas",
-    "#ciberseguridad",
-    "#informatica",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog",
-   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes: Verifactu queda aplazado a octubre de 2028 en el BOE; el permiso por fallecimiento de cónyuge, padres e hijos pasa de 2 a 10 días laborables y hay que actualizar el programa de nóminas y el calendario de ausencias; circula un correo falso de la Seguridad Social sobre el expediente de pensión con un botón «Ver expediente» que no hay que pulsar; y roban nombres y correos de clientes del gestor de contraseñas 1Password, aunque las contraseñas guardadas siguen a salvo. Cierre: todas en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-29-reel-noticias.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-29-reel-noticias.mp4",
-    "portada": "redes/img/2026-11-29-reel-noticias.jpg"
    }
   }
  ]

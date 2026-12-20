@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-19T11:48:11+00:00",
+ "updated": "2026-12-20T06:45:04+00:00",
  "posts": [
+  {
+   "id": "2026-12-20-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-20T19:30:00+01:00",
+   "texto": "Pregunta de la semana: ¿a quién te toca arreglarle el ordenador (o el móvil) estas Navidades? 🎄 Respóndenos por privado, que aquí nos pasa a todos 👇",
+   "hashtags": [
+    "#informatica",
+    "#soporteinformatico",
+    "#navidad",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo claro. Etiqueta «Pregunta de la semana» y, en grande: «¿A quién te toca arreglarle el ordenador estas Navidades?». Debajo: «“Tú que sabes de esto…”» y «Respóndenos por privado».",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "PREGUNTA DE LA SEMANA 💬",
+     "titulo": "¿A quién te toca arreglarle el ordenador estas Navidades? 🎄",
+     "texto": "«Tú que sabes de esto…» 👀\n\n**Respóndenos por privado 👇**"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-20-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-20T18:30:00+01:00",
+   "texto": "🚫 «! [rejected] main -> main… failed to push some refs». Git te rechaza la subida y parece grave, pero solo significa que alguien ha subido cambios antes que tú y el servidor tiene commits que a ti te faltan. Arreglo: «git pull --rebase origin main» para traerlos y poner los tuyos encima, y después «git push». Lo que no hay que hacer nunca en una rama compartida es forzar con --force: pisarías el trabajo de tu compañero. Reto: ¿quién de tu equipo sube siempre un minuto antes que tú? Etiquétalo 👇",
+   "hashtags": [
+    "#errordeldia",
+    "#git",
+    "#github",
+    "#programacion",
+    "#desarrolloweb",
+    "#programadores",
+    "#devtips",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Empieza con una terminal titulada «¿Push rechazado?» donde «git push origin main» devuelve en rojo «! [rejected] main -> main» y «error: failed to push some refs». La mascota Jota traduce: alguien subió antes que tú. El servidor tiene cambios que tú no tienes. Solución en la terminal: «git pull --rebase origin main» y después «git push origin main», que ya entra. Aviso en rojo: no uses --force. Resumen: traer, subir y nunca forzar en ramas compartidas.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-20-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-20-reel-error.mp4",
+    "portada": "redes/img/2026-12-20-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-20-reel-noticias",
+   "tipo": "noticia",
+   "formato": "reel",
+   "publicar": "2026-12-20T12:00:00+01:00",
+   "texto": "📰 Roban los datos de unas 500.000 tarjetas en el ataque a Redsys, la pasarela con la que cobra la mayoría de tiendas online españolas: si tecleaste la tarjeta entre el 27 y el 30 de noviembre, revisa los movimientos y pregunta a tu banco. Y tres noticias más de esta semana para cualquier negocio: el falso «pasadme 5 € por Bizum para el décimo» que llega desde cuentas de WhatsApp robadas, la cuota de autónomos de 2027 ya publicada en el BOE (mismos tramos, el recargo MEI sube del 0,9 % al 1 %) y el aviso de Booking por una posible filtración de documentos y selfis de verificación. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿En tu trabajo quién cobra el décimo, y a qué número? 👇",
+   "hashtags": [
+    "#noticiasdelasemana",
+    "#pymes",
+    "#autonomos",
+    "#ciberseguridad",
+    "#redsys",
+    "#loteriadenavidad",
+    "#informatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog",
+   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes y autónomos: el ataque a Redsys expone unas 500.000 tarjetas tecleadas en compras por internet a finales de noviembre y conviene revisar los movimientos; la estafa del décimo de lotería, en la que piden 5 euros por Bizum desde una cuenta de WhatsApp robada; la cuota de autónomos de 2027 mantiene los tramos y el recargo MEI sube al 1 %; y Booking avisa de una posible filtración de fotos de DNI y selfis de verificación. Cierre: todas en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-20-reel-noticias.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-20-reel-noticias.mp4",
+    "portada": "redes/img/2026-12-20-reel-noticias.jpg"
+   }
+  },
   {
    "id": "2026-12-19-app-cuadrilla",
    "tipo": "presentacion",
@@ -4118,34 +4203,6 @@
    "video": {
     "src": "redes/img/2026-11-29-reel-noticias.mp4",
     "portada": "redes/img/2026-11-29-reel-noticias.jpg"
-   }
-  },
-  {
-   "id": "2026-11-28-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-28T18:30:00+01:00",
-   "texto": "☕ La primera webcam de la historia vigilaba… una cafetera. En 1991, en el laboratorio de informática de Cambridge, unos investigadores hartos de pasearse para encontrarla vacía le apuntaron una cámara. En 1993 la conectaron a la web, la imagen superó los dos millones de visitas y, al apagarla en 2001, la cafetera se subastó por 3.350 libras. Reto: ¿qué habrías vigilado tú en tu oficina? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#webcam",
-    "#cambridge",
-    "#internet",
-    "#cafe",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: en 1991, en el laboratorio de informática de Cambridge, hay una sola cafetera y los investigadores de otras plantas se la encuentran vacía. Dos de ellos le apuntan una cámara: imagen en gris, tres veces por minuto. En 1993 se conecta a la web y supera los dos millones de visitas. La mascota Jota cuenta que se apagó en 2001 y una barra revela que la cafetera se subastó por 3.350 libras.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-28-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-28-reel-datazo.mp4",
-    "portada": "redes/img/2026-11-28-reel-datazo.jpg"
    }
   }
  ]

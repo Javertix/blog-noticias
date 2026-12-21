@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-21T07:03:49+00:00",
+ "updated": "2026-12-21T11:47:54+00:00",
  "posts": [
+  {
+   "id": "2026-12-21-app-cesta",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-21T21:00:00+01:00",
+   "texto": "Llegáis a la casa de la playa para Nochevieja, abrís la nevera… y nadie ha hecho la compra 🏖️🎆 A Javi no le pasa: crea la lista en Cesta, escribe varios productos de golpe y cada uno se coloca solo en su categoría. Luego invita al resto con un código y todos apuntan lo que falta 🧺 Muy pronto en Google Play. ¿Quién se encarga de la compra en vuestras escapadas? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cesta",
+   "alt": "Vídeo vertical de la app Cesta: la pantalla de inicio con varias listas, se crea la lista «Casa de la playa», se escriben manzanas, galletas y zumo de golpe y cada producto aparece en su categoría; después se añaden productos de limpieza. Cierra con el logo de Javertix.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-21-app-cesta.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-21-app-cesta.mp4",
+    "portada": "redes/img/2026-12-21-app-cesta.jpg"
+   }
+  },
   {
    "id": "2026-12-21-noticia",
    "tipo": "noticia",
@@ -4307,63 +4333,6 @@
    "video": {
     "src": "redes/img/2026-11-30-reel-mito.mp4",
     "portada": "redes/img/2026-11-30-reel-mito.jpg"
-   }
-  },
-  {
-   "id": "2026-11-30-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-11-30T10:30:00+01:00",
-   "texto": "🌐 El primer dominio .com de la historia fue symbolics.com, registrado el 15 de marzo de 1985. Aquel año solo se reservaron seis… y la web aún tardaría seis años en llegar. ¿Recuerdas cuál fue la primera web que visitaste? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#internet",
-    "#dominios",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «.com» y el texto: el primer dominio .com fue symbolics.com, registrado el 15 de marzo de 1985 por un fabricante de ordenadores de Massachusetts; ese año solo se reservaron 6, y la web tardaría 6 años en llegar.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": ".com",
-     "texto": "🌐 El primer **.com** de la historia fue **symbolics.com**, registrado el **15 de marzo de 1985** por un fabricante de ordenadores de Massachusetts. Ese año solo se reservaron **6**… y la web tardaría **6 años** en llegar.",
-     "fuente": "TechCrunch · BetaNews"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-30-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-30-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-30T09:00:00+01:00",
-   "texto": "😀 Los primeros emojis cabían en una cuadrícula de 12 × 12 píxeles: 144 puntitos por dibujo. Los diseñó Shigetaka Kurita en Japón en 1999, eran 176 y hoy están en el MoMA de Nueva York. El estándar Unicode ya recoge casi 4.000. Reto: ¿cuál es el emoji que más usas? Ponlo en comentarios 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#emojis",
-    "#historiadelatecnologia",
-    "#tecnologia",
-    "#moviles",
-    "#sabiasque",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «El primer emoji: 12 × 12 píxeles». La mascota Jota bromea con que son solo 144 puntitos. Una escena sitúa la historia en Japón, 1999, donde Shigetaka Kurita los diseñó para móviles y buscas. Una barra con suspense revela que el set original tenía 176 emojis. Un contador sube hasta los casi 4.000 que recoge hoy Unicode. Última escena: los originales están en el MoMA de Nueva York. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-30-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-30-reel-dato.mp4",
-    "portada": "redes/img/2026-11-30-reel-dato.jpg"
    }
   }
  ]

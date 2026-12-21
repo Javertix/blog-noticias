@@ -1,6 +1,225 @@
 {
- "updated": "2026-12-20T11:49:04+00:00",
+ "updated": "2026-12-21T07:03:49+00:00",
  "posts": [
+  {
+   "id": "2026-12-21-noticia",
+   "tipo": "noticia",
+   "publicar": "2026-12-21T20:00:00+01:00",
+   "texto": "🧾 Autónomo: en enero la Seguridad Social empieza a revisar lo que pagaste de cuota en 2025. Compara la base que elegiste con lo que ganaste de verdad: a unos les tocará pagar y a otros les devolverán. Ojo a la primera fase: si cotizaste por una base más alta y quieres mantenerla, el plazo es corto y, si no contestas, deciden por ti. El aviso llega por notificación electrónica, no en papel. Fases, plazos y qué preparar, en el carrusel 👉 y en el blog (enlace en la bio). ¿Tú crees que te tocará pagar o que te devolverán? 👇",
+   "hashtags": [
+    "#autonomos",
+    "#seguridadsocial",
+    "#cuotadeautonomos",
+    "#regularizacion",
+    "#pymes",
+    "#emprendedores",
+    "#actualidad",
+    "#gestion",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/regularizacion-cuotas-autonomos-2025-calendario-enero-febrero-2027-mantener-base-superior-plazo-notess-que-hacer",
+   "alt": "Carrusel de Javertix en cuatro diapositivas. Portada: «Autónomo: en enero revisan lo que pagaste en 2025», con el subtítulo «Si no contestas a tiempo, la Seguridad Social decide por ti». Segunda, «Qué va a pasar»: en enero de 2027, avisos a quien cotizó por una base más alta; en febrero, previsiblemente, resoluciones a quien pagó de más o de menos; a unos les tocará pagar y a otros les devolverán; el aviso llega por NOTESS, no en papel. Tercera, «Qué hacer ya»: comprobar que entras con certificado digital o Cl@ve; avisar a tu asesoría; comparar tu rendimiento de 2025 con tu tramo y reservar dinero; no pagar nada desde un enlace de SMS o correo. Cierre: Javertix hace software de gestión a medida para saber cada mes cuánto ganas.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Actualidad",
+     "titulo": "Autónomo: en enero revisan lo que pagaste en 2025",
+     "subtitulo": "Si no contestas a tiempo, la Seguridad Social decide por ti",
+     "foto": "https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué va a pasar",
+     "puntos": [
+      "**Enero de 2027:** avisos a quien cotizó por una base más alta",
+      "**Febrero (previsto):** resoluciones a quien pagó de más o de menos",
+      "A unos les tocará pagar y a otros les devolverán",
+      "El aviso llega por **NOTESS**, no en papel"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer ya",
+     "puntos": [
+      "Comprueba que entras con **certificado digital o Cl@ve**",
+      "Avisa a tu asesoría de que estás pendiente",
+      "Compara tu rendimiento de 2025 con tu tramo y **reserva dinero**",
+      "No pagues nada desde un enlace de SMS o correo"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Sabes cada mes cuánto ganas de verdad?",
+     "subtexto": "Con un software de gestión a tu medida ves tu rendimiento al día y cambias de tramo a tiempo.",
+     "cta": "Pide presupuesto en javertix.site"
+    }
+   ],
+   "formato": "post",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-21-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1783115259399-3a5a3e0e4592?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-21-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-21-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-21-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-21T19:00:00+01:00",
+   "texto": "🔑 Deja de teclear la contraseña cada vez que entras al servidor: con un par de claves SSH entras directo y es más seguro. «ssh-keygen -t ed25519» crea las dos claves; «ssh-copy-id usuario@servidor» copia la pública (te pide la contraseña por última vez) y, desde ahí, «ssh usuario@servidor» entra sin preguntar. La clave privada no sale de tu equipo: ponle una frase de paso. Y cuando hayas probado que entras, desactiva el acceso con contraseña. Guárdalo 📌 Reto: ¿cuántos servidores tienes todavía con contraseña? 👇",
+   "hashtags": [
+    "#trucopro",
+    "#ssh",
+    "#linux",
+    "#terminal",
+    "#sysadmin",
+    "#servidores",
+    "#ciberseguridad",
+    "#programacion",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Una terminal con el título «Entra al servidor sin contraseña» muestra un intento de ssh que acaba en «Permission denied». La mascota Jota avisa de que los robots también prueban contraseñas. Otra terminal ejecuta ssh-keygen -t ed25519 y crea el par de claves. Dos tarjetas explican los dos archivos: id_ed25519, la clave privada que no sale del equipo, e id_ed25519.pub, la pública que va al servidor. Se copia con ssh-copy-id, que responde «Number of key(s) added: 1», y el siguiente ssh entra directo. Alerta en rojo: la clave privada no se comparte. Lista final: frase de paso, probar antes de cerrar y quitar las contraseñas. Cierre: un truco pro cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-21-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-21-reel-truco.mp4",
+    "portada": "redes/img/2026-12-21-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2026-12-21-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-21T17:30:00+01:00",
+   "texto": "Tip rápido: ¿le haces una foto torcida al papel y la mandas tal cual? Tu móvil ya trae escáner: recorta, endereza y lo deja como un documento 📄 ¿Lo conocías? Respóndenos por privado 👇",
+   "hashtags": [
+    "#tip",
+    "#movil",
+    "#trucos",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul. Etiqueta «Tip rápido», emoji de un documento y el título «Tu móvil ya es un escáner». Dos pasos: en iPhone, Notas, clip, Escanear documentos; en Android, Google Drive, botón de la cámara. Debajo: recorta y endereza solo.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "etiqueta": "Tip rápido",
+     "emoji": "📄",
+     "titulo": "Tu móvil ya es un escáner",
+     "puntos": [
+      "**iPhone:** Notas › clip › Escanear documentos",
+      "**Android:** Google Drive › botón de la cámara"
+     ],
+     "texto": "Recorta y endereza el papel él solo."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-21-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-21T13:30:00+01:00",
+   "texto": "🔒 «Si la web tiene candado, es segura». Pues no: el candado solo indica que la conexión va cifrada, no quién está al otro lado. Google lo estudió y solo el 11 % de la gente sabía lo que significa; y casi todas las webs de estafa ya lo llevan. Por eso Chrome anunció en 2023 que lo cambiaba por otro icono. Antes de pagar estas Navidades, lee la dirección letra a letra y no entres desde enlaces de SMS o correos. Reto: ¿tú te fiabas del candado? Cuéntanoslo 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#ciberseguridad",
+    "#https",
+    "#phishing",
+    "#comprasonline",
+    "#navidad",
+    "#seguridadinformatica",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Mito o verdad. Gancho: «¿Candado = web segura?» con el sello «¿Mito?». La mascota Jota avisa: los estafadores también lo tienen. Dos tarjetas explican lo que dice el candado: la conexión va cifrada, pero no dice quién es la web. Una barra con suspense revela que solo el 11 % de la gente sabe lo que significa, según un estudio de Google. Alerta en rojo: casi todas las webs falsas lo llevan. Chrome anunció en 2023 que lo cambiaba por otro icono. Lista final de qué hacer: leer bien la dirección, escribirla uno mismo y, ante la duda, llamar al 017. Cierre: un mito informático cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-21-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-21-reel-mito.mp4",
+    "portada": "redes/img/2026-12-21-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2026-12-21-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-21T10:30:00+01:00",
+   "texto": "▶️ ¿Sabías que a YouTube se suben más de 500 horas de vídeo cada minuto? Para ver lo de un solo día necesitarías 82 años sin dormir. ¿Cuánto rato le echas tú al día? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#youtube",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo. Etiqueta «¿Sabías que…?», la cifra «500 h» y el texto: de vídeo se suben a YouTube cada minuto; para ver lo de un solo día necesitarías 82 años. Fuente: YouTube (2019), vía Tubefilter.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "cifra": "500 h",
+     "texto": "de vídeo se suben a YouTube **cada minuto**.\nPara ver lo de un solo día necesitarías **82 años**.",
+     "fuente": "YouTube (2019), vía Tubefilter"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-21-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-21T09:00:00+01:00",
+   "texto": "☕ La primera webcam del mundo no vigilaba una calle ni un banco: vigilaba una cafetera. En 1991, unos investigadores de la Universidad de Cambridge, hartos de ir a por café y encontrar la jarra vacía, la enfocaron con una cámara de 128 × 128 píxeles en gris. En 1993 la conectaron a la web, sumó más de dos millones de visitas y, cuando la apagaron en 2001, la cafetera se subastó por 3.350 libras. Reto: ¿qué pondrías tú delante de una cámara en tu oficina? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#webcam",
+    "#historiadeinternet",
+    "#cafe",
+    "#informatica",
+    "#tecnologia",
+    "#sabiasque",
+    "#curiosidades",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «La 1.ª webcam vigilaba una cafetera». La mascota Jota bromea con que primero va el café y luego internet. Se cuenta que en 1991, en la Universidad de Cambridge, los investigadores se cansaron de encontrar la jarra vacía y la enfocaron con una cámara. Una cifra revela que la imagen medía 128 × 128 píxeles, en escala de grises. En 1993 se conectó a la web y superó los 2 millones de visitas. Se apagó en 2001 y una barra con suspense revela que la cafetera se subastó por 3.350 libras. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-21-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-21-reel-dato.mp4",
+    "portada": "redes/img/2026-12-21-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-20-app-chistera",
    "tipo": "presentacion",
@@ -4145,63 +4364,6 @@
    "video": {
     "src": "redes/img/2026-11-30-reel-dato.mp4",
     "portada": "redes/img/2026-11-30-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-29-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-29T19:30:00+01:00",
-   "texto": "Pregunta de la semana: ¿cuál es el programa más antiguo que sigue funcionando en tu trabajo? 🦕 Respóndenos por privado, que hay auténticas reliquias 👇",
-   "hashtags": [
-    "#preguntadelasemana",
-    "#informatica",
-    "#oficina",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la etiqueta Pregunta de la semana y el texto: ¿Cuál es el programa más antiguo que sigue funcionando en tu trabajo? Ese que nadie se atreve a tocar. Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta de la semana 💬",
-     "titulo": "¿Cuál es el **programa más antiguo** que sigue funcionando en tu trabajo? 🦕",
-     "texto": "Ese que nadie se atreve a tocar… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-29-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-29-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-29T18:30:00+01:00",
-   "texto": "🔒 «SSL certificate problem: certificate has expired». Tu web amanece con el aviso de «no es segura» y nadie ha tocado nada. No es un ataque: es una fecha. Los certificados gratuitos de Let's Encrypt duran 90 días y, si la renovación automática falla, caducan sin avisar. Se arregla en un minuto con certbot renew… y se evita probando la renovación con --dry-run. Guárdalo para la próxima 📌 Reto: ¿a quién le ha caducado un certificado en fin de semana? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#ssl",
-    "#https",
-    "#certbot",
-    "#sysadmin",
-    "#desarrolloweb",
-    "#programacion",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre el error de certificado caducado. Una terminal muestra en rojo el error de curl «SSL certificate problem: certificate has expired». Se explica que no es un ataque sino una fecha: los certificados de Let's Encrypt duran 90 días. Se comprueba la caducidad con sudo certbot certificates, se renueva con sudo certbot renew y se recarga nginx. Aviso final: si no se renueva solo, volverá a pasar en 3 meses; conviene probar la renovación con --dry-run, revisar el temporizador y ponerse un aviso.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-29-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-29-reel-error.mp4",
-    "portada": "redes/img/2026-11-29-reel-error.jpg"
    }
   }
  ]

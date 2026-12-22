@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-22T07:10:54+00:00",
+ "updated": "2026-12-22T11:46:26+00:00",
  "posts": [
+  {
+   "id": "2026-12-22-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-22T21:00:00+01:00",
+   "texto": "¿Nochebuena pasado mañana y el amigo invisible sin sortear? 🎩⏱️ En treinta segundos: Ana apunta a los primos, le da a sortear y el reparto lo hace el servidor, sin que nadie lo vea, ni siquiera ella. Cada uno toca su chistera y descubre a quién le regala. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Vosotros ya habéis hecho el sorteo o lo dejáis para el último día? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#nochebuena",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android. Empieza con «Amigo invisible en 30 segundos». Ana apunta a la gente del sorteo «Navidad con los primos» (Nuria, Alex, Dani y Lorena), pulsa hacer el sorteo, aparece «¡Sorteo hecho!» y al tocar la chistera sale «Le regalas a Alex». Después, tres tarjetas: enlace secreto sin cuentas, lista de deseos y chat anónimo. Cierra con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-22-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-22-app-chistera.mp4",
+    "portada": "redes/img/2026-12-22-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-22-reel-datazo",
    "tipo": "dato",
@@ -4259,63 +4286,6 @@
    "video": {
     "src": "redes/img/2026-12-01-reel-pyme.mp4",
     "portada": "redes/img/2026-12-01-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-12-01-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-01T10:30:00+01:00",
-   "texto": "¿Sabías que el iPhone tardó dos años en tener copiar y pegar? Salió en 2007 y la función llegó el 17 de junio de 2009, con iPhone OS 3.0 ✂️ ¿Qué función te parece hoy imprescindible y antes no existía? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#moviles",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…? 2 años. Es lo que tardó el iPhone en tener copiar y pegar: salió en 2007 y la función llegó el 17 de junio de 2009, con iPhone OS 3.0. Apple la anunció entre sus más de 100 novedades». Fuente: Apple Newsroom, 8 de junio de 2009.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "2 años",
-     "texto": "✂️ Es lo que tardó el **iPhone** en tener **copiar y pegar**: salió en **2007** y la función llegó el **17 de junio de 2009**, con iPhone OS 3.0. Apple la anunció entre sus **más de 100 novedades**.",
-     "fuente": "Apple Newsroom · 8 de junio de 2009"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-01-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-01-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-01T09:00:00+01:00",
-   "texto": "🛒 En 2015, un hombre compró google.com por 12 dólares… y fue suyo durante un minuto. El dominio aparecía disponible, lo metió en el carrito, pagó con tarjeta y el pago pasó. Google canceló la compra y le dio una recompensa de 6.006,13 dólares (los números imitan su nombre). Él lo donó todo y la empresa dobló la cifra. Reto: ¿qué dominio comprarías tú si mañana apareciera libre? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#google",
-    "#dominios",
-    "#internet",
-    "#curiosidades",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «Compró google.com por 12 $». La mascota Jota adelanta que le duró un minuto. En 2015, un antiguo empleado curioseaba dominios en venta y ese aparecía disponible: pagó 12 dólares con tarjeta y el pago pasó. Una alerta roja indica que la compra se canceló al minuto. Una barra con suspense revela la recompensa: 6.006,13 dólares, números que imitan la palabra Google. Él lo donó todo y la empresa dobló la cifra.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-01-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-01-reel-dato.mp4",
-    "portada": "redes/img/2026-12-01-reel-dato.jpg"
    }
   }
  ]

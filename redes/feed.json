@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-21T11:47:54+00:00",
+ "updated": "2026-12-22T07:10:54+00:00",
  "posts": [
+  {
+   "id": "2026-12-22-reel-datazo",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-22T19:00:00+01:00",
+   "texto": "🎅 En 1955, un niño llamó por teléfono a Papá Noel… y le contestó un coronel de la defensa aérea de Estados Unidos. Unos grandes almacenes de Colorado habían publicado un anuncio con un número para hablar con él; por un número mal impreso o mal marcado (nunca se aclaró), la llamada acabó en el centro que vigilaba el cielo. El coronel Harry Shoup vio la ocasión y su centro anunció que seguiría el trineo con sus radares. Desde 1958 lo hace el NORAD, desde 1997 también por internet, y en la Nochebuena de 2025 más de 1.000 voluntarios atendieron unas 380.000 llamadas. ¿Conocías la historia? Etiqueta a quien vaya a mirar el radar este jueves 👇",
+   "hashtags": [
+    "#datazoit",
+    "#historiadelainformatica",
+    "#navidad",
+    "#papanoel",
+    "#nochebuena",
+    "#sabiasque",
+    "#tecnologia",
+    "#curiosidades",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix que cuenta una historia: en 1955, en Colorado, un niño llama a Papá Noel por un anuncio de unos grandes almacenes y, por un número equivocado, contesta un coronel de la defensa aérea. La mascota Jota avisa de que el coronel no colgó. Su centro anunció que seguiría el trineo con sus radares; hoy lo hace el NORAD, con web desde 1997, y en 2025 atendió unas 380.000 llamadas con más de 1.000 voluntarios. Cierre: una historia de la informática cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-22-reel-datazo.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-22-reel-datazo.mp4",
+    "portada": "redes/img/2026-12-22-reel-datazo.jpg"
+   }
+  },
+  {
+   "id": "2026-12-22-meme",
+   "tipo": "meme",
+   "formato": "historia",
+   "publicar": "2026-12-22T17:30:00+01:00",
+   "texto": "Lo tenía todo calculado 🦐 Etiqueta a quien le toca guardia esta Nochebuena.",
+   "hashtags": [
+    "#humorinformatico",
+    "#programacion",
+    "#sysadmin",
+    "#javertix"
+   ],
+   "alt": "Meme con aspecto de editor de código sobre fondo oscuro, titulado «Guardia de Nochebuena». El archivo servidor.py define una función estado: si el día es laborable devuelve «todo en verde»; si es Nochebuena, se cae a las 21:30. Los comentarios finales dicen: «358 días sin una sola alerta. Se lo guardaba para los langostinos».",
+   "tendencia": {
+    "formato": "Guardias y caídas de producción justo fuera de horario (el miedo a la guardia y el «no despliegues en viernes», de lo más repetido estas semanas), llevado a la Nochebuena; remate en el comentario final · plantilla codigo",
+    "fuente": "https://yipzap.com/dont-deploy-on-friday-16-programmer-memes-every-dev-gets/"
+   },
+   "diapositivas": [
+    {
+     "plantilla": "codigo",
+     "fondo": "oscuro",
+     "titulo": "Guardia de Nochebuena",
+     "archivo": "servidor.py",
+     "codigo": "def estado(dia):\n    if dia.es_laborable():\n        return \"todo en verde\"\n    if dia.es_nochebuena():\n        return caerse(a_las=\"21:30\")\n\n# 358 días sin una sola alerta.\n# Se lo guardaba para los langostinos."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-22-meme-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-22T13:30:00+01:00",
+   "enlace": "https://javertix.site/servicios",
+   "texto": "🖥️ Si el ordenador de tu negocio sigue con Windows 10 y nadie lo apuntó a la prórroga, hoy cumple 434 días sin parches de seguridad: el soporte terminó el 14 de octubre de 2025. Microsoft ha alargado las actualizaciones ampliadas hasta el 12 de octubre de 2027 (gratis en Europa para equipos personales con cuenta de Microsoft; los equipos administrados por una empresa van por un programa de pago), pero es una prórroga, no una solución. Tres pasos: activarla, comprobar si el equipo admite Windows 11 y planificar el cambio con calma. ¿Cuántos equipos con Windows 10 quedan en tu oficina? Cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
+   "hashtags": [
+    "#pymes",
+    "#autonomos",
+    "#windows10",
+    "#windows11",
+    "#soporteinformatico",
+    "#ciberseguridad",
+    "#mantenimientoinformatico",
+    "#madrid",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿Sigues con Windows 10?». El soporte terminó el 14 de octubre de 2025. Una barra con suspense revela que un equipo sin la prórroga lleva 434 días sin parches de seguridad, y una alerta avisa de que cada fallo nuevo se queda abierto. La mascota Jota recuerda que la prórroga acaba el 12 de octubre de 2027. Lista de qué hacer: activar la prórroga, comprobar si admite Windows 11 y planificar la renovación. Cierre: pide presupuesto en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-22-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-22-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-22-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-22-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-22T10:30:00+01:00",
+   "texto": "😂 El 92 % de las personas con internet usa emojis. ¿Cuál es el tuyo más usado? Cuéntanoslo por privado.",
+   "hashtags": [
+    "#datocurioso",
+    "#emojis",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo. Etiqueta «¿Sabías que…?», la cifra «92 %» y el texto: de las personas con internet usa emojis; el más usado es la cara que llora de risa, con más del 5 % de todos los que se envían. Fuente: Consorcio Unicode (2021).",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "cifra": "92 %",
+     "texto": "de las personas con internet usa **emojis**.\nEl más usado es 😂: él solo supone más del **5 %** de todos los que se envían.",
+     "fuente": "Consorcio Unicode (2021)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-22-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-22T09:00:00+01:00",
+   "texto": "🌐 El primer «.com» de la historia se registró en 1985, seis años antes de que existiera la web. Fue symbolics.com, de una empresa de ordenadores, el 15 de marzo de aquel año… y 41 años después sigue registrado. Hoy hay 169,8 millones de dominios .com, según el último recuento del sector. Reto: sin buscarlo, ¿de qué año crees que es el dominio de tu empresa o de tu web favorita? Te leemos 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#internet",
+    "#dominios",
+    "#historiadeinternet",
+    "#sabiasque",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿El primer .com?». La mascota Jota avisa de que no es el que piensas. Fue symbolics.com, registrado el 15 de marzo de 1985, seis años antes de que naciera la web. Una barra con suspense revela que hoy hay 169,8 millones de dominios .com, y que el primero sigue registrado 41 años después. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-22-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-22-reel-dato.mp4",
+    "portada": "redes/img/2026-12-22-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-21-app-cesta",
    "tipo": "presentacion",
@@ -4170,169 +4316,6 @@
    "video": {
     "src": "redes/img/2026-12-01-reel-dato.mp4",
     "portada": "redes/img/2026-12-01-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-11-30-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-11-30T20:00:00+01:00",
-   "texto": "🔑 Aparece en internet una base de datos abierta con unos 2.000 millones de usuarios y contraseñas robados por virus, con carpetas de España y cookies de sesión. Lo importante no es la cifra, sino el orden en que reaccionas: si el equipo sigue infectado, la contraseña nueva también se la llevan. Primero se limpia el ordenador, después se cambian las claves y se cierran todas las sesiones. Los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿Desde qué ordenadores se abre el correo de tu negocio?",
-   "hashtags": [
-    "#ciberseguridad",
-    "#contraseñas",
-    "#infostealer",
-    "#pymes",
-    "#autonomos",
-    "#seguridadinformatica",
-    "#verificacionendospasos",
-    "#soporteinformatico",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/base-datos-abierta-2000-millones-contrasenas-robadas-cookies-sesion-cambiar-contrasena-no-basta-que-hacer",
-   "alt": "Carrusel de Javertix. Portada con el titular «Cambiar la contraseña ya no basta: haz esto antes». Segunda imagen, lo esencial: una base de datos abierta con unos 2.000 millones de claves robadas; hay carpetas de España; vienen de virus que vacían el navegador; incluyen cookies de sesión, con las que se entra sin contraseña. Tercera, qué hacer en este orden: primero, análisis completo del equipo; cambia las claves desde un equipo limpio, empezando por el correo; cierra todas las sesiones abiertas; activa la verificación en dos pasos. Última: Javertix revisa los equipos de tu oficina.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Ciberseguridad",
-     "titulo": "Cambiar la contraseña ya\nno basta: haz esto antes",
-     "subtitulo": "2.000 millones de claves robadas, al descubierto. El orden importa",
-     "foto": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "Una base de datos abierta con unos **2.000 millones** de claves robadas",
-      "Hay carpetas de **España**",
-      "Vienen de **virus** que vacían el navegador",
-      "Incluyen **cookies de sesión**: se entra sin contraseña"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer, en este orden",
-     "puntos": [
-      "Primero, **análisis completo** del equipo sospechoso",
-      "Cambia las claves desde un **equipo limpio**, empezando por el correo",
-      "**Cierra todas las sesiones** abiertas",
-      "Activa la **verificación en dos pasos**"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿Seguro que tus equipos están limpios?",
-     "subtexto": "Revisamos los ordenadores de tu oficina para que el correo y la facturación solo se abran desde equipos seguros.",
-     "cta": "Soporte y reparación en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-30-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-11-30-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-30-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-11-30-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-30-reel-truco",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-11-30T19:00:00+01:00",
-   "texto": "🚨 Tienes cambios a medias, te piden arreglar un fallo urgente y git no te deja cambiar de rama. No hagas un commit de compromiso: «git stash -u» guarda todo en un cajón (también los archivos nuevos), arreglas el fallo y con «git stash pop» lo recuperas tal cual. Eso sí: el stash no es un almacén; revísalo con «git stash list». Guárdalo 📌 Reto: ¿cuántos stash olvidados tienes ahora mismo? Sé sincero 👇",
-   "hashtags": [
-    "#trucopro",
-    "#git",
-    "#gitstash",
-    "#programacion",
-    "#desarrolloweb",
-    "#devtips",
-    "#terminal",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Una terminal con el título «A medias… y un fallo urgente» muestra el error de git al intentar cambiar de rama con cambios sin guardar. La mascota Jota pide no guardar a medias con el mensaje «cosas». Otra terminal escribe git stash -u y git responde que ha guardado el directorio de trabajo. Después se cambia a main, se arregla el fallo y se vuelve a la rama. Con git stash pop se recuperan los cambios. Una alerta avisa de que el stash no es un almacén. Lista final: git stash list y git stash -m para ponerle nombre. Cierra Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-30-reel-truco.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-30-reel-truco.mp4",
-    "portada": "redes/img/2026-11-30-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-11-30-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-11-30T17:30:00+01:00",
-   "texto": "Tip rápido: ¿no atinas a poner el cursor en medio de una palabra? En iPhone, mantén pulsada la barra espaciadora y el teclado se convierte en un panel táctil; en Android, con el teclado de Google (Gboard), desliza el dedo sobre ella ⌨️ ¿Lo conocías? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#tips",
-    "#movil",
-    "#teclado",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿No atinas con el cursor? Usa la barra espaciadora». Tres puntos: en iPhone, mantenla pulsada y arrastra; en Android con Gboard, desliza el dedo sobre ella; el cursor se mueve letra a letra.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "⌨️",
-     "titulo": "¿Cursor rebelde?\n**Barra espaciadora**",
-     "puntos": [
-      "**iPhone:** mantenla pulsada y arrastra",
-      "**Android:** desliza el dedo sobre ella",
-      "Se mueve **letra a letra**"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-30-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-30-reel-mito",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-11-30T13:30:00+01:00",
-   "texto": "📸 «Cuantos más megapíxeles, mejores fotos». Pues no: un móvil con sensor de 200 megapíxeles junta 16 píxeles en uno y, por defecto, te entrega fotos de unos 12. Lo que manda es el tamaño del sensor y la luz que capta, no la cifra de la caja. Reto: ¿de cuántos megapíxeles es la cámara de tu móvil… y lo sabías sin mirarlo? 👇",
-   "hashtags": [
-    "#mitooverdad",
-    "#megapixeles",
-    "#fotografiamovil",
-    "#moviles",
-    "#camara",
-    "#tecnologia",
-    "#smartphone",
-    "#consejostech",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «¿Más megapíxeles, mejores fotos?», con el sello «¿Mito?». La mascota Jota avisa: tu móvil de 200 megapíxeles hace fotos de 12. Los píxeles son tan pequeños que captan poca luz, así que el sensor junta 16 en 1. Una barra con suspense revela el resultado: 12,5 megapíxeles. Alerta: manda el sensor, no la cifra. Qué mirar al comprar: tamaño del sensor, fotos de noche y pruebas reales. Cierre: un mito informático cada semana.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-11-30-reel-mito.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-11-30-reel-mito.mp4",
-    "portada": "redes/img/2026-11-30-reel-mito.jpg"
    }
   }
  ]

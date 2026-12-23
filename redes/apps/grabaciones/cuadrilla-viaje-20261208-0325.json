@@ -1,0 +1,63 @@
+﻿{
+    "id":  "cuadrilla-viaje-20261208-0325",
+    "app":  "cuadrilla",
+    "angulo":  "viaje",
+    "fecha":  "2026-12-08T03:29:10",
+    "pasos":  [
+                  {
+                      "paso":  "abrir",
+                      "t":  21.44,
+                      "dur":  1.75
+                  },
+                  {
+                      "paso":  "bienvenida",
+                      "t":  30.76,
+                      "dur":  3.71
+                  },
+                  {
+                      "paso":  "nuevo",
+                      "t":  49.72,
+                      "dur":  4.23
+                  },
+                  {
+                      "paso":  "nombre",
+                      "t":  62.36,
+                      "dur":  4.62
+                  },
+                  {
+                      "paso":  "gente",
+                      "t":  66.98,
+                      "dur":  3.68
+                  },
+                  {
+                      "paso":  "crear",
+                      "t":  91.38,
+                      "dur":  2.9
+                  },
+                  {
+                      "paso":  "gasto",
+                      "t":  95.59,
+                      "dur":  3.83
+                  },
+                  {
+                      "paso":  "guardado",
+                      "t":  133.69,
+                      "dur":  3.28
+                  },
+                  {
+                      "paso":  "gasto2",
+                      "t":  139.79,
+                      "dur":  3.79
+                  },
+                  {
+                      "paso":  "saldos",
+                      "t":  174.17,
+                      "dur":  2.98
+                  },
+                  {
+                      "paso":  "estadisticas",
+                      "t":  178.38,
+                      "dur":  2.7
+                  }
+              ]
+}

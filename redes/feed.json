@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-23T06:55:50+00:00",
+ "updated": "2026-12-23T11:52:17+00:00",
  "posts": [
+  {
+   "id": "2026-12-23-app-cuadrilla",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-23T21:00:00+01:00",
+   "texto": "Antes: tickets arrugados, la calculadora del móvil y alguien que «ya te lo paga luego» 🧾🧮 Ahora: Diego crea el grupo «Viaje a Lisboa» en Cuadrilla, apunta el alojamiento y el súper, y la app lo reparte sola entre los cuatro y le dice cómo saldarlo en solo tres pagos. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿En vuestro grupo quién es el de la calculadora? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cuadrilla",
+   "alt": "Reel de Cuadrilla, app de gastos en grupo, grabada en un móvil Android. Empieza con «Antes: tickets y calculadora». Ahora: Diego crea el grupo «Viaje a Lisboa» con Laura, Raul y Alex, apunta un alojamiento de 48 euros que se reparte entre los cuatro y después un supermercado de 40 euros, a 10 euros por cabeza; el grupo muestra 88 euros de gasto y el botón «Cómo saldar · 3 pagos». Después, tres tarjetas: repartos por partes o porcentajes, sin conexión y asistente con IA. Cierra con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-23-app-cuadrilla.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-23-app-cuadrilla.mp4",
+    "portada": "redes/img/2026-12-23-app-cuadrilla.jpg"
+   }
+  },
   {
    "id": "2026-12-23-noticia",
    "tipo": "noticia",
@@ -4320,63 +4346,6 @@
    "video": {
     "src": "redes/img/2026-12-02-reel-error.mp4",
     "portada": "redes/img/2026-12-02-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-12-02-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-02T10:30:00+01:00",
-   "texto": "📨 El primer correo basura de la historia se envió el 3 de mayo de 1978 a 397 cuentas de ARPANET: un comercial anunciaba sus ordenadores. Las quejas llegaron enseguida… y el spam ya no se fue. ¿Cuántos correos sin leer tienes ahora mismo? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#correoelectronico",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo. Cifra grande: 397. Texto: son las cuentas que recibieron el primer correo basura de la historia, el 3 de mayo de 1978. Gary Thuerk, comercial de Digital Equipment, anunciaba sus ordenadores por ARPANET, y las quejas fueron inmediatas. Fuente: Guinness World Records y Computer History Museum.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "397",
-     "texto": "📨 Son las cuentas que recibieron el **primer correo basura** de la historia, el **3 de mayo de 1978**: un comercial, Gary Thuerk, anunciaba sus ordenadores por **ARPANET**. Las quejas fueron inmediatas.",
-     "fuente": "Guinness World Records · Computer History Museum"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-02-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-02-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-02T09:00:00+01:00",
-   "texto": "📧 La arroba de tu correo es más vieja que el Quijote. La más antigua que se conserva está en una carta del 4 de mayo de 1536: un mercader italiano, Francesco Lapi, la usó para abreviar «ánfora», una medida de la época. Llegó a las máquinas de escribir hacia 1880 y, en 1971, Ray Tomlinson la eligió para el correo electrónico porque casi nadie la usaba. Reto: ¿qué otro símbolo del teclado no sabes de dónde sale? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#arroba",
-    "#correoelectronico",
-    "#historiadelatecnologia",
-    "#curiosidades",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «¿Cuántos años tiene la @?». La mascota Jota adelanta que es más vieja que el Quijote. La arroba más antigua que se conserva está en una carta de 1536 de un mercader italiano, Francesco Lapi, que la usó para abreviar «ánfora», una medida. Hacia 1880 llegó a las máquinas de escribir y en 1971 Ray Tomlinson la eligió para el correo electrónico porque casi nadie la usaba. Una barra con suspense revela que tiene 490 años.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-02-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-02-reel-dato.mp4",
-    "portada": "redes/img/2026-12-02-reel-dato.jpg"
    }
   }
  ]

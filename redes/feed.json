@@ -1,6 +1,220 @@
 {
- "updated": "2026-12-22T11:46:26+00:00",
+ "updated": "2026-12-23T06:55:50+00:00",
  "posts": [
+  {
+   "id": "2026-12-23-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2026-12-23T20:00:00+01:00",
+   "texto": "📧 ¿Lees en Gmail el correo de info@tunegocio.es? En enero puede dejar de llegarte sin ningún aviso. Google retira de Gmail en el ordenador la función que recoge el correo de otras cuentas (POP) y Gmailify. Los mensajes de clientes se quedarán en el buzón antiguo, que nadie mira. La buena noticia: «Enviar como» se mantiene. Cómo comprobar si te afecta y qué configurar, en el carrusel 👉 y en el blog (enlace en la bio). ¿Cuántos buzones tiene tu negocio… y cuántos miras de verdad? 👇",
+   "hashtags": [
+    "#gmail",
+    "#correoelectronico",
+    "#pymes",
+    "#autonomos",
+    "#google",
+    "#soporteinformatico",
+    "#actualidad",
+    "#informatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/gmail-deja-de-recoger-correo-de-otras-cuentas-pop-gmailify-enero-2027-enviar-como-se-mantiene-que-hacer",
+   "alt": "Carrusel de Javertix en cuatro diapositivas. Portada: «¿Correo de empresa en Gmail? Ojo en enero», con el subtítulo «Google retira la función que lo recoge: dejará de llegar sin avisar». Segunda, «Qué cambia»: en enero de 2027 Gmail web deja de recoger el correo de otras cuentas (POP) y Gmailify; falla en silencio y los mensajes se quedan en el buzón antiguo; «Enviar como» se mantiene; lo ya importado no se borra. Tercera, «Qué hacer»: mirar en Ajustes, Cuentas e importación, si hay alguna dirección en «Consultar el correo de otras cuentas»; activar el reenvío en el proveedor del buzón; probarlo desde otra cuenta y mirar el spam; quitar la importación antigua. Cierre: Javertix lo deja configurado y probado desde soporte informático.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Apps · Correo",
+     "titulo": "¿Correo de empresa\nen Gmail? Ojo en enero",
+     "subtitulo": "Google retira la función que lo recoge: dejará de llegar sin avisar",
+     "foto": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué cambia",
+     "puntos": [
+      "**Enero de 2027:** Gmail web deja de recoger el correo de otras cuentas (POP) y Gmailify",
+      "Falla **en silencio**: los mensajes se quedan en el buzón antiguo",
+      "**«Enviar como» se mantiene:** sigues respondiendo con tu dirección",
+      "Lo ya importado **no se borra**"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer",
+     "puntos": [
+      "Mira en **Ajustes › Cuentas e importación** si hay alguna dirección en «Consultar el correo de otras cuentas»",
+      "Si la hay, activa el **reenvío** a Gmail en el proveedor de ese buzón",
+      "**Pruébalo** desde otra cuenta y mira el spam",
+      "Quita la importación antigua para no recibir duplicados"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Tu correo de empresa son dos buzones pegados con cinta?",
+     "subtexto": "Te dejamos un único buzón profesional con tu dominio, configurado y probado.",
+     "cta": "Soporte informático en javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-23-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-23-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-23-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-23-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-reel-estafa",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-23T19:00:00+01:00",
+   "texto": "🎁 «Soy tu jefe. Necesito que compres unas tarjetas regalo, es urgente y no puedo hablar». Si te llega este mensaje, para: es una variante del fraude del CEO y suele ir a por el último que ha llegado a la empresa. Las señales: mucha prisa, secreto y una dirección que se parece a la de tu jefe, pero no es la suya. No contestes: llámale tú a su número de siempre. ¿Ya has enviado los códigos? Llama al 017 de INCIBE: es gratis y confidencial. ¿Os ha llegado alguno así en la oficina? Cuéntanoslo 👇",
+   "hashtags": [
+    "#ciberseguridad",
+    "#estafas",
+    "#fraudedelceo",
+    "#pymes",
+    "#autonomos",
+    "#seguridadinformatica",
+    "#incibe",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «Tu jefe te pide tarjetas regalo», con un regalo y el sello «¿Estafa?». La mascota Jota avisa de que tu jefe no sabe nada. Una escena muestra el mensaje: dice que está reunido y que no le llames. Una alerta roja avisa de que luego pide los códigos y el dinero vuela. Una lista da las señales (mucha prisa, pide secreto, dirección parecida) y otra qué hacer (llama tú a tu jefe, pagos con dos firmas). Después aparece el 017, la línea de INCIBE, gratis y confidencial. Cierra Jota: una estafa desmontada cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-23-reel-estafa.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-23-reel-estafa.mp4",
+    "portada": "redes/img/2026-12-23-reel-estafa.jpg"
+   }
+  },
+  {
+   "id": "2026-12-23-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-23T17:30:00+01:00",
+   "texto": "Pregunta del miércoles: ¿apagas las notificaciones del trabajo en Navidad o eres de «lo miro un momento»? 🔕 Respóndenos por privado, que no se lo decimos a tu jefe 👇",
+   "hashtags": [
+    "#informatica",
+    "#trabajo",
+    "#navidad",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo claro. Etiqueta «Pregunta para la comunidad» y, en grande: «¿Apagas las notificaciones del trabajo en Navidad?». Debajo: «¿O eres de “lo miro un momento”…?» y «Respóndenos por privado».",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "PREGUNTA PARA LA COMUNIDAD 💬",
+     "titulo": "¿Apagas las notificaciones del trabajo en Navidad? 🔕",
+     "texto": "¿O eres de «lo miro un momento»…? 👀\n\n**Respóndenos por privado 👇**"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-23-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-23T13:30:00+01:00",
+   "texto": "🚧 «…has been blocked by CORS policy». Tu web llama a tu propio servidor y el navegador lo bloquea. Tu código está bien: como la web y la API están en direcciones distintas, el navegador exige que el servidor dé permiso con la cabecera Access-Control-Allow-Origin. Compruébalo con curl, añádela en el servidor con la dirección de tu web y repite la prueba. Y ojo con el asterisco: deja entrar a cualquier web, así que solo vale para APIs públicas. Reto: ¿cuántas horas te ha robado CORS? Confiesa 👇",
+   "hashtags": [
+    "#cors",
+    "#programacion",
+    "#desarrolloweb",
+    "#errordeldia",
+    "#javascript",
+    "#backend",
+    "#developers",
+    "#devtips",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Arranca con la consola del navegador mostrando en rojo «Access to fetch at 'https://api.tienda.es/pedidos' has been blocked by CORS policy», bajo el título «¿Bloqueado por CORS?». La mascota Jota aclara que tu código está bien. Una escena explica que web y servidor están en direcciones distintas y el navegador desconfía. Una terminal comprueba con curl que la respuesta no trae la cabecera de permiso; otra enseña la línea de nginx que añade Access-Control-Allow-Origin con la dirección de la web, y una tercera confirma que ya aparece. Una alerta avisa de que el asterisco abre la puerta a cualquier web. Cierra Jota: un error resuelto cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-23-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-23-reel-error.mp4",
+    "portada": "redes/img/2026-12-23-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-23-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-23T10:30:00+01:00",
+   "texto": "🔦 Lo primero que se vendió en eBay fue un puntero láser roto: 14,83 dólares, en 1995. ¿Qué es lo más raro que has comprado tú por internet? Cuéntanoslo por privado.",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#internet",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo. Etiqueta «¿Sabías que…?», la cifra «14,83 $» y el texto: es lo que pagaron por el primer artículo vendido en eBay, en 1995: un puntero láser roto. El anuncio avisaba de que no funcionaba ni con pilas nuevas, salió por 1 dólar y aun así hubo puja. Fuente: eBay y revista TIME (2015).",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "14,83 $",
+     "texto": "🔦 Es lo que pagaron por el **primer artículo vendido en eBay**, en **1995**: un **puntero láser roto**. El anuncio avisaba de que no funcionaba ni con pilas nuevas, salió por **1 dólar**… y aun así hubo puja.",
+     "fuente": "eBay y revista TIME (2015)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-23-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-23T09:00:00+01:00",
+   "texto": "🎁 El mejor regalo de Navidad de la historia se entregó tal día como hoy, un 23 de diciembre de 1947: el primer transistor. Dos físicos de los Laboratorios Bell, John Bardeen y Walter Brattain, enseñaron a sus jefes un trozo de germanio con una lámina de oro y una cuña de plástico que amplificaba la señal hasta 100 veces. Hoy, el chip de un solo móvil lleva 19.000 millones. Reto: sin mirar, ¿cuántos aparatos con chip tienes ahora mismo a un metro? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#taldiacomohoy",
+    "#transistor",
+    "#historiadelainformatica",
+    "#tecnologia",
+    "#sabiasque",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «El regalo de Navidad de 1947», con un regalo. La mascota Jota adelanta que lo llevas en la mano. Dos escenas cuentan que el 23 de diciembre de 1947, en los Laboratorios Bell, dos físicos presentaron un invento hecho con germanio, oro y plástico. Una cifra muestra que amplificaba la señal hasta 100 veces: era el primer transistor. Una barra con suspense revela que el chip de un móvil actual lleva 19.000 millones de transistores. Un colega lo llamó «un magnífico regalo de Navidad». Cierra Jota: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-23-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-23-reel-dato.mp4",
+    "portada": "redes/img/2026-12-23-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-22-app-chistera",
    "tipo": "presentacion",
@@ -4163,129 +4377,6 @@
    "video": {
     "src": "redes/img/2026-12-02-reel-dato.mp4",
     "portada": "redes/img/2026-12-02-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-01-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-01T19:00:00+01:00",
-   "texto": "🛰️ En 1999, la NASA perdió una sonda de 125 millones de dólares por no convertir unidades. El programa de un equipo daba la fuerza en libras; el del otro esperaba unidades métricas. Tras nueve meses de viaje, la Mars Climate Orbiter pasó a unos 57 km de Marte en vez de a más de 200… y se desintegró en la atmósfera. Reto: ¿cuál es el fallo más tonto que te ha costado más caro? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#nasa",
-    "#marte",
-    "#software",
-    "#programacion",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: en 1999, la NASA pierde una nave de 125 millones de dólares. La sonda viaja nueve meses hasta Marte. El programa de un equipo calcula en libras y el otro espera unidades métricas: cada dato sale 4,45 veces más grande. Una barra con suspense revela que debía pasar a 224 kilómetros de Marte y pasó a unos 57. Una alerta roja indica que se desintegró en la atmósfera. La mascota Jota cierra con la moraleja: pon siempre las unidades.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-01-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-01-reel-datazo.mp4",
-    "portada": "redes/img/2026-12-01-reel-datazo.jpg"
-   }
-  },
-  {
-   "id": "2026-12-01-meme",
-   "tipo": "meme",
-   "formato": "historia",
-   "publicar": "2026-12-01T17:30:00+01:00",
-   "texto": "1 de diciembre: la ilusión, intacta 🎄 Etiqueta a quien este año «sí que lo acaba».",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#adventofcode",
-    "#javertix"
-   ],
-   "alt": "Meme con forma de terminal sobre fondo oscuro, titulado «Advent of Code, día 1». El primer comando resuelve el día 1 y la salida muestra dos estrellas en 9 minutos. El segundo escribe «Este año lo acabo». El tercero lista la carpeta de años anteriores: 2022 se quedó en el día 7, 2023 en el día 5, 2024 en el día 6 y 2025 en el día 4.",
-   "tendencia": {
-    "formato": "Empieza Advent of Code (1 de diciembre) y se comenta el reto como vuelta a programar «a mano»; tema: el entusiasmo del día 1 frente a los retos abandonados · plantilla terminal",
-    "fuente": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "terminal",
-     "fondo": "oscuro",
-     "titulo": "Advent of Code, día 1",
-     "ventana": "1-de-diciembre",
-     "prompt": "$",
-     "lineas": [
-      {
-       "cmd": "aoc resolver --dia 1"
-      },
-      {
-       "out": "⭐⭐ en 9 minutos",
-       "color": "ok"
-      },
-      {
-       "cmd": "echo \"Este año lo acabo\""
-      },
-      {
-       "out": "Este año lo acabo",
-       "color": "out"
-      },
-      {
-       "cmd": "ls ~/advent/"
-      },
-      {
-       "out": "2022-hasta-el-dia-7/",
-       "color": "gris"
-      },
-      {
-       "out": "2023-hasta-el-dia-5/",
-       "color": "gris"
-      },
-      {
-       "out": "2024-hasta-el-dia-6/",
-       "color": "gris"
-      },
-      {
-       "out": "2025-hasta-el-dia-4/",
-       "color": "error"
-      }
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-01-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-01-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-12-01T13:30:00+01:00",
-   "texto": "💥 ¿Y si hoy se rompe el disco del ordenador de tu negocio? Cada año falla uno de cada 73 discos duros (1,36 % en 2025, según un centro de datos con más de 340.000). Si tu última copia es de hace tres meses, se van 65 días de trabajo: facturas, clientes, presupuestos. Y la copia en el mismo cajón no te salva de un robo ni de un incendio. ¿De cuándo es tu última copia? Cuéntanoslo 👇",
-   "hashtags": [
-    "#pymes",
-    "#autonomos",
-    "#copiasdeseguridad",
-    "#backup",
-    "#soporteinformatico",
-    "#negocios",
-    "#seguridadinformatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Pregunta inicial: «¿Y si hoy se rompe el disco?». La mascota Jota avisa: si la última copia es de verano, tenemos que hablar. Una cifra indica que cada año falla 1 de cada 73 discos duros (1,36 % en 2025). Una barra con suspense revela que una copia de hace tres meses supone 65 días de trabajo perdidos. Una alerta roja recuerda que la copia en el mismo cajón no basta. Una lista explica la solución: copia automática cada noche, otra fuera del local y probar a restaurar. Cierra Jota invitando a pedir presupuesto en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-01-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-01-reel-pyme.mp4",
-    "portada": "redes/img/2026-12-01-reel-pyme.jpg"
    }
   }
  ]

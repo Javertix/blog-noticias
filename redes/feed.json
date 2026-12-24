@@ -1,6 +1,239 @@
 {
- "updated": "2026-12-23T11:52:17+00:00",
+ "updated": "2026-12-24T07:16:04+00:00",
  "posts": [
+  {
+   "id": "2026-12-24-chuleta",
+   "tipo": "tip",
+   "formato": "post",
+   "publicar": "2026-12-24T20:00:00+01:00",
+   "texto": "⌨️ Si sigues dándole a la flecha izquierda cuarenta veces para corregir el principio de un comando, esta chuleta es para ti. 20 atajos de la terminal para moverte, tirar del historial y controlar procesos sin soltar el teclado, con tres avisos para no llevarte un susto. Guárdalo 📌 y pásaselo a quien todavía borra letra a letra. ¿Cuál descubriste demasiado tarde? 👇",
+   "hashtags": [
+    "#chuleta",
+    "#terminal",
+    "#bash",
+    "#linux",
+    "#sysadmin",
+    "#programacion",
+    "#devops",
+    "#productividad",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Carrusel de Javertix: chuleta de 20 atajos de terminal (Bash). Moverte y borrar: Ctrl + A y Ctrl + E, Alt + B y Alt + F, Ctrl + W, Ctrl + U y Ctrl + K, Ctrl + Y, Ctrl + L. Historial: Ctrl + R, !!, sudo !!, !$ y Alt + punto, cd -, y ^errata^corrección. Procesos: Ctrl + C, Ctrl + Z con bg y fg, Ctrl + D, Tab y doble Tab, y Ctrl + X seguido de Ctrl + E para editar el comando en tu editor. Ojo con esto: Ctrl + S congela la pantalla y se arregla con Ctrl + Q; sudo !! repite a ciegas; en macOS, Alt es la tecla Opción. Cierre: ¿cuál descubriste demasiado tarde?",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Chuleta",
+     "emoji": "⌨️",
+     "titulo": "**20 atajos de terminal** que te ahorran horas",
+     "texto": "Moverte, historial y procesos. Guárdala 📌 y desliza →"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Moverte y borrar",
+     "archivo": "atajos-1.txt",
+     "codigo": "# IR AL PRINCIPIO / AL FINAL\nCtrl + A     Ctrl + E\n# SALTAR PALABRA A PALABRA\nAlt + B      Alt + F\n# BORRAR LA PALABRA ANTERIOR\nCtrl + W\n# BORRAR HASTA EL PRINCIPIO / EL FINAL\nCtrl + U     Ctrl + K\n# PEGAR LO QUE ACABAS DE BORRAR\nCtrl + Y\n# LIMPIAR LA PANTALLA\nCtrl + L"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Historial",
+     "archivo": "atajos-2.txt",
+     "codigo": "# BUSCAR EN EL HISTORIAL\nCtrl + R\n# REPETIR EL ÚLTIMO COMANDO\n!!\n# ...Y AHORA CON SUDO\nsudo !!\n# ÚLTIMO ARGUMENTO DEL ANTERIOR\n!$           Alt + .\n# VOLVER A LA CARPETA ANTERIOR\ncd -\n# CORREGIR UNA ERRATA Y REPETIR\n^ngnix^nginx"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Procesos y más",
+     "archivo": "atajos-3.txt",
+     "codigo": "# CANCELAR LO QUE SE EJECUTA\nCtrl + C\n# PAUSARLO Y SEGUIR EN SEGUNDO PLANO\nCtrl + Z\nbg\n# TRAERLO DE VUELTA\nfg\n# CERRAR LA SESIÓN\nCtrl + D\n# AUTOCOMPLETAR / VER OPCIONES\nTab          Tab Tab\n# EDITAR EL COMANDO EN TU EDITOR\nCtrl + X, Ctrl + E"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "azul",
+     "titulo": "Ojo con esto",
+     "puntos": [
+      "¿Pantalla congelada? Pulsaste **Ctrl + S**: se arregla con **Ctrl + Q**",
+      "**sudo !!** repite a ciegas: mira antes **qué** vas a repetir",
+      "Son de **Bash** (casi todos van en Zsh). En macOS, **Alt** es **Opción**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "azul",
+     "texto": "¿Cuál descubriste demasiado tarde?",
+     "subtexto": "Guárdala 📌 y compártela con tu equipo."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-24-chuleta-1.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-24-chuleta-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-24-chuleta-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-24-chuleta-4.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-24-chuleta-5.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-24-chuleta-6.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-24T19:00:00+01:00",
+   "enlace": "https://javertix.site/servicios",
+   "texto": "💽 Si hoy se muere el disco del ordenador de tu negocio y tu última copia es de hace un mes, toca rehacer unos 22 días laborables de trabajo: facturas, pedidos, presupuestos y datos de clientes. Los discos no avisan ni respetan los festivos. Tiene arreglo: una copia automática cada día, otra fuera del local (la regla 3-2-1 que recomienda INCIBE) y probar a restaurarla de vez en cuando. ¿De cuándo es tu última copia? Míralo y cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
+   "hashtags": [
+    "#pymeen30s",
+    "#pymes",
+    "#autonomos",
+    "#copiasdeseguridad",
+    "#soporteinformatico",
+    "#ciberseguridad",
+    "#negocios",
+    "#madrid",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿Y si hoy se muere el disco?». La mascota Jota avisa de que los discos no avisan. Si la última copia es de hace un mes, una barra con suspense revela 22 días de trabajo que rehacer. Aviso en rojo: facturas, pedidos y clientes. Lista de cómo se arregla: copia automática cada día, otra fuera del local (regla 3-2-1) y probar a restaurarla. Cierre: pide presupuesto sin compromiso en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-24-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-24-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-24-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-24-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-24T17:30:00+01:00",
+   "texto": "Tip rápido: ¿el móvil sin sitio justo antes de las fotos de la cena? En WhatsApp, entra en Ajustes › Almacenamiento y datos › Administrar almacenamiento: te separa los archivos de más de 5 MB y los reenviados muchas veces, y puedes ordenarlos por tamaño para borrar solo lo que sobra 🧹 ¿Cuántos gigas has recuperado? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#tips",
+    "#whatsapp",
+    "#moviles",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿Móvil lleno? Limpia WhatsApp». Tres puntos: Ajustes, Almacenamiento, Administrar almacenamiento; mira «De más de 5 MB» y «Reenviados muchas veces»; ordena por tamaño y borra lo que sobra.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "🧹",
+     "titulo": "¿Móvil lleno?\n**Limpia WhatsApp**",
+     "puntos": [
+      "Ajustes › Almacenamiento › **Administrar almacenamiento**",
+      "Mira **«De más de 5 MB»** y **«Reenviados muchas veces»**",
+      "Ordena por **tamaño** y borra lo que sobra"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-24-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-reel-sysadmin",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-24T13:30:00+01:00",
+   "texto": "🔐 Tu certificado puede caducar en plenas fiestas y nadie te va a avisar: Let's Encrypt dejó de enviar los correos de aviso el 4 de junio de 2025. Y desde el 10 de febrero de 2027 los certificados nuevos durarán 64 días en vez de 90 (45 en 2028), así que renovar «cada 60 días» ya no valdrá. Antes de irte a cenar: prueba la renovación con «certbot renew --dry-run», comprueba que certbot.timer sigue activo y añade un --deploy-hook que recargue nginx, porque si no se recarga seguirá sirviendo el certificado viejo. Guárdalo 📌 Reto: ¿te ha caducado alguna vez un certificado en festivo? 👇",
+   "hashtags": [
+    "#modosysadmin",
+    "#sysadmin",
+    "#letsencrypt",
+    "#certbot",
+    "#https",
+    "#nginx",
+    "#linux",
+    "#servidores",
+    "#devops",
+    "#javertix"
+   ],
+   "alt": "Vídeo con una terminal que se escribe sola. Título: «Tu certificado caduca en 2 días»; sudo certbot certificates muestra tuweb.es con caducidad el 26 de diciembre de 2026 (VALID: 2 days). La mascota Jota avisa: ya no hay correo de aviso. Un contador marca 64 días: lo que durará cada certificado nuevo desde el 10 de febrero de 2027 (hoy, 90). Después, sudo certbot renew --dry-run termina con «Congratulations, all simulated renewals succeeded» y systemctl status certbot.timer aparece activo. Aviso en rojo: renueva, pero no recarga. Lista final: simula la renovación, recarga tras renovar con --deploy-hook y vigila la fecha.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-24-reel-sysadmin.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-24-reel-sysadmin.mp4",
+    "portada": "redes/img/2026-12-24-reel-sysadmin.jpg"
+   }
+  },
+  {
+   "id": "2026-12-24-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-24T10:30:00+01:00",
+   "texto": "📧 El correo basura tiene fecha de nacimiento: el 3 de mayo de 1978, un comercial envió el mismo anuncio a 397 buzones de ARPANET, la red de la que nació internet. ¿Cuántos correos sin leer tienes tú ahora mismo? Respóndenos por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#correo",
+    "#javertix"
+   ],
+   "alt": "Historia con fondo amarillo de Javertix. En grande, la cifra 397 y el texto: «buzones recibieron el primer correo basura de la historia, el 3 de mayo de 1978. Un comercial lo envió por ARPANET para anunciar unos ordenadores». Fuente: Guinness World Records.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "etiqueta": "¿SABÍAS QUE…?",
+     "cifra": "397",
+     "texto": "buzones recibieron el **primer correo basura** de la historia, el **3 de mayo de 1978**. Un comercial lo envió por **ARPANET** para anunciar unos ordenadores.",
+     "fuente": "Guinness World Records"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-24-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-24T09:00:00+01:00",
+   "texto": "🎄 En diciembre de 1987, una felicitación de Navidad paralizó la red mundial de IBM. Se llamaba CHRISTMA EXEC: al abrirla dibujaba un árbol con letras en la pantalla y, mientras lo mirabas, se reenviaba sola a todos tus contactos. Saltó de las redes universitarias europeas a la de IBM, y hoy se la considera el primer gusano informático que causó un caos a gran escala. Reto: ¿cuál es la felicitación más rara que te ha llegado por correo? Te leemos 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#navidad",
+    "#ciberseguridad",
+    "#historiadelainformatica",
+    "#informatica",
+    "#curiosidades",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado con voz. Empieza con el texto «Un árbol de Navidad tumbó IBM». Después: diciembre de 1987, un estudiante escribe una felicitación de Navidad; una terminal dibuja un árbol de Navidad con asteriscos; la mascota Jota desvela que, mientras tanto, se reenviaba a todos los contactos; saltó de las redes universitarias a la red mundial de IBM y las dejó paralizadas. Texto final: «El primer gusano a gran escala». Cierre con el logo de Javertix: «Un dato curioso cada día».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-24-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-24-reel-dato.mp4",
+    "portada": "redes/img/2026-12-24-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-23-app-cuadrilla",
    "tipo": "presentacion",
@@ -4187,165 +4420,6 @@
    "video": {
     "src": "redes/img/2026-12-03-reel-dato.mp4",
     "portada": "redes/img/2026-12-03-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-02-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-12-02T20:00:00+01:00",
-   "texto": "⏰ WhatsApp ya deja programar mensajes: escribes ahora y se envía solo a la hora que elijas, aunque tengas el móvil apagado. Mantén pulsado el botón de enviar y elige fecha y hora (de 10 minutos a 14 días). Ideal para recordar citas, hacer seguimiento de un presupuesto o avisar de un pago. Se está activando poco a poco: si no te sale, actualiza la app. Las ideas, en el carrusel 👉 y todo el detalle en el blog (enlace en la bio). ¿Qué mensaje programarías tú el primero?",
-   "hashtags": [
-    "#whatsapp",
-    "#whatsappbusiness",
-    "#pymes",
-    "#autonomos",
-    "#automatizacion",
-    "#citas",
-    "#negocios",
-    "#productividad",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/whatsapp-mensajes-programados-como-programar-un-mensaje-limites-usos-negocio-recordatorios-citas",
-   "alt": "Carrusel de Javertix. Portada con el titular «WhatsApp ya deja programar mensajes». Segunda imagen: cómo se hace, escribir el mensaje y mantener pulsado el botón de enviar, elegir programar con fecha y hora, plazo de 10 minutos a 14 días, y sale aunque el móvil esté apagado. Tercera: ideas para un negocio, recordatorio de cita el día anterior, seguimiento de presupuesto a los cinco días, recordatorio de pago el día del vencimiento y borrar el mensaje pendiente si cambia el plan. Última: si das muchas citas al día, Javertix hace que la agenda envíe el mensaje sola.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Automatización · Pymes",
-     "titulo": "WhatsApp ya deja\nprogramar mensajes",
-     "subtitulo": "Cómo se hace, qué límites tiene y para qué le sirve a tu negocio",
-     "foto": "https://images.unsplash.com/photo-1760349748488-bd2a7ef25ea0?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Cómo se hace",
-     "puntos": [
-      "Escribe el mensaje y **mantén pulsado** el botón de enviar",
-      "Elige **programar**, con fecha y hora",
-      "Plazo: de **10 minutos a 14 días**",
-      "Sale aunque el **móvil esté apagado**, y el cliente no nota nada"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Ideas para tu negocio",
-     "puntos": [
-      "**Recordatorio de cita** el día anterior por la tarde",
-      "**Seguimiento** del presupuesto a los 5 días",
-      "**Recordatorio de pago** el día del vencimiento",
-      "Ojo: si cambia el plan, **borra el mensaje pendiente**"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿Das muchas citas al día?",
-     "subtexto": "Hacemos que la cita, el pedido o la factura envíen el mensaje solos, sin que nadie tenga que acordarse.",
-     "cta": "Integraciones en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-02-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1760349748488-bd2a7ef25ea0?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-12-02-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-02-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-02-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-02-reel-estafa",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-02T19:00:00+01:00",
-   "texto": "🧾 «Hemos cambiado de banco: paga la factura en esta cuenta nueva». Si te llega este correo de un proveedor, para: es una de las estafas que más daño hace a pymes y autónomos. El correo parece auténtico (mismo logotipo, mismo importe) y solo cambia el número de cuenta. No respondas a ese mensaje: llama al proveedor al teléfono de siempre y confírmalo. ¿Ya has pagado? Avisa al banco de inmediato y denuncia. El 017 de INCIBE ayuda gratis, todos los días de 8 a 23 h. Mándaselo a quien paga las facturas en tu empresa 🙏 ¿Os ha llegado alguno así? 👇",
-   "hashtags": [
-    "#esunaestafa",
-    "#ciberseguridad",
-    "#pymes",
-    "#autonomos",
-    "#facturas",
-    "#fraude",
-    "#incibe",
-    "#017",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre la estafa del cambio de cuenta del proveedor. Gancho: «Nueva cuenta para pagar», con el sello «¿Estafa?». La mascota Jota avisa de que el proveedor no ha cambiado nada. El correo parece auténtico y solo cambia la cuenta. Señales: cuenta nueva sin avisar, remitente casi igual y mucha prisa. Qué hacer: no responder al correo y confirmar por teléfono, llamando al número de siempre. Aviso en rojo: si ya has pagado, avisa al banco. El 017 de INCIBE ayuda gratis de 8 a 23 horas.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-02-reel-estafa.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-02-reel-estafa.mp4",
-    "portada": "redes/img/2026-12-02-reel-estafa.jpg"
-   }
-  },
-  {
-   "id": "2026-12-02-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-12-02T17:30:00+01:00",
-   "texto": "Pregunta del miércoles: ¿qué atajo de teclado usas cien veces al día? ⌨️ Respóndenos por privado, que seguro que nos descubres alguno 👇",
-   "hashtags": [
-    "#preguntadelasemana",
-    "#atajosdeteclado",
-    "#informaticos",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la etiqueta Pregunta del miércoles y el texto: ¿Qué atajo de teclado usas cien veces al día? Ctrl + Z no vale: ese lo usamos todos. Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta del miércoles 💬",
-     "titulo": "¿Qué **atajo de teclado** usas cien veces al día? ⌨️",
-     "texto": "Ctrl + Z no vale: ese lo usamos todos 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-02-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-02-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-02T13:30:00+01:00",
-   "texto": "💥 «java.lang.NullPointerException». El error más famoso de Java significa que has usado algo que vale null: una variable que está vacía. Las versiones modernas te dicen cuál («because \"cliente\" is null»): ve a esa línea, averigua de dónde viene el null y compruébalo antes de usarlo. Lo que nunca: taparlo con un catch vacío. Guárdalo para la próxima traza 📌 ¿Cuál es el NullPointerException que más te ha costado encontrar? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#java",
-    "#nullpointerexception",
-    "#springboot",
-    "#programacion",
-    "#programadores",
-    "#devtips",
-    "#backend",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre el error NullPointerException de Java. Una terminal ejecuta un programa y muestra en rojo «java.lang.NullPointerException» en Pedido.java, línea 14. La mascota Jota cuenta que su inventor lo llamó su error de mil millones de dólares. Significa que usas algo que no existe: una variable que vale null. El mensaje moderno indica qué variable es: «because \"cliente\" is null». Solución: comprobar si es null antes de usarla. Aviso en rojo: no lo tapes con un catch vacío. Resumen: lee el mensaje, busca el origen y usa Optional si el valor puede faltar.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-02-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-02-reel-error.mp4",
-    "portada": "redes/img/2026-12-02-reel-error.jpg"
    }
   }
  ]

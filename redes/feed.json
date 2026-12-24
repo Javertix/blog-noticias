@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-24T07:16:04+00:00",
+ "updated": "2026-12-24T11:46:23+00:00",
  "posts": [
+  {
+   "id": "2026-12-24-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-24T21:00:00+01:00",
+   "texto": "¿Amigo invisible con toda la familia… y la abuela sin correo ni contraseñas? 👵🎩 Con Chistera no hace falta: Alba apunta a los siete primos solo con el nombre y cada uno recibe su enlace secreto, sin registrarse. Dentro tiene su lista de deseos y un chat anónimo para preguntar sin delatarse. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿En tu familia quién sería el último en apuntarse a una app? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#nochebuena",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android. Empieza con «¿Y la abuela sin correo?». Alba crea el sorteo «Navidad con los primos», elige estilo y treinta euros de presupuesto, apunta a la gente solo con el nombre y, al crear, aparecen las siete personas, cada una con su botón de mandar enlace. Después, dos tarjetas: lista de deseos y chat anónimo. Cierra con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-24-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-24-app-chistera.mp4",
+    "portada": "redes/img/2026-12-24-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-24-chuleta",
    "tipo": "tip",
@@ -4363,63 +4390,6 @@
    "video": {
     "src": "redes/img/2026-12-03-reel-sysadmin.mp4",
     "portada": "redes/img/2026-12-03-reel-sysadmin.jpg"
-   }
-  },
-  {
-   "id": "2026-12-03-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-03T10:30:00+01:00",
-   "texto": "¿Sabías que el ordenador que llevó el Apolo a la Luna tenía unos 4 KB de memoria de trabajo? 🚀 Una sola foto de tu móvil ocupa unas mil veces más. ¿Qué habrías hecho tú con 4 KB? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#apolo",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo y la cifra «4 KB»: es la memoria de trabajo del ordenador de a bordo que guio las naves Apolo a la Luna, 2.048 palabras de 16 bits. Pesaba unos 32 kilos. Una sola foto de tu móvil ocupa unas mil veces más.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "4 KB",
-     "texto": "🚀 Es la **memoria de trabajo** del ordenador de a bordo que guio las naves **Apolo** a la Luna: **2.048 palabras de 16 bits**. Pesaba unos **32 kilos**. Una sola foto de tu móvil ocupa unas **mil veces más**.",
-     "fuente": "NASA · Computers in Spaceflight"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-03-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-03-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-03T09:00:00+01:00",
-   "texto": "💬 El primer SMS de la historia se envió tal día como hoy, un 3 de diciembre… y felicitaba la Navidad con tres semanas de adelanto. Fue en 1992, decía «Merry Christmas» y lo recibió un teléfono «portátil» de 2,1 kilos. El límite de 160 caracteres ya estaba ahí. En 2021 se subastó como pieza digital por 107.000 euros, que fueron a ACNUR. Reto: ¿a quién le mandaste tu primer SMS? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sms",
-    "#taldiacomohoy",
-    "#historiadelainformatica",
-    "#moviles",
-    "#tecnologia",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «El primer SMS fue hoy», con el sello «1992». La mascota Jota avisa de que felicitaba la Navidad el día 3. El 3 de diciembre de 1992 el mensaje decía «Merry Christmas». Una barra revela que el teléfono que lo recibió pesaba 2,1 kilos. Un contador llega a 160, el límite de caracteres por mensaje, y otro a 107.000 euros, el precio por el que se subastó en 2021. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-03-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-03-reel-dato.mp4",
-    "portada": "redes/img/2026-12-03-reel-dato.jpg"
    }
   }
  ]

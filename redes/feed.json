@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-25T07:00:39+00:00",
+ "updated": "2026-12-25T11:46:09+00:00",
  "posts": [
+  {
+   "id": "2026-12-25-app-cesta",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-25T21:00:00+01:00",
+   "texto": "Tres cosas que tu lista de la compra no hace… y Cesta sí 🛒 Uno: creas la lista en segundos, con nombre e icono. Dos: escribes varias cosas de golpe, separadas por comas, y cada una se coloca sola en su categoría. Tres: invitas a los de casa con un código y la lista es de todos. Muy pronto en Google Play. ¿Cuál de las tres te ahorraría más discusiones en casa? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cesta",
+   "alt": "Reel de Cesta, app de lista de la compra compartida, grabada en un móvil Android: empieza con el texto «Tres cosas que tu lista no hace»; se crea la lista «Casa de la playa» eligiendo un icono, se escriben de golpe manzanas, galletas y zumo y aparecen ordenados en fruta y verdura y despensa; arriba se ve el aviso para invitar a los demás con un código. Después, tarjetas con el modo súper, la despensa y los gastos del mes, y cierre con el logo de Javertix y el botón «Dale a seguir».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-25-app-cesta.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-25-app-cesta.mp4",
+    "portada": "redes/img/2026-12-25-app-cesta.jpg"
+   }
+  },
   {
    "id": "2026-12-25-meme",
    "tipo": "meme",
@@ -4446,64 +4472,6 @@
    "video": {
     "src": "redes/img/2026-12-04-reel-truco.mp4",
     "portada": "redes/img/2026-12-04-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-12-04-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-04T10:30:00+01:00",
-   "texto": "¿Sabías que el primer disco duro de más de 1 GB pesaba 250 kilos? 💽 Era de 1980 y tenía el tamaño de un frigorífico. ¿De cuántos gigas era tu primer disco? Respóndenos por privado 👇",
-   "hashtags": [
-    "#sabiasque",
-    "#datocurioso",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix sobre fondo amarillo con la cifra «250 kg»: es lo que pesaba el IBM 3380, de 1980, el primer disco duro de más de 1 GB. Era un armario del tamaño de un frigorífico y guardaba 2,52 GB. Hoy caben unas 400 veces más en una tarjeta microSD de 1 TB.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "250 kg",
-     "texto": "💽 Es lo que pesaba el **primer disco duro de más de 1 GB**: el IBM 3380, de **1980**. Un armario como un **frigorífico** para guardar **2,52 GB**. Hoy caben **400 veces más** en una microSD de 1 TB.",
-     "fuente": "IBM · Pingdom"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-04-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-04T09:00:00+01:00",
-   "texto": "🥇 Tu móvil lleva oro dentro, y no es una forma de hablar: de cada millón de móviles reciclados se recuperan 34 kilos de oro, 350 de plata y 16 toneladas de cobre, según la agencia ambiental de Estados Unidos. En un cajón no vale nada y en la basura contamina: borra tus datos y llévalo a un punto limpio ♻️ Reto: ¿cuántos móviles viejos tienes guardados en casa? Sé sincero 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#reciclaje",
-    "#moviles",
-    "#tecnologia",
-    "#oro",
-    "#puntolimpio",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «Tu móvil lleva oro dentro». La mascota Jota avisa de que no te harás rico con el tuyo. El oro está en los contactos de la placa porque no se oxida. Una barra con suspense revela que de un millón de móviles salen 34 kilos de oro, y un contador muestra 16 toneladas de cobre. Aviso en rojo: en la basura contamina. Qué hacer: borrar tus datos y llevarlo a un punto limpio.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-04-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-04-reel-dato.mp4",
-    "portada": "redes/img/2026-12-04-reel-dato.jpg"
    }
   }
  ]

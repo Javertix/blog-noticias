@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-26T07:00:19+00:00",
+ "updated": "2026-12-26T11:53:20+00:00",
  "posts": [
+  {
+   "id": "2026-12-26-app-cuadrilla",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-26T21:00:00+01:00",
+   "texto": "¿En tu grupo quién adelanta siempre el dinero… y luego nunca lo recupera? 💸🙋 Diego paga el alojamiento y el súper del viaje a Lisboa, lo apunta en Cuadrilla y la app lo reparte entre los cuatro y le dice cómo quedar en paz en solo tres pagos. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. Y en tu grupo, ¿quién es el que siempre adelanta? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cuadrilla",
+   "alt": "Reel de Cuadrilla, app de gastos en grupo, grabada en un móvil Android. Empieza con la pregunta «¿Quién adelanta siempre?». Diego crea el grupo «Viaje a Lisboa» con Laura, Raul y Alex, apunta un alojamiento de 48 euros y ve que le deben 36; después un supermercado de 40 euros repartido a 10 euros por cabeza. El grupo muestra 88 euros de gasto y el botón «Cómo saldar · 3 pagos». Termina preguntando quién adelanta en tu grupo y con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-26-app-cuadrilla.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-26-app-cuadrilla.mp4",
+    "portada": "redes/img/2026-12-26-app-cuadrilla.jpg"
+   }
+  },
   {
    "id": "2026-12-26-reel-datazo",
    "tipo": "dato",
@@ -4302,63 +4328,6 @@
     "src": "redes/img/2026-12-05-reel-datazo.mp4",
     "portada": "redes/img/2026-12-05-reel-datazo.jpg"
    }
-  },
-  {
-   "id": "2026-12-05-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-05T12:00:00+01:00",
-   "texto": "🌊 Internet no va por satélite: va por el fondo del mar. Más del 99 % del tráfico entre continentes viaja por cables submarinos tan finos como una manguera de jardín, y entre todos suman más de 1,5 millones de kilómetros: 37 vueltas a la Tierra. Se rompen unas 200 veces al año… y casi nunca es culpa de un tiburón. Reto: ¿por dónde creías tú que viajaban tus mensajes? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#sabiasque",
-    "#internet",
-    "#cablessubmarinos",
-    "#tecnologia",
-    "#informatica",
-    "#fibraoptica",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado: «Internet no va por satélite». La mascota Jota desvela que va por el fondo del mar. Una barra se llena hasta el 99 %: es el tráfico entre continentes que viaja por cables submarinos. Un contador revela que suman más de 1,5 millones de kilómetros, 37 vueltas a la Tierra, y que cada cable es fino como una manguera de jardín. Una alerta roja avisa de que se rompen unas 200 veces al año, dos de cada tres por anclas y redes de pesca.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-05-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-05-reel-dato.mp4",
-    "portada": "redes/img/2026-12-05-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-05-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-05T10:30:00+01:00",
-   "texto": "¿Sabías que el primer ratón de ordenador era de madera? 🖱️ Se construyó en 1964 y tenía un solo botón. ¿Tú eres de ratón o de panel táctil? Respóndenos por privado 👇",
-   "hashtags": [
-    "#sabiasque",
-    "#datocurioso",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix sobre fondo amarillo con la cifra «1964»: es el año del primer ratón de ordenador, un taco de madera con dos ruedas y un solo botón que construyó Bill English a partir de una idea de Douglas Engelbart. Lo llamaron ratón porque el cable parecía una cola.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1964",
-     "texto": "🖱️ Es el año del **primer ratón** de ordenador: un **taco de madera** con **dos ruedas** y **un solo botón**. Lo ideó Douglas Engelbart y lo construyó Bill English. ¿El nombre? Por el cable: parecía **una cola**.",
-     "fuente": "SRI International · Computer History Museum"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-05-dato-historia-1.jpg"
-    }
-   ]
   }
  ]
 }

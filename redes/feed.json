@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-25T11:46:09+00:00",
+ "updated": "2026-12-26T07:00:19+00:00",
  "posts": [
+  {
+   "id": "2026-12-26-reel-datazo",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-26T18:30:00+01:00",
+   "texto": "🛰️ La NASA perdió una sonda de 125 millones de dólares por no convertir unas unidades. La Mars Climate Orbiter despegó en diciembre de 1998 y viajó 500 millones de kilómetros; un programa daba la fuerza de los motores en libras y otro la leía como newtons, 4,45 veces de diferencia. Apuntaban a 224 km de Marte y la última estimación fue de 57: la atmósfera la destrozó el 23 de septiembre de 1999. Reto: ¿cuál ha sido tu peor despiste con unas unidades o un decimal? 👇",
+   "hashtags": [
+    "#datazoit",
+    "#historiadelainformatica",
+    "#nasa",
+    "#marte",
+    "#software",
+    "#datoscuriosos",
+    "#tecnologia",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix que cuenta la pérdida de la sonda Mars Climate Orbiter: «NASA, 1999: perdió 125 millones por no convertir». La sonda despega en diciembre de 1998 y viaja 500 millones de kilómetros. Un programa calcula en libras y otro espera newtons: un error de 4,45 veces. Una barra con suspense revela que, en vez de pasar a 224 km de Marte, pasó a unos 57. Alerta roja: la atmósfera la destrozó. La mascota Jota cierra: pon siempre las unidades.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-26-reel-datazo.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-26-reel-datazo.mp4",
+    "portada": "redes/img/2026-12-26-reel-datazo.jpg"
+   }
+  },
+  {
+   "id": "2026-12-26-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-26T12:00:00+01:00",
+   "texto": "📜 La @ de tu correo tiene casi 500 años y nació para vender vino. El 4 de mayo de 1536, un mercader florentino la usó en una carta enviada de Sevilla a Roma como medida de vino; en España el signo abreviaba la arroba, que eran 25 libras. Al correo electrónico no llegó hasta 1971, cuando Ray Tomlinson buscaba un signo que casi nadie usara. Reto: ¿cómo llamabas tú a la @ de pequeño? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#arroba",
+    "#correoelectronico",
+    "#historia",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «La @ tiene casi 500 años», con un pergamino. La mascota Jota avisa de que nació para vender vino. Sevilla, 1536: un mercader italiano escribe a Roma y apunta el vino con una @. En España el signo era una medida, la arroba: 25 libras. Una barra con suspense revela que tardó 435 años en llegar al correo electrónico, en 1971, cuando un ingeniero buscaba un signo que casi nadie usara.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-26-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-26-reel-dato.mp4",
+    "portada": "redes/img/2026-12-26-reel-dato.jpg"
+   }
+  },
+  {
+   "id": "2026-12-26-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-26T10:30:00+01:00",
+   "texto": "💽 ¿Sabías que el primer disco duro que pasó de 1 GB era un armario de dos metros de alto? Era de 1980 y guardaba 2,52 GB: menos que una película en HD. ¿De cuántos gigas era tu primer disco? Respóndenos por privado 👇",
+   "hashtags": [
+    "#sabiasque",
+    "#datocurioso",
+    "#discoduro",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo amarillo. Cifra grande: 2,52 GB. Texto: es lo que guardaba el primer disco duro que superó 1 GB, el IBM 3380, de 1980. Iba en un armario de dos metros de alto.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "2,52 GB",
+     "texto": "💽 Es lo que guardaba el **primer disco duro que superó 1 GB**: el IBM 3380, de **1980**. Iba en un armario de **2 metros de alto**.",
+     "fuente": "Computer History Museum · TechSpot"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-26-dato-historia-1.jpg"
+    }
+   ]
+  },
   {
    "id": "2026-12-25-app-cesta",
    "tipo": "presentacion",
@@ -4274,205 +4359,6 @@
      "src": "redes/img/2026-12-05-dato-historia-1.jpg"
     }
    ]
-  },
-  {
-   "id": "2026-12-04-meme",
-   "tipo": "meme",
-   "formato": "post",
-   "publicar": "2026-12-04T21:00:00+01:00",
-   "texto": "La congelación de código de diciembre, tal y como está implementada de verdad 🥶 Etiqueta a quien ya ha dicho «es solo una línea» esta semana.",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#codefreeze",
-    "#desarrolladores",
-    "#memesdeprogramacion",
-    "#diciembre",
-    "#javertix"
-   ],
-   "alt": "Meme de Javertix con aspecto de editor de código, titulado «Código congelado, versión real». El archivo congelacion.js define congelado = true hasta enero y una lista de excepciones: es urgente, es solo una línea, lo pide el jefe y ya que estamos. La función puedoDesplegar devuelve true si el motivo está en la lista. La última línea, return false, lleva el comentario «nunca se ha ejecutado».",
-   "tendencia": {
-    "formato": "Congelación de código de diciembre («code freeze») y las excepciones que se cuelan; remate en el comentario de la última línea · plantilla codigo",
-    "fuente": "https://programmerhumor.io/memes/code-freeze"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "codigo",
-     "fondo": "oscuro",
-     "titulo": "Código congelado, versión real",
-     "archivo": "congelacion.js",
-     "codigo": "const congelado = true; // hasta enero\n\nconst excepciones = [\n  \"es urgente\",\n  \"es solo una línea\",\n  \"lo pide el jefe\",\n  \"ya que estamos…\",\n];\n\nfunction puedoDesplegar(motivo) {\n  if (excepciones.includes(motivo))\n    return true;\n  return false; // nunca se ha ejecutado\n}"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-04-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-12-04T20:00:00+01:00",
-   "texto": "📱 WhatsApp va a bloquear los iPhone que tengan un iOS con fallos de seguridad hasta que se actualicen. El motivo: ataques que infectan el teléfono con solo abrir una web. Si el WhatsApp de tu negocio vive en un iPhone antiguo (el del mostrador, el que nadie actualiza), adelántate: copia de los chats, actualizar fuera de horario y verificación en dos pasos. El iPhone 6 y anteriores ya se han quedado fuera. Los pasos, en el carrusel 👉 y todo el detalle en el blog (enlace en la bio). ¿Desde qué móvil atendéis el WhatsApp del negocio?",
-   "hashtags": [
-    "#whatsapp",
-    "#iphone",
-    "#ios",
-    "#ciberseguridad",
-    "#pymes",
-    "#autonomos",
-    "#whatsappbusiness",
-    "#actualizacion",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/whatsapp-bloqueara-iphone-ios-sin-actualizar-cierre-sesion-que-hacer-negocio-copia-chats",
-   "alt": "Carrusel de Javertix. Portada con el titular «WhatsApp va a bloquear los iPhone sin actualizar». Segunda imagen, qué ha anunciado: cierre de sesión si detecta el iPhone comprometido, actualizar iOS será obligatorio para volver a entrar, en las próximas semanas afectará a todos los iOS vulnerables y ya exige iOS 15.5, con lo que el iPhone 6 queda fuera. Tercera, qué hacer: mirar la versión de iOS, hacer copia de los chats, actualizar fuera de horario y activar la verificación en dos pasos. Última: Javertix revisa y pone al día los móviles y equipos del negocio.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Apps · WhatsApp",
-     "titulo": "WhatsApp va a bloquear\nlos iPhone sin actualizar",
-     "subtitulo": "¿El WhatsApp del negocio está en un iPhone antiguo? Adelántate",
-     "foto": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué ha anunciado",
-     "puntos": [
-      "**Cierre de sesión** si detecta que el iPhone está comprometido",
-      "**Actualizar iOS** será obligatorio para volver a entrar",
-      "En las próximas semanas: **todos** los iOS vulnerables",
-      "Ya exige **iOS 15.5**: el iPhone 6 y anteriores, fuera"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer",
-     "puntos": [
-      "Mira la versión: Ajustes › General › **Información**",
-      "Haz antes una **copia de los chats**",
-      "**Actualiza iOS** fuera del horario de atención",
-      "Activa la **verificación en dos pasos**"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿El móvil del mostrador lleva años sin actualizar?",
-     "subtexto": "Revisamos y ponemos al día los móviles y equipos de tu negocio, con copia antes de tocar nada.",
-     "cta": "Soporte informático en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-04-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-12-04-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-04-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-04-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-reel-mito",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-04T19:00:00+01:00",
-   "texto": "🌙 «Pon el modo oscuro, que ahorra batería». Verdad a medias: la Universidad de Purdue lo midió y, con el brillo al 30-50 % (como lo lleva casi todo el mundo), el ahorro es solo del 3 al 9 %. Con el brillo al máximo sí se nota: del 39 al 47 %. Y solo en pantallas OLED, que apagan los píxeles negros. Lo que nunca falla: bajar el brillo 🔅 Reto: ¿modo claro u oscuro? Defiende tu bando 👇",
-   "hashtags": [
-    "#mitooverdad",
-    "#modooscuro",
-    "#bateria",
-    "#moviles",
-    "#trucosmovil",
-    "#tecnologia",
-    "#sabiasque",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «¿El modo oscuro ahorra batería?», con el sello «¿Mito?». La mascota Jota adelanta que mucho menos de lo que crees. La Universidad de Purdue lo midió en 2021 con 6 aplicaciones y 4 móviles. Una barra con suspense revela que, con el brillo al 30-50 %, se ahorra entre un 3 y un 9 %. Con el brillo al 100 %, hasta un 47 %. Aviso en rojo: solo en pantallas OLED. Qué hacer: bajar el brillo y usar el modo oscuro sobre todo con brillo alto.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-04-reel-mito.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-04-reel-mito.mp4",
-    "portada": "redes/img/2026-12-04-reel-mito.jpg"
-   }
-  },
-  {
-   "id": "2026-12-04-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-12-04T17:30:00+01:00",
-   "texto": "Tip rápido: Google Maps te guarda dónde has aparcado 🚗 Toca el punto azul y listo. ¿Lo conocías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#tiprapido",
-    "#googlemaps",
-    "#trucosmovil",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix sobre fondo azul. Tip rápido: «¿Dónde he aparcado? Pregúntale a Maps». Al aparcar, toca el punto azul en Google Maps, pulsa guardar aparcamiento y añade una nota con la planta y el número de plaza.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "🚗",
-     "titulo": "¿Dónde he aparcado?\n**Pregúntale a Maps**",
-     "puntos": [
-      "Al aparcar, toca el **punto azul** en Google Maps",
-      "Pulsa **Guardar aparcamiento**",
-      "Añade una **nota**: planta y plaza"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-04-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-reel-truco",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-04T13:30:00+01:00",
-   "texto": "📶 Deja de dictar la clave del wifi letra a letra: tu móvil la comparte con un código QR que se escanea con la cámara. En Android: Ajustes › Wi-Fi › tu red › Compartir. En iPhone (iOS 18 o posterior): app Contraseñas › Wi-Fi › tu red › Mostrar código QR de la red. Ojo: quien lo escanea se queda con la clave, así que en tu negocio mejor una red de invitados aparte. ¿Cuál es la clave de wifi más absurda que te han dictado? 👇",
-   "hashtags": [
-    "#trucousuario",
-    "#wifi",
-    "#trucosmovil",
-    "#android",
-    "#iphone",
-    "#codigoqr",
-    "#tecnologia",
-    "#pymes",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «¿Dictas la clave del wifi?». La mascota Jota se harta de deletrear. El móvil comparte la clave con un código QR que se escanea con la cámara. Dónde está: en Android, Ajustes, Wi-Fi, tu red, Compartir; en iPhone con iOS 18, app Contraseñas, Wi-Fi, Mostrar código QR. Aviso en rojo: quien lo escanea se queda con tu clave. Qué hacer: en casa, solo gente de confianza; en tu negocio, una red de invitados aparte.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-04-reel-truco.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-04-reel-truco.mp4",
-    "portada": "redes/img/2026-12-04-reel-truco.jpg"
-   }
   }
  ]
 }

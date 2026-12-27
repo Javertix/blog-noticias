@@ -112,5 +112,11 @@
   "app": "cuadrilla",
   "angulo": "viaje",
   "grabacion": "cuadrilla-viaje-20261208-0325"
+ },
+ {
+  "fecha": "2026-12-27",
+  "app": "chistera",
+  "angulo": "destape",
+  "grabacion": "chistera-destape-20261208-0229"
  }
 ]

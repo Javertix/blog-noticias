@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-27T06:51:33+00:00",
+ "updated": "2026-12-27T11:49:56+00:00",
  "posts": [
+  {
+   "id": "2026-12-27-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-27T21:00:00+01:00",
+   "texto": "¿Os quedasteis sin amigo invisible en Navidad? Para Reyes aún llegáis 👑🎩 Así lo hizo Ana con sus primos: cinco personas, un botón, y el reparto lo hace el servidor sin que nadie lo vea, ni siquiera ella. Cada uno toca su chistera y descubre a quién le regala. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿En tu familia el amigo invisible es en Nochebuena o en Reyes? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#reyes",
+    "#navidad",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android. Empieza con «¿Amigo invisible en Reyes?». Ana gestiona el sorteo «Navidad con los primos» con cinco personas (Ana, Nuria, Alex, Dani y Lorena), pulsa hacer el sorteo, aparece «¡Sorteo hecho!» y al tocar la chistera sale «Le regalas a Alex». Después, dos tarjetas: enlace secreto sin cuentas y parejas que no se tocan. Cierra con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-27-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-27-app-chistera.mp4",
+    "portada": "redes/img/2026-12-27-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-27-pregunta",
    "tipo": "tip",
@@ -4355,35 +4382,6 @@
    "video": {
     "src": "redes/img/2026-12-06-reel-error.mp4",
     "portada": "redes/img/2026-12-06-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-12-06-reel-noticias",
-   "tipo": "noticia",
-   "formato": "reel",
-   "publicar": "2026-12-06T12:00:00+01:00",
-   "texto": "📰 Cuatro noticias de esta semana que tocan a cualquier negocio, en 30 segundos: si tributas en módulos tienes hasta el 31 de diciembre para decidir si sigues en 2027, Movistar sube sus tarifas un 3,2 % de media el 13 de enero (y puedes irte sin penalización), el parche de Android de diciembre corrige 85 fallos y, cuando un empleado se va, lo primero es cortar sus accesos y cambiar las contraseñas compartidas. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Cuál te pilla más de cerca? 👇",
-   "hashtags": [
-    "#noticiasdelasemana",
-    "#pymes",
-    "#autonomos",
-    "#modulos",
-    "#android",
-    "#ciberseguridad",
-    "#informatica",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog",
-   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes y autónomos: los autónomos en módulos tienen hasta el 31 de diciembre para decidir si siguen en 2027; Movistar sube sus tarifas un 3,2 % de media el 13 de enero y hasta entonces se puede cambiar de compañía sin penalización; el parche de seguridad de Android de diciembre corrige 85 fallos y conviene comprobar si el móvil ya lo tiene; y cuando un empleado deja la empresa hay que bloquear su cuenta, cambiar las contraseñas compartidas y recoger los equipos. Cierre: todas en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-06-reel-noticias.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-06-reel-noticias.mp4",
-    "portada": "redes/img/2026-12-06-reel-noticias.jpg"
    }
   }
  ]

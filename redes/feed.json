@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-26T11:53:20+00:00",
+ "updated": "2026-12-27T06:51:33+00:00",
  "posts": [
+  {
+   "id": "2026-12-27-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-27T19:30:00+01:00",
+   "texto": "Pregunta de la semana: ¿cuál es tu propósito informático para 2027? 🎯 Respóndenos por privado, que el nuestro vuelve a ser «documentarlo todo» 👇",
+   "hashtags": [
+    "#informatica",
+    "#propositos2027",
+    "#añonuevo",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo claro. Etiqueta «Pregunta de la semana» y, en grande: «¿Cuál es tu propósito informático para 2027?». Debajo: «“Este año sí hago copias de seguridad…”» y «Respóndenos por privado».",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "PREGUNTA DE LA SEMANA 💬",
+     "titulo": "¿Cuál es tu propósito informático para 2027? 🎯",
+     "texto": "«Este año sí hago copias de seguridad…» 👀\n\n**Respóndenos por privado 👇**"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-27-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-27T18:30:00+01:00",
+   "texto": "🚨 «WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!». Entras por SSH al servidor de siempre y la terminal te avisa de un posible ataque. Casi nunca lo es: significa que la clave del servidor ya no coincide con la que guardaste la primera vez, normalmente porque lo han reinstalado o porque esa IP ahora es de otra máquina. Si el cambio tiene explicación, «ssh-keygen -R servidor» borra la huella vieja; y antes de aceptar la nueva, compárala con la que da el propio servidor (ssh-keygen -lf sobre su clave pública). Si nadie ha tocado nada, no entres y pregunta. Reto: ¿quién ha borrado alguna vez el known_hosts entero para salir del paso? 👇",
+   "hashtags": [
+    "#errordeldia",
+    "#ssh",
+    "#linux",
+    "#sysadmin",
+    "#servidores",
+    "#programacion",
+    "#devtips",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Empieza con una terminal titulada «SSH: ¿alguien te espía?» donde «ssh ana@203.0.113.10» devuelve en rojo «WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!» y «Host key verification failed.». La mascota Jota avisa: casi nunca es un ataque, pero a veces sí. La clave del servidor ha cambiado: lo normal es que lo hayan reinstalado o que la IP sea de otro equipo. Aviso en rojo: si no ha habido cambios, no entres. Solución en la terminal: «ssh-keygen -R 203.0.113.10» borra la huella vieja. Resumen: borrar la huella vieja, comparar la nueva y entrar solo si coincide.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-27-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-27-reel-error.mp4",
+    "portada": "redes/img/2026-12-27-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-27-reel-noticias",
+   "tipo": "noticia",
+   "formato": "reel",
+   "publicar": "2026-12-27T12:00:00+01:00",
+   "texto": "📰 Si te llega una multa de tráfico que «vence en 24 horas» o amenaza con un recargo del 35 %, es falsa: tras el ciberataque, la DGT ha ampliado los plazos de todos sus trámites desde el 22 de diciembre y ahora mismo ninguna multa urge. Y tres noticias más de esta semana para cualquier negocio: iOS 27.3.1 cierra un fallo del iPhone que ya se ha usado en ataques, Chrome corrige 16 fallos (uno crítico) pero solo se actualiza al cerrarlo y abrirlo, y Gmail dejará en enero de recoger el correo de otras cuentas. Todas explicadas paso a paso en javertix.site (enlace en la bio). ¿Cuántos días lleva tu Chrome sin cerrarse? 👇",
+   "hashtags": [
+    "#noticiasdelasemana",
+    "#pymes",
+    "#autonomos",
+    "#ciberseguridad",
+    "#dgt",
+    "#gmail",
+    "#informatica",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog",
+   "alt": "Vídeo animado de Javertix con cuatro noticias de la semana para pymes y autónomos. Empieza con «¿Multa con 24 horas?» y el sello «¡Ojo!»: tras el ciberataque, la DGT ha ampliado todos los plazos y si te meten prisa, no es la DGT. Después: iOS 27.3.1 cierra un fallo del iPhone ya usado en ataques; Chrome corrige 16 fallos, uno crítico, y hay que cerrarlo y abrirlo para que se actualice; y en enero de 2027 Gmail deja de recoger el correo de otras cuentas. Cierre: todas en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-27-reel-noticias.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-27-reel-noticias.mp4",
+    "portada": "redes/img/2026-12-27-reel-noticias.jpg"
+   }
+  },
   {
    "id": "2026-12-26-app-cuadrilla",
    "tipo": "presentacion",
@@ -4299,34 +4384,6 @@
    "video": {
     "src": "redes/img/2026-12-06-reel-noticias.mp4",
     "portada": "redes/img/2026-12-06-reel-noticias.jpg"
-   }
-  },
-  {
-   "id": "2026-12-05-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-05T18:30:00+01:00",
-   "texto": "🥚 Los «huevos de Pascua» de los videojuegos se llaman así por un programador que escondió su firma a espaldas de su empresa. En 1980, Atari no ponía el nombre de sus programadores en los juegos, así que Warren Robinett ocultó una sala secreta en Adventure con el mensaje «Created by Warren Robinett»… y se marchó sin decir nada. Lo descubrió un chico de 15 años, que escribió una carta a la empresa. Reto: ¿cuál es el mejor secreto que has encontrado tú en un juego o en un programa? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#videojuegos",
-    "#atari",
-    "#eastereggs",
-    "#retro",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: en 1980, Atari no ponía el nombre de sus programadores en los juegos. Warren Robinett esconde en su juego Adventure una sala secreta con el mensaje «Created by Warren Robinett», no se lo dice a nadie y se marcha de la empresa. En agosto de 1980 llega una carta: un chico de 15 años lo ha encontrado. El juego vende más de un millón de copias y la mascota Jota cuenta que un jefe de Atari llamó a esos secretos «huevos de Pascua».",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-05-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-05-reel-datazo.mp4",
-    "portada": "redes/img/2026-12-05-reel-datazo.jpg"
    }
   }
  ]

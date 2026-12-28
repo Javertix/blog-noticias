@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-28T07:04:58+00:00",
+ "updated": "2026-12-28T12:00:38+00:00",
  "posts": [
+  {
+   "id": "2026-12-28-app-cesta",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-28T21:00:00+01:00",
+   "texto": "¿Cuántas listas de la compra llevas en la cabeza? 🧠🛒 La de casa, la del pueblo, la de la barbacoa del sábado… En Cesta las tienes todas juntas y cada una te dice cuántas cosas faltan. ¿Os vais a la playa? Nueva lista, escribes varias cosas de golpe y cada una se coloca sola en su categoría. Muy pronto en Google Play. ¿Y tú, cuántas listas tienes abiertas ahora mismo? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cesta",
+   "alt": "Reel de Cesta, app de lista de la compra compartida, grabada en un móvil Android: empieza con la pregunta «¿Cuántas listas de la compra tienes?»; se ve la portada con varias listas (Casa, Barbacoa del sábado, Casa del pueblo, Familia, Piso Lavapiés) y cuántas cosas faltan en cada una; se crea la lista «Casa de la playa», se escriben de golpe manzanas, galletas y zumo y aparecen ordenados en fruta y verdura y despensa. Después, tarjetas con el modo súper, la despensa y los gastos del mes, y cierre con el logo de Javertix y el botón «Dale a seguir».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-28-app-cesta.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-28-app-cesta.mp4",
+    "portada": "redes/img/2026-12-28-app-cesta.jpg"
+   }
+  },
   {
    "id": "2026-12-28-noticia",
    "tipo": "noticia",
@@ -4489,63 +4515,6 @@
    "video": {
     "src": "redes/img/2026-12-07-reel-mito.mp4",
     "portada": "redes/img/2026-12-07-reel-mito.jpg"
-   }
-  },
-  {
-   "id": "2026-12-07-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-07T10:30:00+01:00",
-   "texto": "🛰️ Los satélites del GPS vuelan a unos 20.200 km de altura y cada uno da dos vueltas a la Tierra al día. Hay al menos 24 en servicio para que tu móvil vea cuatro desde casi cualquier punto del planeta. ¿Cuándo fue la última vez que te orientaste sin el móvil? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#gps",
-    "#satelites",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «20.200 km» y el texto: es la altura a la que vuelan los satélites del GPS; cada uno da dos vueltas a la Tierra al día y hay al menos 24 en servicio: así tu móvil siempre ve cuatro.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "20.200 km",
-     "texto": "🛰️ Es la altura a la que vuelan los **satélites del GPS**. Cada uno da **dos vueltas a la Tierra al día** y hay al menos **24 en servicio**: así tu móvil siempre ve **cuatro**.",
-     "fuente": "GPS.gov (Gobierno de EE. UU.)"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-07-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-07-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-07T09:00:00+01:00",
-   "texto": "👑 Tu Bluetooth se llama así por un rey vikingo del siglo X que tenía un diente azul. Harald «Diente Azul» unió Dinamarca y Noruega en el año 958; en 1996, un ingeniero propuso su nombre como apodo provisional para la tecnología que iba a unir ordenadores y móviles. Los nombres «serios» fallaron y el apodo se quedó. Hasta el logotipo son sus iniciales en runas. Reto: ¿cuántos aparatos tienes conectados por Bluetooth ahora mismo? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#bluetooth",
-    "#vikingos",
-    "#historiadelatecnologia",
-    "#tecnologia",
-    "#sabiasque",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «Tu Bluetooth es un rey vikingo». La mascota Jota añade que tenía un diente azul. Un contador llega al año 958, cuando Harald «Diente Azul» unió Dinamarca y Noruega. Una escena sitúa 1996: tres empresas querían unir ordenadores y móviles sin cables y un ingeniero propuso el nombre del rey como nombre provisional. Una alerta cuenta que el apodo se quedó. Última escena: el logotipo son sus iniciales, H y B, en runas. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-07-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-07-reel-dato.mp4",
-    "portada": "redes/img/2026-12-07-reel-dato.jpg"
    }
   }
  ]

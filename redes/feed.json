@@ -1,6 +1,227 @@
 {
- "updated": "2026-12-27T11:49:56+00:00",
+ "updated": "2026-12-28T07:04:58+00:00",
  "posts": [
+  {
+   "id": "2026-12-28-noticia",
+   "tipo": "noticia",
+   "publicar": "2026-12-28T20:00:00+01:00",
+   "texto": "💶 Si tienes empleados, la nómina de enero ya se calcula distinto: el salario mínimo sube a 1.286 € brutos al mes en 14 pagas y la cotización del MEI pasa del 0,9 % al 1 %. Y hay un plazo que vence este jueves, 31 de diciembre: el de salir de módulos (o volver). Lo siguiente, el 1 de febrero, con el cuarto trimestre. Todas las fechas del semestre y qué revisar, en el carrusel 👉 y en el blog (enlace en la bio). ¿Tu programa de nóminas ya está actualizado? 👇",
+   "hashtags": [
+    "#pymes",
+    "#autonomos",
+    "#nominas",
+    "#salariominimo",
+    "#smi",
+    "#fiscalidad",
+    "#actualidad",
+    "#softwaredegestion",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/calendario-enero-2027-pymes-autonomos-smi-1286-euros-mei-1-por-ciento-nominas-modulos-31-diciembre-trimestre-1-febrero-renta-6-abril",
+   "alt": "Carrusel de Javertix. Portada: «Nóminas de enero: el salario mínimo sube a 1.286 €. Y un plazo para autónomos que vence este jueves 31». Segunda diapositiva, lo que cambia: salario mínimo de 1.286 € en 14 pagas, MEI al 1 %, plazo de módulos hasta el 31 de diciembre y cuarto trimestre hasta el 1 de febrero. Tercera, qué hacer esta semana: llamar a la gestoría, actualizar el programa de nóminas, revisar los sueldos cercanos al mínimo y apuntar las fechas. Cierre: software de gestión a medida en javertix.site.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Actualidad · Pymes",
+     "titulo": "Nóminas de enero: el\nmínimo sube a 1.286 €",
+     "subtitulo": "Y un plazo para autónomos que vence este jueves 31",
+     "foto": "https://images.unsplash.com/photo-1784334312040-5b3d4cf78b88?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo que cambia",
+     "puntos": [
+      "**Salario mínimo:** 1.286 € brutos al mes en 14 pagas (18.004 € al año)",
+      "**MEI:** la cotización extra sube al **1 %**",
+      "**Jueves 31:** último día para salir de módulos (o volver)",
+      "**1 de febrero:** vence el cuarto trimestre (modelos 130, 131 y 303)"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer esta semana",
+     "puntos": [
+      "¿Dudas con los módulos? Llama a tu gestoría **antes del jueves**",
+      "**Actualiza el programa de nóminas** antes de calcular enero",
+      "Revisa los **sueldos cercanos al mínimo**, también a jornada parcial",
+      "Apunta las fechas con **aviso una semana antes**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿Nóminas y facturas en una hoja de cálculo?",
+     "subtexto": "Cada cambio de año obliga a retocar porcentajes a mano. Hacemos software de gestión a medida para pymes y autónomos.",
+     "cta": "Pide presupuesto en javertix.site"
+    }
+   ],
+   "formato": "post",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-28-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1784334312040-5b3d4cf78b88?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-28-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-28-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-28-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-28T19:00:00+01:00",
+   "texto": "😱 ¿Has borrado un commit con «git reset --hard»? No está perdido: Git apunta cada movimiento de HEAD en el reflog. Con «git reflog» ves la lista con el código de cada paso, y con «git reset --hard <código>» vuelves al commit que creías borrado. Por defecto, lo que ya no cuelga de ninguna rama se conserva 30 días (90 el resto). Ojo: el reflog solo vive en tu equipo y lo que no llegaste a confirmar no vuelve. Reto: ¿cuál ha sido tu mayor susto con Git? Cuéntanoslo 👇",
+   "hashtags": [
+    "#trucopro",
+    "#git",
+    "#reflog",
+    "#terminal",
+    "#programacion",
+    "#desarrolloweb",
+    "#devtips",
+    "#programadores",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Truco pro. Gancho: una terminal con el título «¿Commit borrado?» ejecuta git reset --hard HEAD~1. La mascota Jota dice que Git lo apunta todo. Una terminal escribe git reflog y muestra la lista de movimientos con el commit perdido a41b7e2; otra vuelve a él con git reset --hard a41b7e2. Un contador indica que lo borrado se conserva 30 días por defecto. Alerta en rojo: el registro solo vive en tu equipo. Lista final: confirmar a menudo y crear una rama de respaldo. Cierre: un truco pro cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-28-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-28-reel-truco.mp4",
+    "portada": "redes/img/2026-12-28-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2026-12-28-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-28T17:30:00+01:00",
+   "texto": "Tip rápido: ¿quieres corregir una letra y el dedo no atina? La barra espaciadora del móvil mueve el cursor ⌨️ En iPhone y Samsung, mantenla pulsada y arrastra; con el teclado de Google, desliza el dedo por ella. ¿Lo conocías? Respóndenos por privado 👇",
+   "hashtags": [
+    "#tiprapido",
+    "#movil",
+    "#teclado",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo azul. Tip rápido: «¿Cursor rebelde? Usa la barra espaciadora». Dos pasos: en iPhone y Samsung, mantenla pulsada y arrastra el dedo; con el teclado de Google, desliza el dedo por ella.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "⌨️",
+     "titulo": "¿Cursor rebelde?\n**Usa la barra espaciadora**",
+     "puntos": [
+      "**iPhone y Samsung:** mantenla pulsada y arrastra el dedo",
+      "**Teclado de Google:** desliza el dedo por ella"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-28-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-28T13:30:00+01:00",
+   "texto": "📸 «Cuantos más megapíxeles, mejores fotos». Pues no: un móvil con sensor de 200 megapíxeles hace las fotos, por defecto, a 12. Sus píxeles son tan pequeños que a cada uno le llega muy poca luz, así que junta 16 en uno para ganar luz y quitar ruido. Lo que de verdad manda es el tamaño del sensor, la lente y el procesado. Al comprar, mira las fotos de noche, no la cifra de la caja. Reto: ¿cuántos megapíxeles tiene tu móvil… y a cuántos dispara? Cuéntanoslo 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#megapixeles",
+    "#fotografiamovil",
+    "#camara",
+    "#moviles",
+    "#smartphone",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Mito o verdad. Gancho: «¿Más megapíxeles, mejores fotos?» con el sello «¿Mito?». La mascota Jota adelanta que un móvil de 200 megapíxeles dispara a 12. Un contador llega a 200 MP: píxeles diminutos a los que llega poca luz. Una barra con suspense revela que, juntando 16 píxeles en 1, la foto queda en 12 MP por defecto. Alerta en rojo: manda el sensor, no la cifra. Lista final: mirar el tamaño del sensor, las fotos de noche y dejar el modo normal. Cierre: un mito informático cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-28-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-28-reel-mito.mp4",
+    "portada": "redes/img/2026-12-28-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2026-12-28-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-28T10:30:00+01:00",
+   "texto": "🖱️ ¿Sabías que el primer ratón de ordenador era de madera? Se construyó en 1964, tenía un solo botón y en la patente se llamaba «indicador de posición X-Y». ¿Ratón o panel táctil? Respóndenos por privado 👇",
+   "hashtags": [
+    "#sabiasque",
+    "#datocurioso",
+    "#raton",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo amarillo. Cifra grande: 1964. Texto: ese año se construyó el primer ratón de ordenador, una cajita de madera de secuoya con un solo botón; lo ideó Douglas Engelbart y lo montó Bill English. Fuente: Computer History Museum y SRI International.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "1964",
+     "texto": "🖱️ Ese año se construyó el **primer ratón** de ordenador: una cajita de **madera de secuoya** con **un solo botón**. Lo ideó Douglas Engelbart y lo montó Bill English.",
+     "fuente": "Computer History Museum · SRI International"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-28-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-28T09:00:00+01:00",
+   "texto": "📧 Gmail se presentó el día de las bromas… y nadie se lo creyó. El 1 de abril de 2004 (el día de las inocentadas en medio mundo), Google anunció un correo gratis con 1 GB, cuando los demás daban 2 o 4 megas: hasta 500 veces más. Hubo lectores que llamaron a la prensa para avisar de que les habían colado una broma. Era verdad, y hoy ronda los 1.800 millones de cuentas. Feliz día de los Inocentes 🤡 Reto: ¿de qué año es tu primera cuenta de correo? Cuéntanoslo 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#gmail",
+    "#diadelosinocentes",
+    "#historiadeinternet",
+    "#correo",
+    "#informatica",
+    "#tecnologia",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Dato curioso. Gancho: «Gmail parecía una broma». Una escena con un payaso y un sobre sitúa la historia el 1 de abril de 2004, el día de las bromas. Un contador muestra los 4 MB que daba como mucho el correo gratis de entonces y una barra con suspense revela los 1.000 MB (1 GB) de Gmail, hasta 500 veces más. La mascota Jota dice que sonaba a inocentada. Los lectores llamaban a la prensa para avisar de que la habían engañado. Cifra final: unos 1.800 millones de cuentas. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-28-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-28-reel-dato.mp4",
+    "portada": "redes/img/2026-12-28-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-27-app-chistera",
    "tipo": "presentacion",
@@ -4325,63 +4546,6 @@
    "video": {
     "src": "redes/img/2026-12-07-reel-dato.mp4",
     "portada": "redes/img/2026-12-07-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-06-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-12-06T19:30:00+01:00",
-   "texto": "Pregunta de la semana: ¿cuál fue tu primer ordenador? 🖥️ Respóndenos por privado, que queremos ver quién empezó con el más viejo 👇",
-   "hashtags": [
-    "#preguntadelasemana",
-    "#informatica",
-    "#retroinformatica",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la etiqueta Pregunta de la semana y el texto: ¿Cuál fue tu primer ordenador? El que te enganchó a todo esto. Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta de la semana 💬",
-     "titulo": "¿Cuál fue tu **primer ordenador**? 🖥️",
-     "texto": "El que te enganchó a todo esto… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-06-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-06-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-06T18:30:00+01:00",
-   "texto": "🚫 «bash: ./deploy.sh: Permission denied». El archivo es tuyo y aun así no te deja ejecutarlo. No te falta ser administrador: al archivo le falta una letra, la x de ejecutable. Se la pones con chmod +x y listo. Lo que nunca: chmod 777, que da permiso a todo el mundo. Y si sigue fallando, mira quién es el dueño y si el disco está montado con noexec. Guárdalo para la próxima 📌 Reto: ¿quién ha tirado de sudo antes de mirar los permisos? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#linux",
-    "#bash",
-    "#terminal",
-    "#chmod",
-    "#programacion",
-    "#programadores",
-    "#devtips",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre el error «Permission denied» al ejecutar un script. Una terminal ejecuta ./deploy.sh y muestra en rojo «bash: ./deploy.sh: Permission denied». La mascota Jota avisa: no te falta ser administrador, le falta una letra. Al mirar los permisos del archivo aparece -rw-r--r--, sin ninguna x: no es ejecutable. Se arregla con chmod +x deploy.sh y el script ya se ejecuta. Aviso en rojo: nada de chmod 777, que da permiso a todo el mundo. Si sigue fallando: comprobar quién es el dueño del archivo y si el disco está montado con la opción noexec.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-06-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-06-reel-error.mp4",
-    "portada": "redes/img/2026-12-06-reel-error.jpg"
    }
   }
  ]

@@ -1,6 +1,157 @@
 {
- "updated": "2026-12-28T12:00:38+00:00",
+ "updated": "2026-12-29T07:01:10+00:00",
  "posts": [
+  {
+   "id": "2026-12-29-reel-datazo",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-29T19:00:00+01:00",
+   "texto": "🧊 El 31 de diciembre de 2008, los Zune de 30 GB de Microsoft se colgaron todos a la vez. Sus dueños se despertaron con el reproductor clavado en el logotipo. No era un virus: 2008 fue bisiesto y el reloj interno se atragantó con el último día del año, el 366. La solución oficial fue de traca: dejar que se agotara la batería, esperar al 1 de enero, cargarlo y encenderlo. ¿Qué aparato te ha dejado tirado en el peor momento? Cuéntanoslo 👇",
+   "hashtags": [
+    "#datazoit",
+    "#historiadelainformatica",
+    "#nochevieja",
+    "#bisiesto",
+    "#sabiasque",
+    "#tecnologia",
+    "#curiosidades",
+    "#programacion",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix que cuenta una historia: el 31 de diciembre de 2008, los reproductores Zune de Microsoft se colgaron todos a la vez y se quedaron congelados en el logotipo. No era un virus ni un ataque: el culpable fue el día 366, porque 2008 era bisiesto y el reloj interno falló el último día del año. La mascota Jota desvela la solución oficial: esperar a mañana. Lista del arreglo: agotar la batería, esperar al 1 de enero, cargar y encender. Cierre: una historia de la informática cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-29-reel-datazo.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-29-reel-datazo.mp4",
+    "portada": "redes/img/2026-12-29-reel-datazo.jpg"
+   }
+  },
+  {
+   "id": "2026-12-29-meme",
+   "tipo": "meme",
+   "formato": "historia",
+   "publicar": "2026-12-29T17:30:00+01:00",
+   "texto": "Mi 2026, sin filtros 📊 Etiqueta a quien tiene más proyectos empezados que terminados.",
+   "hashtags": [
+    "#humorinformatico",
+    "#programacion",
+    "#desarrolladores",
+    "#javertix"
+   ],
+   "alt": "Meme con forma de ventana de aviso titulada «Tu 2026 en cifras», sobre fondo oscuro y con el título «Resumen del año». El mensaje dice: 312 pestañas abiertas, 847 «en local funciona», 14 proyectos empezados, 1 terminado con asterisco. Botones: «Compartir» y «Mejor no». Debajo, la nota del asterisco: «el README».",
+   "tendencia": {
+    "formato": "Proyectos personales abandonados con un README más largo que el código (de lo más visto esta semana) contado como los resúmenes de fin de año de las apps; remate en la nota final · plantilla error",
+    "fuente": "https://programmerhumor.io/memes/vibe-coding"
+   },
+   "diapositivas": [
+    {
+     "plantilla": "error",
+     "fondo": "oscuro",
+     "titulo": "Resumen del año",
+     "ventana": "Tu 2026 en cifras",
+     "emoji": "📊",
+     "mensaje": "**312** pestañas abiertas\n**847** «en local funciona»\n**14** proyectos empezados\n**1** terminado*",
+     "botones": [
+      "Compartir",
+      "Mejor no"
+     ],
+     "abajo": "* el README"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-29-meme-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-29T13:30:00+01:00",
+   "enlace": "https://javertix.site/servicios",
+   "texto": "⏳ Si el ordenador de tu negocio te hace esperar 10 minutos al día entre que arranca y abre cada programa, en un año de trabajo (220 días) son más de 36 horas: casi una semana entera mirando un circulito. Y muchas veces no hace falta comprar uno nuevo: cambiar el disco mecánico por un SSD, ampliar la memoria y limpiar lo que arranca solo suele devolverle la vida. ¿Cuánto tarda en encender el tuyo? Cronométralo y cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
+   "hashtags": [
+    "#pymes",
+    "#autonomos",
+    "#ordenadorlento",
+    "#soporteinformatico",
+    "#reparaciondeordenadores",
+    "#mantenimientoinformatico",
+    "#madrid",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Pyme en 30 segundos: «¿5 minutos para arrancar?». La mascota Jota dice que eso es una sala de espera. Un contador marca 10 minutos perdidos al día; una barra con suspense revela que, en 220 días laborables, son 36 horas al año. Una alerta aclara que muchas veces no hace falta un equipo nuevo. Lista de qué se hace: disco SSD, más memoria y limpieza de inicio. Pide presupuesto sin compromiso en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-29-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-29-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-29-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-29-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-29T10:30:00+01:00",
+   "texto": "🦷 El Bluetooth se llama así por un rey vikingo del siglo X. ¿Lo sabías? Cuéntanoslo por privado.",
+   "hashtags": [
+    "#datocurioso",
+    "#bluetooth",
+    "#sabiasque",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo. Etiqueta «¿Sabías que…?», la cifra «958» y el texto: ese año el rey vikingo Harald «Diente Azul» unió Dinamarca y Noruega; por él se llama así el Bluetooth, que iba a ser un nombre provisional, y su logo son sus iniciales en runas. Fuente: Bluetooth SIG.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "cifra": "958",
+     "texto": "Ese año, el rey vikingo **Harald «Diente Azul»** unió Dinamarca y Noruega. Por él se llama así el **Bluetooth**: iba a ser un nombre provisional… y el logo son sus **iniciales en runas**.",
+     "fuente": "Bluetooth SIG"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-29-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-29T09:00:00+01:00",
+   "texto": "🌊 Internet no va por satélite: va por el fondo del mar. Más del 99 % del tráfico entre continentes viaja por cables submarinos tan finos como una manguera de jardín. En 2026 hay 607 en servicio y suman más de 1,5 millones de kilómetros: unas 37 vueltas a la Tierra. Cada año se averían unos 200, y dos de cada tres por anclas y redes de pesca (los tiburones, cero). Reto: ¿por cuántos cables crees que sale tu «nube» de España? Te leemos 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#internet",
+    "#cablessubmarinos",
+    "#sabiasque",
+    "#tecnologia",
+    "#curiosidades",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Dato curioso. Gancho: «Internet va por el fondo del mar». La mascota Jota bromea con que la nube está mojada. Un contador llega al 99 %: la parte del tráfico entre continentes que va por cables submarinos. Otro marca 607 cables en servicio. Una barra con suspense revela que, juntos, miden 1,5 millones de kilómetros, 37 vueltas a la Tierra. Una alerta avisa de unas 200 averías al año, sobre todo por anclas y redes de pesca. Son tan finos como una manguera. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-29-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-29-reel-dato.mp4",
+    "portada": "redes/img/2026-12-29-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-28-app-cesta",
    "tipo": "presentacion",
@@ -4351,170 +4502,6 @@
    "video": {
     "src": "redes/img/2026-12-08-reel-dato.mp4",
     "portada": "redes/img/2026-12-08-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-07-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-12-07T20:00:00+01:00",
-   "texto": "📲 Microsoft 365 dejará de enviar códigos por SMS y llamadas de voz el 1 de febrero de 2027. Quien solo tenga el teléfono como segundo paso no podrá entrar hasta crear una passkey (llave de acceso) en ese mismo momento. Quedan menos de dos meses y en medio están las Navidades: mejor dejarlo resuelto en diciembre. Los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿En tu empresa se confirma el inicio de sesión con SMS o con la aplicación?",
-   "hashtags": [
-    "#microsoft365",
-    "#ciberseguridad",
-    "#passkey",
-    "#dobleverificacion",
-    "#pymes",
-    "#autonomos",
-    "#soporteinformatico",
-    "#seguridadinformatica",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/microsoft-365-retira-sms-llamada-doble-verificacion-1-febrero-2027-passkey-obligatoria-que-hacer-pyme",
-   "alt": "Carrusel de Javertix. Portada con el titular «¿Entras en Microsoft 365 con un SMS? Se acaba». Segunda imagen, lo esencial: el 1 de febrero de 2027 se retiran el SMS y la llamada como segundo paso; afecta a cuentas de trabajo con el teléfono como único método; habrá que crear una passkey para entrar; con Microsoft Authenticator o una passkey ya registrados no hay bloqueo. Tercera, qué hacer: pregunta a tu equipo si confirma con SMS o con la aplicación; instala Microsoft Authenticator y crea ahí la passkey; dos métodos por persona; revisa los buzones compartidos. Última: Javertix revisa las cuentas de Microsoft 365 de tu empresa.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Ciberseguridad · Microsoft 365",
-     "titulo": "¿Entras en Microsoft 365\ncon un SMS? Se acaba",
-     "subtitulo": "Desde el 1 de febrero, quien solo tenga el móvil no podrá entrar",
-     "foto": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "El **1 de febrero de 2027** se retiran el SMS y la llamada como segundo paso",
-      "Afecta a cuentas de trabajo con el teléfono como **único** método",
-      "Habrá que crear una **passkey** (llave de acceso) para poder entrar",
-      "Con **Microsoft Authenticator** o una passkey ya registrados no hay bloqueo"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer en diciembre",
-     "puntos": [
-      "Pregunta a tu equipo: ¿confirmas con **SMS** o con la aplicación?",
-      "Instala **Microsoft Authenticator** y crea ahí la passkey",
-      "**Dos métodos** por persona, por si el móvil se rompe",
-      "Revisa los buzones compartidos: **facturas@, administración@**…"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "oscuro",
-     "texto": "¿Lo dejamos resuelto antes de Navidad?",
-     "subtexto": "Revisamos las cuentas de Microsoft 365 de tu empresa y dejamos a cada persona con un método de acceso seguro.",
-     "cta": "Soporte informático en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-07-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-12-07-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-07-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-07-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-07-reel-truco",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-07T19:00:00+01:00",
-   "texto": "🚀 Actualiza todos los programas de tu Windows con un solo comando: «winget upgrade --all». Primero, «winget upgrade» a secas te lista lo que tiene versión nueva; con «--all» los instala uno detrás de otro. ¿Hay alguno que no quieres tocar? «winget pin add --id» lo fija y el comando se lo salta. Ojo: Windows y los controladores van aparte, por Windows Update. Guárdalo 📌 Reto: ejecútalo y dinos cuántas actualizaciones tenías pendientes 👇",
-   "hashtags": [
-    "#trucopro",
-    "#winget",
-    "#windows",
-    "#powershell",
-    "#terminal",
-    "#sysadmin",
-    "#informatica",
-    "#devtips",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Una terminal con el título «Actualiza todo el PC con 1 comando» escribe winget upgrade --all. La mascota Jota se despide del botón «Siguiente». Otra terminal ejecuta winget upgrade y lista tres programas con versión nueva. Después, winget upgrade --all los instala uno a uno. Una alerta avisa de que Windows va aparte. Con winget pin add se fija un programa para que no se actualice. Lista final: primero la lista, luego todos y fija lo delicado. Cierra Jota.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-07-reel-truco.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-07-reel-truco.mp4",
-    "portada": "redes/img/2026-12-07-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-12-07-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-12-07T17:30:00+01:00",
-   "texto": "Tip rápido: ¿has copiado algo y has machacado lo anterior? En Windows 10 y 11, pulsa Windows + V: el historial del portapapeles guarda hasta 25 textos e imágenes. La primera vez hay que pulsar «Activar» 📋 ¿Lo conocías? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#tips",
-    "#windows",
-    "#productividad",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿Copiaste otra cosa encima? Windows + V». Tres puntos: guarda los últimos 25 copiados; la primera vez, pulsa Activar; ancla lo que usas a diario.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "📋",
-     "titulo": "¿Copiaste otra cosa encima?\n**Windows + V**",
-     "puntos": [
-      "Guarda los **últimos 25** copiados",
-      "La primera vez, pulsa **Activar**",
-      "**Ancla** lo que usas a diario"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-07-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-07-reel-mito",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-07T13:30:00+01:00",
-   "texto": "🕵️ «Abro una ventana de incógnito y ya nadie me ve». Pues no: el modo incógnito solo evita que el historial y las cookies se queden en tu equipo. Tu operadora, tu empresa y las webs que visitas te siguen viendo. En un estudio de la Universidad de Chicago con 460 personas, el 27 % creía que además protege de los virus. Sirve para un ordenador compartido o un regalo sorpresa, y poco más. Reto: ¿para qué lo usas tú? (Respuestas aptas para todos los públicos) 👇",
-   "hashtags": [
-    "#mitooverdad",
-    "#modoincognito",
-    "#privacidad",
-    "#navegador",
-    "#ciberseguridad",
-    "#tecnologia",
-    "#consejostech",
-    "#internet",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «¿Incógnito = anónimo?», con el sello «¿Mito?». La mascota Jota avisa: solo te esconde en casa. Una lista explica qué hace: no guarda historial y borra las cookies al cerrar. Alerta: tu operadora, tu empresa y las webs te siguen viendo. Un contador llega a 460 personas encuestadas por la Universidad de Chicago en 2018 y una barra con suspense revela que el 27 % creía que protege de virus. Lista final: sirve para un PC compartido o un regalo sorpresa, pero no es un antivirus. Cierre: un mito informático cada semana.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-07-reel-mito.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-07-reel-mito.mp4",
-    "portada": "redes/img/2026-12-07-reel-mito.jpg"
    }
   }
  ]

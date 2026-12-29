@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-29T07:01:10+00:00",
+ "updated": "2026-12-29T11:46:53+00:00",
  "posts": [
+  {
+   "id": "2026-12-29-app-cuadrilla",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-29T21:00:00+01:00",
+   "texto": "Las cuentas del viaje, cuadradas en treinta segundos ⏱️🧳 Diego crea el grupo «Viaje a Lisboa», apunta el alojamiento y el súper, y Cuadrilla lo reparte sola entre los cuatro y le dice cómo quedar en paz con solo tres pagos. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Cuánto tardáis vosotros en cuadrar las cuentas después de un viaje? 👇",
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cuadrilla",
+   "alt": "Reel de Cuadrilla, app de gastos en grupo, grabada en un móvil Android. Empieza con el reto «Cuentas del viaje en 30 segundos». Paso 1: Diego crea el grupo «Viaje a Lisboa» con Laura, Raul y Alex. Paso 2: apunta un alojamiento de 48 euros, repartido a 12 euros por cabeza. Paso 3: añade un supermercado de 40 euros y el grupo muestra 88 euros de gasto y el botón «Cómo saldar · 3 pagos». Después, tarjetas con «Sin conexión» y «Por partes o %». Termina con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-29-app-cuadrilla.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-29-app-cuadrilla.mp4",
+    "portada": "redes/img/2026-12-29-app-cuadrilla.jpg"
+   }
+  },
   {
    "id": "2026-12-29-reel-datazo",
    "tipo": "dato",
@@ -4445,63 +4471,6 @@
    "video": {
     "src": "redes/img/2026-12-08-reel-pyme.mp4",
     "portada": "redes/img/2026-12-08-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-12-08-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-08T10:30:00+01:00",
-   "texto": "🎞️ ¿Sabías que el GIF es más viejo que la web? Se estrenó el 15 de junio de 1987, cuando la World Wide Web todavía no existía. Solo admite 256 colores… y ahí sigue, casi 40 años después. ¿Cuál es el GIF que más usas? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#gif",
-    "#internet",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «1987» y el texto: es el año en que nació el GIF, el 15 de junio, cuando la web todavía no existía; solo admite 256 colores y ahí sigue.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1987",
-     "texto": "🎞️ Es el año en que nació el **GIF**: el 15 de junio, cuando **la web todavía no existía**. Solo admite **256 colores**… y ahí sigue.",
-     "fuente": "Fast Company · historia del GIF"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-08-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-08-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-08T09:00:00+01:00",
-   "texto": "🖥️ El primer ordenador electrónico de uso general pesaba unas 27 toneladas y llevaba 18.000 válvulas de vacío. Se llamaba ENIAC, se presentó en febrero de 1946 en la Universidad de Pensilvania, llenaba una sala de 9 × 15 metros y gastaba 150 kilovatios. Aun así, era una bala: un cálculo de 12 horas a mano lo resolvía en 30 segundos. Reto: ¿cuánto pesaba tu primer ordenador… a ojo? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#eniac",
-    "#historiadelainformatica",
-    "#ordenadores",
-    "#tecnologia",
-    "#sabiasque",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «Un ordenador de 27 toneladas». La mascota Jota avisa de que tu móvil le gana. Una escena sitúa febrero de 1946, cuando se presentó el ENIAC en la Universidad de Pensilvania. Un contador llega a 18.000 válvulas de vacío. Una barra con suspense revela su consumo: 150 kilovatios. Una alerta cuenta que un cálculo de 12 horas a mano lo hacía en 30 segundos. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-08-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-08-reel-dato.mp4",
-    "portada": "redes/img/2026-12-08-reel-dato.jpg"
    }
   }
  ]

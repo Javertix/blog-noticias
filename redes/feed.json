@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-29T11:46:53+00:00",
+ "updated": "2026-12-30T06:56:15+00:00",
  "posts": [
+  {
+   "id": "2026-12-30-noticia",
+   "tipo": "noticia",
+   "publicar": "2026-12-30T20:00:00+01:00",
+   "texto": "📡 Si tu router es de Movistar u O2, mira hoy la pegatina: el modelo MitraStar GPT-2741GNAC tiene un fallo grave (9,4 sobre 10) y todavía no hay parche. El matiz importante: no se aprovecha desde internet sin más; hace falta estar en tu red o saber la clave del panel. Por eso casi todo el riesgo se va con dos cambios: una clave propia para el panel y una Wi-Fi aparte para clientes y visitas. Los pasos, en el carrusel 👉 y en el blog (enlace en la bio). ¿Tu router sigue con la clave de la pegatina? 👇",
+   "hashtags": [
+    "#ciberseguridad",
+    "#router",
+    "#wifi",
+    "#pymes",
+    "#autonomos",
+    "#seguridadinformatica",
+    "#soporteinformatico",
+    "#actualidad",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/router-hgu-movistar-o2-mitrastar-gpt-2741gnac-fallo-critico-cve-2026-155970-sin-parche-cambiar-clave-panel-que-hacer",
+   "alt": "Carrusel de Javertix. Portada: «¿Router de Movistar u O2? Mira hoy la pegatina. Un modelo tiene un fallo grave y aún no hay parche». Segunda diapositiva, lo esencial: afecta al MitraStar GPT-2741GNAC, gravedad 9,4 sobre 10, sin parche ni fecha, y no se aprovecha desde internet sin más. Tercera, qué hacer hoy: comprobar el modelo en la etiqueta, cambiar la clave del panel, poner a los invitados en una Wi-Fi aparte y no instalar parches que lleguen por correo o SMS. Cierre: soporte informático en javertix.site.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Ciberseguridad",
+     "titulo": "¿Router de Movistar u O2?\nMira hoy la pegatina",
+     "subtitulo": "Un modelo tiene un fallo grave y aún no hay parche",
+     "foto": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo esencial",
+     "puntos": [
+      "**Modelo afectado:** el HGU MitraStar GPT-2741GNAC",
+      "**Gravedad 9,4 sobre 10:** permite tomar el control del router",
+      "**Sin parche** y sin fecha: Telefónica dice que trabaja en ello",
+      "**No se aprovecha desde internet** sin más: hay que estar en tu red o saber la clave del panel"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer hoy",
+     "puntos": [
+      "**Mira la etiqueta** de debajo del router: ¿es ese modelo?",
+      "**Cambia la clave del panel** si sigue siendo la de la pegatina",
+      "Clientes y visitas, en una **Wi-Fi aparte**",
+      "No instales «parches» que lleguen por **correo o SMS**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿El router de tu negocio sigue con la clave de la pegatina?",
+     "subtexto": "Lo dejamos bien configurado y revisamos de paso el resto de la red.",
+     "cta": "Soporte informático en javertix.site"
+    }
+   ],
+   "formato": "post",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-30-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2026-12-30-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-30-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-30-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-reel-estafa",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-30T19:00:00+01:00",
+   "texto": "👟 Zapatillas de marca al 90 % de descuento en un anuncio de redes: casi siempre es una tienda falsa. Pagas, el paquete no llega nunca y ya tienen los datos de tu tarjeta. Las señales, según INCIBE: precios demasiado buenos para ser verdad, ni dirección ni teléfono de la empresa y textos con faltas. Antes de pagar, busca opiniones fuera de su web. ¿Ya has pagado? Llama a tu banco y al 017 de INCIBE: es gratis y confidencial. ¿Has visto alguna tienda sospechosa estos días? Cuéntanoslo 👇",
+   "hashtags": [
+    "#ciberseguridad",
+    "#estafas",
+    "#comprasonline",
+    "#tiendasfalsas",
+    "#reyesmagos",
+    "#rebajas",
+    "#seguridadinformatica",
+    "#incibe",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «Zapatillas al 90 %», con una zapatilla y el sello «¿Estafa?». La mascota Jota avisa de que la tienda no existe. Una escena muestra el anuncio en redes y el pago con tarjeta; una alerta roja dice que el paquete no llega nunca. Una lista da las señales: precio imposible, sin datos de la empresa, faltas y mal diseño. Otra pantalla recomienda buscar opiniones fuera de su web antes de pagar. Después aparece el 017, la línea de INCIBE, gratis y confidencial. Cierra Jota: una estafa desmontada cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-30-reel-estafa.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-30-reel-estafa.mp4",
+    "portada": "redes/img/2026-12-30-reel-estafa.jpg"
+   }
+  },
+  {
+   "id": "2026-12-30-pregunta",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-30T17:30:00+01:00",
+   "texto": "Pregunta del miércoles: resume tu 2026 informático en una sola palabra 💻 La nuestra: «actualizando». Respóndenos por privado 👇",
+   "hashtags": [
+    "#informatica",
+    "#trabajo",
+    "#2026",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo claro. Etiqueta «Pregunta para la comunidad» y, en grande: «Tu 2026 informático en una palabra». Debajo: «La nuestra: “actualizando…”» y «Respóndenos por privado».",
+   "diapositivas": [
+    {
+     "plantilla": "texto",
+     "fondo": "suave",
+     "etiqueta": "PREGUNTA PARA LA COMUNIDAD 💬",
+     "titulo": "Tu 2026 informático en **una palabra** 💻",
+     "texto": "La nuestra: «actualizando…» ⏳\n\n**Respóndenos por privado 👇**"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-30-pregunta-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-reel-error",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-30T13:30:00+01:00",
+   "texto": "🚫 «bash: ./run.sh: Permission denied». Lanzas tu script y la terminal se niega. No hace falta sudo: al archivo le falta el permiso de ejecución. Compruébalo con «stat -c '%A %n' run.sh» (si no hay ninguna x, es eso) y dáselo con «chmod +x run.sh». Nada de «chmod 777», que deja el archivo abierto a todo el mundo. ¿Te pasa cada vez que clonas el repositorio? Guarda el permiso en Git con «git add --chmod=+x run.sh» y haz commit. Reto: ¿qué error te ha salido más veces este año? 👇",
+   "hashtags": [
+    "#programacion",
+    "#linux",
+    "#terminal",
+    "#bash",
+    "#git",
+    "#desarrolladores",
+    "#devops",
+    "#errordeldia",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: una terminal con el título «¿Permission denied?» ejecuta ./run.sh y responde en rojo «bash: ./run.sh: Permission denied». La mascota Jota avisa de que no es cosa de sudo. Otra terminal muestra con stat que el archivo tiene permisos -rw-r--r--, sin ninguna x. Se arregla con chmod +x run.sh y el script ya funciona. Una alerta roja avisa: nada de chmod 777. La última terminal guarda el permiso en Git con git add --chmod=+x run.sh. Cierre: un error resuelto cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-30-reel-error.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-30-reel-error.mp4",
+    "portada": "redes/img/2026-12-30-reel-error.jpg"
+   }
+  },
+  {
+   "id": "2026-12-30-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-30T10:30:00+01:00",
+   "texto": "⏱️ Desde 1972 hemos alargado el tiempo 27 veces, de segundo en segundo. ¿Lo sabías? Cuéntanoslo por privado.",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#nochevieja",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo. Etiqueta «¿Sabías que…?», la cifra «27» y el texto: son los segundos extra que se han añadido a los relojes del mundo desde 1972 para ir al compás de la Tierra; el último, el 31 de diciembre de 2016, y por eso aquel año duró un segundo más. Este año no toca. Fuente: IERS.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "27",
+     "texto": "Son los **segundos extra** que se han añadido a los relojes del mundo desde **1972** para ir al compás de la Tierra. El último, el **31 de diciembre de 2016**: aquel año duró un segundo más. Este año **no toca**.",
+     "fuente": "IERS (Boletín C)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-30-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-30T09:00:00+01:00",
+   "texto": "🎆 En una sola Nochevieja se enviaron más de 100.000 millones de mensajes de WhatsApp. Fue el 31 de diciembre de 2019, el día con más mensajes de su historia según la propia aplicación: más de un millón por segundo, unos 13 por cada habitante del planeta, y 12.000 millones eran fotos. Reto: ¿a cuánta gente felicitas tú el año por mensaje? Cuéntanoslo 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#nochevieja",
+    "#whatsapp",
+    "#internet",
+    "#tecnologia",
+    "#curiosidades",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «¿Cuántos WhatsApps en Nochevieja?», con fuegos artificiales. Una barra con suspense revela la cifra del 31 de diciembre de 2019: 100.000 millones de mensajes en un solo día. La mascota Jota calcula que son 13 por cada habitante del planeta. Otros contadores muestran más de 1,1 millones de mensajes por segundo y 12.000 millones de fotos. Jota aconseja felicitar a las 23:50 para llegar el primero. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-30-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-30-reel-dato.mp4",
+    "portada": "redes/img/2026-12-30-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-29-app-cuadrilla",
    "tipo": "presentacion",
@@ -4322,155 +4538,6 @@
    "video": {
     "src": "redes/img/2026-12-09-reel-dato.mp4",
     "portada": "redes/img/2026-12-09-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-08-app-chistera",
-   "tipo": "presentacion",
-   "formato": "reel",
-   "publicar": "2026-12-08T21:00:00+01:00",
-   "texto": "¿En vuestro amigo invisible siempre hay alguien que ve los papelitos? 🙈 Con Chistera el sorteo lo hace el servidor y nadie ve el reparto, ni siquiera quien organiza. Cada persona recibe su enlace secreto, sin cuentas ni contraseñas. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Y en tu casa, quién es el que siempre se entera? 👀 (enlace en la bio)",
-   "hashtags": [
-    "#amigoinvisible",
-    "#navidad",
-    "#app",
-    "#android",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/proyectos/chistera",
-   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android: se crea el sorteo «Navidad con los primos» con estilo, presupuesto de treinta euros y siete personas, y aparece la lista de enlaces secretos para cada una.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-08-app-chistera.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-08-app-chistera.mp4",
-    "portada": "redes/img/2026-12-08-app-chistera.jpg"
-   }
-  },
-  {
-   "id": "2026-12-08-reel-datazo",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-08T19:00:00+01:00",
-   "texto": "👻 El primer virus informático de la historia no rompía nada: solo saludaba. En 1971, Bob Thomas escribió Creeper, un programa experimental que saltaba de un ordenador a otro por ARPANET y dejaba el mensaje «I'm the creeper: catch me if you can». Pasó, como mucho, por 28 máquinas. Cuando Ray Tomlinson hizo que además se copiara solo, él mismo escribió Reaper para perseguirlo y borrarlo: el primer antivirus era, en el fondo, otro virus. Reto: ¿cuál fue el primer virus que te tocó sufrir a ti? 👇",
-   "hashtags": [
-    "#datazoit",
-    "#historiadelainformatica",
-    "#ciberseguridad",
-    "#virus",
-    "#antivirus",
-    "#arpanet",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Vídeo narrado con escenas de emojis: «El primer virus solo saludaba». En 1971, Bob Thomas crea un programa que salta de un ordenador a otro por la red. Una terminal muestra su mensaje: «I'm the creeper: catch me if you can». No hizo daño y pasó como mucho por 28 máquinas. Después, Ray Tomlinson hace que se copie solo y, para pararlo, crea en 1972 otro programa, Reaper, que lo persigue y lo borra. La mascota Jota remata: el primer antivirus era otro virus.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-08-reel-datazo.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-08-reel-datazo.mp4",
-    "portada": "redes/img/2026-12-08-reel-datazo.jpg"
-   }
-  },
-  {
-   "id": "2026-12-08-meme",
-   "tipo": "meme",
-   "formato": "historia",
-   "publicar": "2026-12-08T17:30:00+01:00",
-   "texto": "Iniciar sesión en 2026: una prueba de resistencia 🙃 Etiqueta a quien se rinde en el paso de los semáforos.",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#oficina",
-    "#javertix"
-   ],
-   "alt": "Meme con forma de terminal sobre fondo oscuro, titulado «Iniciar sesión, 2026». Tras el comando de inicio de sesión, la salida va pidiendo pasos: contraseña correcta, un código por SMS, otro código al correo, abrir la app y pulsar el 47 y marcar todos los semáforos. Por fin aparece «Sesión iniciada» y, en la última línea, en rojo: «Sesión caducada por inactividad».",
-   "tendencia": {
-    "formato": "Hartazgo con los inicios de sesión actuales (códigos, apps y comprobaciones encadenadas), uno de los temas más votados estas semanas; remate en la última línea · plantilla terminal",
-    "fuente": "https://nord.pub/c/programmer_humor@programming.dev"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "terminal",
-     "fondo": "oscuro",
-     "titulo": "Iniciar sesión, 2026",
-     "ventana": "martes-17-30",
-     "prompt": "$",
-     "lineas": [
-      {
-       "cmd": "login --usuario yo"
-      },
-      {
-       "out": "✅ Contraseña correcta",
-       "color": "ok"
-      },
-      {
-       "out": "→ Código enviado por SMS",
-       "color": "gris"
-      },
-      {
-       "out": "→ Otro código, al correo",
-       "color": "gris"
-      },
-      {
-       "out": "→ Abre la app y pulsa el 47",
-       "color": "gris"
-      },
-      {
-       "out": "→ Marca todos los semáforos",
-       "color": "gris"
-      },
-      {
-       "out": "✅ Sesión iniciada",
-       "color": "ok"
-      },
-      {
-       "out": "❌ Sesión caducada por inactividad",
-       "color": "error"
-      }
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-08-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-08-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-12-08T13:30:00+01:00",
-   "enlace": "https://javertix.site/servicios",
-   "texto": "💬 Si das las citas de tu negocio por WhatsApp, a unos 4 minutos por cita y 15 citas al día, se te va una hora diaria: 220 horas al año, más de cinco semanas de trabajo contestando «¿a qué hora te viene bien?». Con reserva online, avisos automáticos y una sola agenda, el cliente elige su hueco y tú no tocas el móvil. ¿Cuántos mensajes necesitas tú para cerrar una cita? Cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
-   "hashtags": [
-    "#pymes",
-    "#autonomos",
-    "#citasonline",
-    "#reservasonline",
-    "#softwaredegestion",
-    "#productividad",
-    "#negocios",
-    "#madrid",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix: «¿Das las citas por WhatsApp?». Un contador marca 4 minutos por cita; con 15 citas al día es una hora diaria, y una barra con suspense revela 220 horas al año. La mascota Jota calcula que son más de cinco semanas de trabajo. Lista de soluciones: reserva online las 24 horas, aviso automático y una sola agenda. Cierre: pide presupuesto en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-08-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-08-reel-pyme.mp4",
-    "portada": "redes/img/2026-12-08-reel-pyme.jpg"
    }
   }
  ]

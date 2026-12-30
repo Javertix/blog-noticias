@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-30T06:56:15+00:00",
+ "updated": "2026-12-30T11:49:31+00:00",
  "posts": [
+  {
+   "id": "2026-12-30-app-chistera",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-30T21:00:00+01:00",
+   "texto": "Amigo invisible: ¿con límite o sin límite? 💸🎩 Con Chistera, Alba fija treinta euros para todos al crear el sorteo, apunta a los siete primos y al momento cada uno tiene su enlace secreto, sin cuentas ni contraseñas. El reparto lo hace el servidor: no lo ve nadie, ni siquiera ella. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. Y tú, ¿pones presupuesto o barra libre? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#amigoinvisible",
+    "#navidad",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/chistera",
+   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android. Empieza con la pregunta «Amigo invisible: ¿con límite?». Alba crea el sorteo «Navidad con los primos», elige el estilo, marca treinta euros de presupuesto, se apunta con seis personas más y crea el sorteo. Sale la pantalla de gestionar con la lista de personas y el botón de mandar enlace de cada una. Después, dos tarjetas: nadie ve el reparto y lista de deseos. Cierra con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-30-app-chistera.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-30-app-chistera.mp4",
+    "portada": "redes/img/2026-12-30-app-chistera.jpg"
+   }
+  },
   {
    "id": "2026-12-30-noticia",
    "tipo": "noticia",
@@ -4480,64 +4506,6 @@
    "video": {
     "src": "redes/img/2026-12-09-reel-error.mp4",
     "portada": "redes/img/2026-12-09-reel-error.jpg"
-   }
-  },
-  {
-   "id": "2026-12-09-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-09T10:30:00+01:00",
-   "texto": "🌐 La primera página web de la historia se publicó en 1991 en info.cern.ch. La creó Tim Berners-Lee en el CERN, estaba alojada en su propio ordenador NeXT y explicaba… qué era la web y cómo usarla. ¿Cuál es la primera web que recuerdas haber visitado? Cuéntanoslo por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#internet",
-    "#historiadelaweb",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo: «¿Sabías que…?», la cifra «1991» y el texto: es el año de la primera página web, info.cern.ch; la publicó Tim Berners-Lee el 6 de agosto desde un ordenador NeXT del CERN y trataba de qué era la web y cómo usarla.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "1991",
-     "texto": "🌐 Es el año de la **primera página web**: **info.cern.ch**. La publicó **Tim Berners-Lee** el **6 de agosto** desde un ordenador NeXT del CERN. ¿De qué trataba? De **qué era la web** y cómo usarla.",
-     "fuente": "CERN · History.com"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-09-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-09T09:00:00+01:00",
-   "texto": "📦 El código QR no nació para la carta del bar: nació en 1994 en Japón para seguir piezas de coche. En la fábrica de Denso, cada caja llevaba varios códigos de barras y en cada uno cabían unos 20 caracteres. El ingeniero Masahiro Hara se inspiró en el go, el juego de fichas blancas y negras, y creó un código cuadrado en el que caben unas 7.000 cifras y que se lee cinco veces más rápido. Reto: ¿qué es lo último que has escaneado con un QR? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#codigoqr",
-    "#qr",
-    "#tecnologia",
-    "#historiadelainformatica",
-    "#curiosidades",
-    "#sabiasque",
-    "#inventos",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «El QR nació para piezas de coche». La mascota Jota adelanta que la idea salió de un juego de mesa. Escena «Japón, 1994» con una fábrica, un coche y una caja. Un contador llega a 20: los caracteres que caben en un código de barras. Escena del juego del go, con fichas negras y blancas, que inspiró al ingeniero Masahiro Hara. Una barra con suspense revela que en un código QR caben unas 7.000 cifras y que se lee 5 veces más rápido. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-09-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-09-reel-dato.mp4",
-    "portada": "redes/img/2026-12-09-reel-dato.jpg"
    }
   }
  ]

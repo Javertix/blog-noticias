@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-31T07:18:24+00:00",
+ "updated": "2026-12-31T12:02:04+00:00",
  "posts": [
+  {
+   "id": "2026-12-31-app-cesta",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2026-12-31T21:00:00+01:00",
+   "texto": "Último súper del año: ¿vas con lista o a lo loco? 🛒🍇 En Cesta escribes varias cosas de golpe, separadas por comas, y cada una se coloca sola en su categoría. Y en el súper, modo súper por pasillos, y quien comparte la lista se entera al momento. Muy pronto en Google Play. ¿Qué es lo que siempre se os olvida comprar en Nochevieja? 👇 (enlace en la bio)",
+   "hashtags": [
+    "#listadelacompra",
+    "#pisocompartido",
+    "#nochevieja",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cesta",
+   "alt": "Vídeo vertical de la app Cesta. Empieza con el texto «Último súper del año» y un carrito. Luego, dentro de un móvil, se ven las listas (Casa, Barbacoa del sábado, Casa del pueblo, Familia, Piso Lavapiés), se crea la lista «Casa de la playa», se escriben manzanas, galletas y zumo de golpe y aparecen ordenados en fruta y verdura y despensa. Después, tres tarjetas: modo súper por pasillos, avisos al momento e invitar con código o QR. Cierra con el logo de Javertix y el botón «Dale a seguir».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-31-app-cesta.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-31-app-cesta.mp4",
+    "portada": "redes/img/2026-12-31-app-cesta.jpg"
+   }
+  },
   {
    "id": "2026-12-31-chuleta",
    "tipo": "tip",
@@ -4498,64 +4525,6 @@
    "video": {
     "src": "redes/img/2026-12-10-reel-sysadmin.mp4",
     "portada": "redes/img/2026-12-10-reel-sysadmin.jpg"
-   }
-  },
-  {
-   "id": "2026-12-10-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-10T10:30:00+01:00",
-   "texto": "¿Sabías que el primer vídeo de YouTube dura 19 segundos y sale un chico delante de unos elefantes? 🐘 Se subió el 23 de abril de 2005 y lleva más de 400 millones de visitas. ¿Cuál es el vídeo más antiguo que recuerdas haber visto? Respóndenos por privado 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#youtube",
-    "#sabiasque",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con fondo amarillo y la cifra «19 s»: es lo que dura el primer vídeo de YouTube, «Me at the zoo», subido el 23 de abril de 2005. Sale uno de los fundadores delante de los elefantes del zoo de San Diego. Hoy supera los 400 millones de visitas.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "19 s",
-     "texto": "🐘 Es lo que dura el **primer vídeo de YouTube**: «Me at the zoo», subido el **23 de abril de 2005**. Sale uno de los fundadores delante de los **elefantes** del zoo de San Diego. Hoy supera los **400 millones** de visitas.",
-     "fuente": "Wikipedia · «Me at the zoo»"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-10-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-10T09:00:00+01:00",
-   "texto": "👩‍💻 El primer programa de la historia se escribió en 1843… para un ordenador que no existía. Lo firmó Ada Lovelace, que nació tal día como hoy, un 10 de diciembre de 1815: al traducir un artículo sobre la Máquina Analítica de Babbage añadió unas notas más del doble de largas, y en la última, la Nota G, explicó paso a paso cómo calcular los números de Bernoulli. La máquina nunca se terminó y los primeros ordenadores llegaron un siglo después. Reto: ¿cuál fue el primer programa que escribiste tú? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#adalovelace",
-    "#historiadelainformatica",
-    "#programacion",
-    "#mujeresentecnologia",
-    "#sabiasque",
-    "#informatica",
-    "#talDiaComoHoy",
-    "#javertix"
-   ],
-   "alt": "Vídeo de Javertix. Gancho: «El primer programa es de 1843». La mascota Jota avisa: el ordenador no existía. Ada Lovelace nació el 10 de diciembre de 1815. Sus notas eran más del doble de largas que el artículo que traducía; en la Nota G explicó cómo calcular los números de Bernoulli. Aviso en rojo: la máquina nunca se terminó. Una barra cuenta hasta 100 años: lo que tardaron en llegar los primeros ordenadores. Cierre: un dato curioso cada día.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-10-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-10-reel-dato.mp4",
-    "portada": "redes/img/2026-12-10-reel-dato.jpg"
    }
   }
  ]

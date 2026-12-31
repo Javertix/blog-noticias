@@ -1,6 +1,240 @@
 {
- "updated": "2026-12-30T11:49:31+00:00",
+ "updated": "2026-12-31T07:18:24+00:00",
  "posts": [
+  {
+   "id": "2026-12-31-chuleta",
+   "tipo": "tip",
+   "formato": "post",
+   "publicar": "2026-12-31T20:00:00+01:00",
+   "texto": "🐳 Si cada vez que tocas Docker acabas buscando «cómo ver los logs de un contenedor», esta chuleta es para ti. 18 comandos que se usan cada semana: contenedores, imágenes, limpieza y Compose, con tres avisos para no borrar una base de datos sin querer. Guárdalo 📌 y pásaselo a quien sigue reiniciando el servidor entero. ¿Cuál te falta en la lista? 👇",
+   "hashtags": [
+    "#chuleta",
+    "#docker",
+    "#dockercompose",
+    "#devops",
+    "#sysadmin",
+    "#programacion",
+    "#linux",
+    "#servidores",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Carrusel de Javertix: chuleta de 18 comandos de Docker. Contenedores: docker ps y docker ps -a, docker run -d -p 8080:80 nginx, docker stop y docker rm, docker exec -it web sh, docker logs -f --tail 50 web. Imágenes y limpieza: docker pull, docker images, docker build -t miapp:1.0 ., docker system df, docker system prune, docker stats. Compose: docker compose up -d, ps, logs -f, pull y down. Ojo con esto: prune con --volumes borra volúmenes sin usar; compose down -v borra los volúmenes del proyecto; un puerto publicado con -p se salta ufw. Cierre: ¿cuál te falta en la lista?",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Chuleta",
+     "emoji": "🐳",
+     "titulo": "**18 comandos de Docker** que usas cada semana",
+     "texto": "Contenedores, imágenes y Compose. Guárdala 📌 y desliza →"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Contenedores",
+     "archivo": "docker-1.sh",
+     "codigo": "# VER LOS QUE CORREN / TODOS\ndocker ps        docker ps -a\n# ARRANCAR UNO EN SEGUNDO PLANO\ndocker run -d -p 8080:80 nginx\n# PARAR / BORRAR\ndocker stop web  docker rm web\n# ENTRAR DENTRO\ndocker exec -it web sh\n# VER LOS LOGS EN DIRECTO\ndocker logs -f --tail 50 web"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Imágenes y limpieza",
+     "archivo": "docker-2.sh",
+     "codigo": "# DESCARGAR / LISTAR IMÁGENES\ndocker pull nginx\ndocker images\n# CONSTRUIR LA TUYA\ndocker build -t miapp:1.0 .\n# ¿QUIÉN OCUPA EL DISCO?\ndocker system df\n# LIMPIAR LO QUE NO SE USA\ndocker system prune\n# CONSUMO EN DIRECTO\ndocker stats"
+    },
+    {
+     "plantilla": "codigo",
+     "titulo": "Compose",
+     "archivo": "docker-3.sh",
+     "codigo": "# LEVANTAR TODO EN SEGUNDO PLANO\ndocker compose up -d\n# ESTADO Y LOGS\ndocker compose ps\ndocker compose logs -f\n# ACTUALIZAR IMÁGENES Y RECREAR\ndocker compose pull\ndocker compose up -d\n# PARAR Y BORRAR CONTENEDORES\ndocker compose down"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "azul",
+     "titulo": "Ojo con esto",
+     "puntos": [
+      "**prune --volumes** borra volúmenes sin usar: mira antes que no guarden datos",
+      "**compose down -v** se lleva los volúmenes del proyecto: adiós base de datos",
+      "Un puerto publicado con **-p** se salta **ufw**: si es interno, **127.0.0.1:8080:80**"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "azul",
+     "texto": "¿Cuál te falta en la lista?",
+     "subtexto": "Guárdala 📌 y compártela con tu equipo."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-31-chuleta-1.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-31-chuleta-2.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-31-chuleta-3.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-31-chuleta-4.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-31-chuleta-5.jpg"
+    },
+    {
+     "src": "redes/img/2026-12-31-chuleta-6.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-reel-pyme",
+   "tipo": "servicio",
+   "formato": "reel",
+   "publicar": "2026-12-31T19:00:00+01:00",
+   "enlace": "https://javertix.site/servicios",
+   "texto": "📋 Si hoy cierras el año contando el almacén a mano, haz la cuenta: 500 productos a un minuto cada uno son más de 8 horas, una jornada entera sin vender. Y lo peor es que el papel no avisa: te enteras de que falta algo cuando el cliente ya lo ha pedido. Tiene arreglo: un programa de gestión que descuenta el género con cada venta, avisa antes de que se acabe y deja hacer el recuento con el móvil. ¿Cuánto tardas tú en hacer inventario? Cuéntanoslo 👇 Pide presupuesto sin compromiso en javertix.site (enlace en la bio).",
+   "hashtags": [
+    "#pymeen30s",
+    "#pymes",
+    "#autonomos",
+    "#inventario",
+    "#softwaredegestion",
+    "#comercio",
+    "#negocios",
+    "#madrid",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix: «¿Inventario a mano?». La mascota Jota avisa de que en febrero ya no cuadra. Una barra con suspense calcula que contar 500 productos a un minuto cada uno son más de 8 horas. Aviso en rojo: el papel no avisa. Lista de cómo se arregla: inventario en una aplicación que descuenta con cada venta, aviso de mínimos y recuento con el móvil. Cierre: presupuesto sin compromiso en javertix.site.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-31-reel-pyme.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-31-reel-pyme.mp4",
+    "portada": "redes/img/2026-12-31-reel-pyme.jpg"
+   }
+  },
+  {
+   "id": "2026-12-31-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2026-12-31T17:30:00+01:00",
+   "texto": "Tip rápido: ¿esta noche vienen invitados y todos piden la clave del wifi? No la dictes: tu móvil la convierte en un código QR y ellos solo tienen que apuntar con la cámara 📶 En Android, entra en Ajustes › Redes e Internet › Internet, toca tu red y pulsa «Compartir» (los nombres cambian un poco según la marca). En iPhone, desde iOS 18: app Contraseñas › Wi-Fi › tu red › «Mostrar código QR de la red». ¿Lo conocías? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#tips",
+    "#wifi",
+    "#moviles",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿Invitados? Tu wifi en un QR». Tres puntos: en Android, Ajustes, Redes e Internet, Internet, tu red, Compartir; en iPhone, app Contraseñas, Wi-Fi, tu red, Mostrar código QR de la red; el invitado apunta con la cámara y se conecta.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "📶",
+     "titulo": "¿Invitados?\n**Tu wifi en un QR**",
+     "puntos": [
+      "**Android:** Ajustes › Internet › tu red › **Compartir**",
+      "**iPhone:** Contraseñas › Wi-Fi › tu red › **Mostrar código QR**",
+      "El invitado **apunta con la cámara** y listo"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-31-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-reel-sysadmin",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2026-12-31T13:30:00+01:00",
+   "texto": "🗄️ Una copia de MySQL que nunca has restaurado no es una copia: es una esperanza. Tres comprobaciones antes de cerrar el año: vuelca con «mysqldump --single-transaction» (copia coherente de las tablas InnoDB sin bloquear la aplicación; ojo, las MyISAM pueden cambiar a mitad de volcado), mira que la última línea del archivo diga «-- Dump completed on…» (si falta, el volcado se cortó) y restáurala en una base de pruebas. Guárdalo 📌 Reto: ¿cuándo restauraste una copia por última vez? 👇",
+   "hashtags": [
+    "#modosysadmin",
+    "#sysadmin",
+    "#mysql",
+    "#mysqldump",
+    "#copiasdeseguridad",
+    "#basesdedatos",
+    "#linux",
+    "#servidores",
+    "#devops",
+    "#javertix"
+   ],
+   "alt": "Vídeo con una terminal que se escribe sola. Título: «¿Tu copia de MySQL se restaura?»; ls -lh muestra tienda.sql.gz de 1,2 GB. La mascota Jota avisa: copia sin probar es igual a esperanza. Después, mysqldump --single-transaction tienda comprimido con gzip. Aviso en rojo: solo protege las tablas InnoDB. Con zcat y tail se ve la última línea, «-- Dump completed on 2026-12-31». Luego se restaura en una base de pruebas y mysqlcheck da por buenas las tablas. Lista final: transacción única, mirar la última línea y restaurar cada mes.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-31-reel-sysadmin.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-31-reel-sysadmin.mp4",
+    "portada": "redes/img/2026-12-31-reel-sysadmin.jpg"
+   }
+  },
+  {
+   "id": "2026-12-31-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2026-12-31T10:30:00+01:00",
+   "texto": "🌐 La primera web del mundo vivía en un solo ordenador del CERN y su dirección era info.cern.ch. ¿De qué iba? De explicar qué era la web. ¿Cuál fue la primera página que visitaste tú? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#internet",
+    "#javertix"
+   ],
+   "alt": "Historia con fondo amarillo de Javertix. En grande, la cifra 1990 y el texto: «A finales de ese año ya funcionaba el primer servidor web del mundo, en un ordenador NeXT del CERN. Su dirección: info.cern.ch. La primera página explicaba qué era la web». Fuente: CERN.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "etiqueta": "¿SABÍAS QUE…?",
+     "cifra": "1990",
+     "texto": "A finales de ese año ya funcionaba el **primer servidor web** del mundo, en un ordenador NeXT del **CERN**. Su dirección: **info.cern.ch**. La primera página explicaba… qué era la web.",
+     "fuente": "CERN, «A short history of the Web»"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-31-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2026-12-31T09:00:00+01:00",
+   "texto": "🚀 Tu móvil tiene unos dos millones de veces más memoria que el ordenador que guio al Apolo hasta la Luna. Aquel ordenador pesaba 32 kilos y trabajaba con 2.048 palabras de 16 bits: unos 4 kilobytes. El programa entero cabía en 36.864 palabras de solo lectura. Y con eso alunizaron. Reto: ¿qué es lo más ambicioso que has hecho tú con tu móvil esta semana? Cuéntanoslo 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#apolo11",
+    "#nasa",
+    "#historiadelainformatica",
+    "#tecnologia",
+    "#curiosidades",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «Tu móvil vs. el Apolo 11», con un cohete. La mascota Jota adelanta que gana el móvil por paliza. Un contador muestra los 32 kilos que pesaba el ordenador de guiado del Apolo. Una barra con suspense revela su memoria de trabajo: 4 kilobytes (2.048 palabras de 16 bits). Otro contador muestra las 36.864 palabras del programa. Un móvil de 8 GB tiene 2 millones de veces más memoria. Jota remata: con eso llegaron a la Luna y tú lo usas para ver vídeos de gatos. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2026-12-31-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2026-12-31-reel-dato.mp4",
+    "portada": "redes/img/2026-12-31-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-30-app-chistera",
    "tipo": "presentacion",
@@ -4322,190 +4556,6 @@
    "video": {
     "src": "redes/img/2026-12-10-reel-dato.mp4",
     "portada": "redes/img/2026-12-10-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-09-app-cesta",
-   "tipo": "presentacion",
-   "formato": "reel",
-   "publicar": "2026-12-09T21:00:00+01:00",
-   "texto": "¿En tu piso también acabáis con tres botes de leche en la nevera? 🥛 Con Cesta la lista de la compra es de todos: escribes varios productos de golpe, separados por comas, y cada uno se coloca solo en su categoría. En el súper, modo súper por pasillos. Muy pronto en Google Play. ¿Quién es el que siempre repite compra en tu casa? 👀 (enlace en la bio)",
-   "hashtags": [
-    "#listadelacompra",
-    "#pisocompartido",
-    "#app",
-    "#android",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/proyectos/cesta",
-   "alt": "Reel de Cesta, app de lista de la compra compartida, grabada en un móvil Android: se crea la lista «Casa de la playa», se escriben de golpe manzanas, galletas y zumo, y aparecen ordenados por categorías (fruta y verdura, despensa); después se escribe una segunda tanda con detergente, papel de cocina y lejía.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-09-app-cesta.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-09-app-cesta.mp4",
-    "portada": "redes/img/2026-12-09-app-cesta.jpg"
-   }
-  },
-  {
-   "id": "2026-12-09-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-12-09T20:00:00+01:00",
-   "texto": "🚨 TeamViewer ha corregido un fallo con la gravedad más alta posible: 10 sobre 10. Permitiría ejecutar programas en un equipo a través de la red, sin contraseña y sin que nadie haga clic. No hay ataques conocidos, pero toca actualizar esta semana a la versión 15.84.7. Y ojo con el TeamViewer que se instaló hace años «para que la gestoría entrara un momento»: ese también cuenta. Los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿Sabes en cuántos ordenadores de tu negocio hay acceso remoto instalado?",
-   "hashtags": [
-    "#teamviewer",
-    "#ciberseguridad",
-    "#accesoremoto",
-    "#actualizaciones",
-    "#pymes",
-    "#autonomos",
-    "#soporteinformatico",
-    "#seguridadinformatica",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/teamviewer-fallo-critico-cve-2026-125690-control-remoto-actualizar-15-84-7-como-comprobar-version-pymes",
-   "alt": "Carrusel de Javertix. Portada con el titular «¿Usas TeamViewer? Actualiza esta semana». Segunda imagen, lo esencial: fallo de gravedad 10 sobre 10 que permitiría controlar un equipo sin contraseña; afecta a las versiones anteriores a la 15.84.7, también Host y QuickSupport; no hay ataques conocidos; la protección provisional de TeamViewer no sustituye a la actualización. Tercera, qué hacer: inventario de equipos con TeamViewer, comprobar la versión en Ayuda › Acerca de, actualizar a la 15.84.7 y borrar accesos antiguos o desinstalarlo si no se usa. Última: Javertix revisa el acceso remoto de tu empresa.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Ciberseguridad · Acceso remoto",
-     "titulo": "¿Usas TeamViewer?\nActualiza esta semana",
-     "subtitulo": "Corrige un fallo de gravedad 10 sobre 10: control del equipo sin contraseña",
-     "foto": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "Fallo de gravedad **10 sobre 10**: permitiría controlar un equipo **sin contraseña**",
-      "Afecta a las versiones anteriores a la **15.84.7**, también **Host** y **QuickSupport**",
-      "De momento **no hay ataques conocidos**: hay tiempo, pero poco",
-      "La protección provisional de TeamViewer **no sustituye** a actualizar"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Qué hacer esta semana",
-     "puntos": [
-      "**Inventario**: ¿en qué equipos está instalado? Recepción, servidor, TPV…",
-      "Mira la versión en **Ayuda › Acerca de TeamViewer**",
-      "Actualiza a la **15.84.7** en los dos lados: tu equipo y el de quien te da soporte",
-      "Borra accesos que ya no reconozcas y, si no lo usas, **desinstálalo**"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "texto": "¿Sabes en cuántos equipos de tu negocio hay acceso remoto?",
-     "subtexto": "En Javertix lo revisamos, lo actualizamos y cerramos los accesos antiguos.",
-     "cta": "Soporte informático en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-09-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-12-09-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-09-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-09-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-reel-estafa",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-09T19:00:00+01:00",
-   "texto": "📱 «Mamá, se me ha roto el móvil. Este es mi número nuevo». Si te llega este mensaje desde un número desconocido, para: es la estafa del «hijo en apuros». Te llevan a WhatsApp y, al rato, piden dinero urgente por Bizum o transferencia; en un caso real que recoge INCIBE eran 350 € «para la grúa». Antes de nada, llama a tu hijo a su número de siempre o pregúntale algo que solo él sepa, y bloquea el número. ¿Ya has pagado? Avisa a tu banco cuanto antes, guarda las capturas y denuncia. El 017 de INCIBE te ayuda gratis. Mándaselo a tus padres 🙏 ¿Os ha llegado alguno así? 👇",
-   "hashtags": [
-    "#esunaestafa",
-    "#ciberseguridad",
-    "#estafas",
-    "#whatsapp",
-    "#bizum",
-    "#fraude",
-    "#incibe",
-    "#017",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre la estafa del «hijo en apuros». Gancho: «Mamá, se me ha roto el móvil», con el sello «¿Estafa?». La mascota Jota tranquiliza: tu hijo está bien y su móvil también. Escena del engaño: un mensaje y dinero que vuela. Señales: número desconocido, mucha prisa y petición de dinero por Bizum o transferencia. Un contador llega a 350 euros, lo que pedían «para la grúa» en un caso real recogido por INCIBE. Qué hacer: llamar a su número de siempre, preguntar algo que solo él sepa y bloquear el número. Aviso en rojo: si ya has pagado, avisa al banco. El 017 de INCIBE ayuda gratis.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-09-reel-estafa.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-09-reel-estafa.mp4",
-    "portada": "redes/img/2026-12-09-reel-estafa.jpg"
-   }
-  },
-  {
-   "id": "2026-12-09-pregunta",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-12-09T17:30:00+01:00",
-   "texto": "Pregunta para la comunidad: ¿qué programa o app te ha ahorrado más tiempo este año? ⏱️ Respóndenos por privado, que queremos apuntarnos las mejores 👇",
-   "hashtags": [
-    "#preguntadelasemana",
-    "#productividad",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix con la etiqueta «Pregunta para la comunidad» y el texto: ¿Qué programa o app te ha ahorrado más tiempo este año? Ese sin el que ya no sabrías trabajar. Invita a responder por privado.",
-   "diapositivas": [
-    {
-     "plantilla": "texto",
-     "fondo": "suave",
-     "etiqueta": "Pregunta para la comunidad 💬",
-     "titulo": "¿Qué **programa o app** te ha ahorrado más tiempo este año? ⏱️",
-     "texto": "Ese sin el que ya no sabrías trabajar… 👀\n\n**Respóndenos por privado** 👇"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-09-pregunta-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-reel-error",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-09T13:30:00+01:00",
-   "texto": "🐍 «ModuleNotFoundError: No module named 'requests'»… ¡si lo acabas de instalar! Casi siempre significa que lo has instalado en otro Python: en tu equipo conviven varias versiones y el pip a secas puede ser de una distinta de la que ejecuta tu programa. Se arregla pidiéndoselo al mismo intérprete: python3 -m pip install requests (en Windows, py -3 -m pip). Mejor aún: un entorno virtual por proyecto. Y nada de sudo pip install. Guárdalo para la próxima 📌 Reto: ¿cuántos Python tienes instalados ahora mismo? 👇",
-   "hashtags": [
-    "#errordeldia",
-    "#python",
-    "#pip",
-    "#programacion",
-    "#programadores",
-    "#terminal",
-    "#devtips",
-    "#aprendeaprogramar",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix sobre el error «ModuleNotFoundError» de Python. Una terminal instala requests con pip, ejecuta app.py y muestra en rojo «ModuleNotFoundError: No module named 'requests'», con el título «¡Si lo acabo de instalar!». La mascota Jota avisa: está instalado en otro Python. Otra terminal muestra que pip pertenece a Python 3.10 y el programa usa Python 3.12. Solución: python3 -m pip install requests, y el programa ya funciona. Lista: en Windows, py -3 -m pip; y un entorno virtual por proyecto con python3 -m venv. Aviso en rojo: nada de sudo pip install. Cierre: un error resuelto cada semana.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-09-reel-error.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-09-reel-error.mp4",
-    "portada": "redes/img/2026-12-09-reel-error.jpg"
    }
   }
  ]

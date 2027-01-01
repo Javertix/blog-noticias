@@ -1,6 +1,261 @@
 {
- "updated": "2026-12-31T12:02:04+00:00",
+ "updated": "2027-01-01T07:08:13+00:00",
  "posts": [
+  {
+   "id": "2027-01-01-meme",
+   "tipo": "meme",
+   "formato": "post",
+   "publicar": "2027-01-01T21:00:00+01:00",
+   "texto": "Yo lo sigo marcando por fe, no por resultados 🙃 Etiqueta a quien todavía pulsa «No volver a mostrar» con esperanza.",
+   "hashtags": [
+    "#humorinformatico",
+    "#programacion",
+    "#desarrolladores",
+    "#memesdeprogramacion",
+    "#oficina",
+    "#viernes",
+    "#javertix"
+   ],
+   "alt": "Meme con aspecto de editor de código sobre fondo oscuro, titulado «No volver a mostrar». El archivo avisos.py define la función no_volver_a_mostrar: guarda la preferencia de no mostrar el aviso, apunta en el registro «vale, no molesto más», espera 24 horas y devuelve mostrar el aviso. Los comentarios finales dicen: «Incidencia n.º 4.812: cerrada. Funciona según lo diseñado».",
+   "tendencia": {
+    "formato": "Avisos y ventanas de «no volver a mostrar» o «mantener la sesión iniciada» que reaparecen igualmente (de lo más visto estos días en humor de programación), contado como el código que habría detrás; remate en el return y en el comentario final · plantilla codigo",
+    "fuente": "https://programmerhumor.io/"
+   },
+   "diapositivas": [
+    {
+     "plantilla": "codigo",
+     "fondo": "oscuro",
+     "titulo": "«No volver a mostrar»",
+     "archivo": "avisos.py",
+     "codigo": "def no_volver_a_mostrar(aviso):\n    prefs.guardar(aviso, mostrar=False)\n    log.info(\"vale, no molesto más\")\n    sleep(24 * HORAS)\n    return mostrar(aviso)\n\n# Incidencia n.º 4.812: cerrada.\n# «Funciona según lo diseñado»."
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-meme-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-noticia",
+   "tipo": "noticia",
+   "formato": "post",
+   "publicar": "2027-01-01T20:00:00+01:00",
+   "texto": "📱 Si el iPhone de tu negocio lleva tiempo sin actualizar, en enero puede quedarse sin WhatsApp. La app cortará el acceso desde los iPhone con versiones de iOS vulnerables a un programa malicioso, y actualizar solo WhatsApp no sirve: hay que actualizar el sistema. Todavía no hay día exacto ni lista oficial de versiones, así que mejor no esperar al aviso. Los pasos, en el carrusel 👉 y en el blog (enlace en la bio). ¿Hay algún iPhone «heredado» en tu tienda o en tu oficina? 👇",
+   "hashtags": [
+    "#whatsapp",
+    "#iphone",
+    "#ios",
+    "#pymes",
+    "#autonomos",
+    "#ciberseguridad",
+    "#soporteinformatico",
+    "#actualidad",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/blog/whatsapp-dejara-de-funcionar-enero-2027-iphone-ios-vulnerable-sin-actualizar-que-version-necesitas-como-comprobar-negocio",
+   "alt": "Carrusel de Javertix. Portada: «¿iPhone sin actualizar? Sin WhatsApp en enero. Hay que actualizar iOS, no solo la app». Segunda diapositiva, lo esencial: WhatsApp cortará el acceso desde los iPhone con iOS vulnerable, el fallo está en el sistema, aún no hay día exacto ni lista oficial y a los Android no les afecta. Tercera, qué hacer hoy: mirar la versión en Ajustes, General, Información; hacer copia de los chats; actualizar iOS con Wi-Fi y cargador, y repasar todos los teléfonos del negocio. Cierre: soporte y reparación en javertix.site.",
+   "diapositivas": [
+    {
+     "plantilla": "portada",
+     "categoria": "Apps",
+     "titulo": "¿iPhone sin actualizar?\nSin WhatsApp en enero",
+     "subtitulo": "Hay que actualizar iOS, no solo la app",
+     "foto": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Lo esencial",
+     "puntos": [
+      "WhatsApp **cortará el acceso** desde los iPhone con un iOS vulnerable",
+      "El fallo está **en el sistema**: actualizar solo la app no sirve",
+      "**Sin día exacto** ni lista oficial: «a partir de enero»",
+      "**Android no se ve afectado** por esta medida"
+     ]
+    },
+    {
+     "plantilla": "puntos",
+     "fondo": "oscuro",
+     "titulo": "Qué hacer hoy",
+     "puntos": [
+      "**Mira tu versión:** Ajustes › General › Información",
+      "**Copia de los chats:** Ajustes › Chats › Copia de seguridad",
+      "**Actualiza iOS** con Wi-Fi y cargador: Ajustes › General › Actualización de software",
+      "Repasa **todos los teléfonos** del negocio, no solo el tuyo"
+     ]
+    },
+    {
+     "plantilla": "cierre",
+     "fondo": "oscuro",
+     "texto": "¿El iPhone de la tienda lleva años sin actualizar?",
+     "subtexto": "Revisamos los móviles y tabletas de tu negocio y los dejamos al día.",
+     "cta": "Soporte y reparación en javertix.site"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-noticia-1.png",
+     "fondo": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?fm=jpg&q=80&w=1600&fit=max"
+    },
+    {
+     "src": "redes/img/2027-01-01-noticia-2.jpg"
+    },
+    {
+     "src": "redes/img/2027-01-01-noticia-3.jpg"
+    },
+    {
+     "src": "redes/img/2027-01-01-noticia-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-reel-mito",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2027-01-01T19:00:00+01:00",
+   "texto": "🕵️ «En modo incógnito nadie ve lo que hago». Pues no: solo te esconde de quien use después tu ordenador. Al cerrar la ventana se borran el historial y los datos de las webs, pero la propia ayuda de Chrome avisa de que «no te hace invisible»: las webs que visitas, tu empresa y tu operadora pueden seguir viendo tu actividad. Tanto es así que a Google le reclamaron 5.000 millones de dólares y en 2024 aceptó destruir miles de millones de datos recogidos en incógnito. Sirve para ordenadores compartidos, no para ser anónimo. Reto: ¿tú para qué lo usas de verdad? (Regalos sorpresa también vale) 👇",
+   "hashtags": [
+    "#mitooverdad",
+    "#modoincognito",
+    "#privacidad",
+    "#chrome",
+    "#navegador",
+    "#ciberseguridad",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Mito o verdad. Gancho: «¿Incógnito = invisible?» con el sello «¿Mito?». La mascota Jota adelanta que solo te esconde en casa. Se explica que solo borra el historial. Alerta en rojo: webs, empresa y operadora te siguen viendo. Un contador llega a los 5.000 millones de dólares que reclamaba la demanda a Google, que en 2024 aceptó borrar miles de millones de datos. Lista final: úsalo en ordenadores ajenos, no guarda historial y no es anonimato. Cierre: un mito informático cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-reel-mito.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2027-01-01-reel-mito.mp4",
+    "portada": "redes/img/2027-01-01-reel-mito.jpg"
+   }
+  },
+  {
+   "id": "2027-01-01-tip",
+   "tipo": "tip",
+   "formato": "historia",
+   "publicar": "2027-01-01T17:30:00+01:00",
+   "texto": "Tip rápido: ¿le das a «Enviar» y justo entonces ves la errata (o que falta el adjunto)? Gmail te deja arrepentirte, pero por defecto el margen es muy corto: súbelo a 30 segundos ✉️ En el ordenador: rueda de Configuración › Ver todos los ajustes › «Deshacer el envío» › 30 segundos › Guardar cambios. Después de enviar, pulsa «Deshacer» abajo a la izquierda. ¿Lo conocías? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#tiprapido",
+    "#gmail",
+    "#correo",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo azul: «Tip rápido. ¿Correo enviado por error? Tienes 30 segundos». Tres pasos: en Gmail, desde el ordenador, Configuración y Ver todos los ajustes; en Deshacer el envío, elegir 30 segundos y guardar; tras enviar, pulsar Deshacer abajo a la izquierda.",
+   "diapositivas": [
+    {
+     "plantilla": "tip",
+     "fondo": "azul",
+     "etiqueta": "Tip rápido",
+     "emoji": "✉️",
+     "titulo": "¿Enviado por error?\n**Tienes 30 segundos**",
+     "puntos": [
+      "En **Gmail** (ordenador): ⚙️ › **Ver todos los ajustes**",
+      "**Deshacer el envío:** elige **30 segundos**",
+      "Tras enviar, pulsa **Deshacer**"
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-tip-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-reel-truco",
+   "tipo": "tip",
+   "formato": "reel",
+   "publicar": "2027-01-01T13:30:00+01:00",
+   "texto": "📋 ¿Copias una cosa y pierdes la anterior? Windows puede recordar las últimas 25: pulsa la tecla de Windows + V (la primera vez, dale a «Activar») y elige cuál pegar. Guarda textos, enlaces y capturas de hasta 4 MB cada una. Ojo: al reiniciar se borra todo, menos lo que ancles con la chincheta; ideal para el IBAN, la dirección o esa respuesta que escribes diez veces al día. Vale en Windows 10 y 11. Reto: pulsa Windows + V ahora mismo y cuéntanos si ya lo tenías activado 👇",
+   "hashtags": [
+    "#trucos",
+    "#windows",
+    "#windows11",
+    "#productividad",
+    "#ofimatica",
+    "#atajosdeteclado",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Truco usuario. Gancho: «¿Copias y pierdes lo anterior?». La mascota Jota adelanta que el PC guarda 25 copias. Se indica pulsar Windows + V y activar el historial. Un contador llega a 25 copias, de hasta 4 MB cada una. Lista: textos y enlaces, capturas e imágenes, y anclar lo que se repite. Alerta en rojo: al reiniciar se borra, salvo lo anclado. Cierre: un truco útil cada semana.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-reel-truco.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2027-01-01-reel-truco.mp4",
+    "portada": "redes/img/2027-01-01-reel-truco.jpg"
+   }
+  },
+  {
+   "id": "2027-01-01-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2027-01-01T10:30:00+01:00",
+   "texto": "🎆 Hace 27 años, medio mundo empezó el año mirando de reojo al ordenador: era el «efecto 2000». Prepararse costó unos 300.000 millones de dólares… y por eso no pasó casi nada. ¿Te acuerdas de aquella Nochevieja? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#efecto2000",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix con fondo amarillo. Etiqueta «¿Sabías que…?», la cifra «2000» y el texto: preparar los ordenadores del mundo para ese año costó unos 300.000 millones de dólares, era el «efecto 2000»; muchos guardaban el año con dos cifras y el 00 podía tomarse por 1900. Fuente: The Conversation.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "2000",
+     "texto": "Preparar los ordenadores del mundo para ese año costó unos **300.000 millones de dólares**: era el «efecto 2000». Muchos guardaban el año con dos cifras y el «00» podía tomarse por **1900**.",
+     "fuente": "The Conversation (N. Oren, Univ. de Aberdeen)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-dato-historia-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2027-01-01T09:00:00+01:00",
+   "texto": "🌐 Un 1 de enero, internet cambió de idioma en un solo día. Fue en 1983: ARPANET, la red de la que nació internet, apagó su protocolo antiguo y obligó a todas las máquinas a hablar TCP/IP; la que no cambió, se quedó sin conexión. A finales de 1985 ya había 2.000 ordenadores conectados. Hoy, con ese mismo idioma, se conectan 6.000 millones de personas: tres de cada cuatro habitantes del planeta. Reto: ¿en qué año te conectaste tú por primera vez? Cuéntanoslo 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#internet",
+    "#historiadelainformatica",
+    "#tecnologia",
+    "#informatica",
+    "#añonuevo",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix de la serie Dato curioso. Gancho: «Internet cambió de idioma en 1 día», con el sello 1983. La mascota Jota avisa: o cambias o fuera. Una escena con ordenadores y la etiqueta «1 enero 1983» cuenta que ARPANET apagó su protocolo antiguo y todas las máquinas pasaron a TCP/IP. Un contador llega a 2.000 ordenadores conectados en 1985. Una barra con suspense revela los 6.000 millones de personas conectadas hoy. Cierre: un dato curioso cada día.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2027-01-01-reel-dato.mp4",
+    "portada": "redes/img/2027-01-01-reel-dato.jpg"
+   }
+  },
   {
    "id": "2026-12-31-app-cesta",
    "tipo": "presentacion",
@@ -4331,200 +4586,6 @@
    "video": {
     "src": "redes/img/2026-12-11-reel-dato.mp4",
     "portada": "redes/img/2026-12-11-reel-dato.jpg"
-   }
-  },
-  {
-   "id": "2026-12-10-app-chistera",
-   "tipo": "presentacion",
-   "formato": "reel",
-   "publicar": "2026-12-10T21:00:00+01:00",
-   "texto": "Cinco primos, un amigo invisible y ni un solo papelito 🎩 Ana apunta a la familia, le da a sortear y el reparto lo hace el servidor: nadie lo ve, ni siquiera ella. Luego cada uno toca su chistera y descubre a quién le regala, con confeti incluido 🎉 Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿En tu familia quién organiza el amigo invisible? 👇 (enlace en la bio)",
-   "hashtags": [
-    "#amigoinvisible",
-    "#navidad",
-    "#regalos",
-    "#app",
-    "#android",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/proyectos/chistera",
-   "alt": "Reel de Chistera, app de amigo invisible, grabada en un móvil Android: en el sorteo «Navidad con los primos» se apunta a Nuria, Alex, Dani y Lorena, se pulsa hacer el sorteo, aparece «¡Sorteo hecho!» y al tocar la chistera sale con confeti «Le regalas a Alex».",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-10-app-chistera.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-10-app-chistera.mp4",
-    "portada": "redes/img/2026-12-10-app-chistera.jpg"
-   }
-  },
-  {
-   "id": "2026-12-10-chuleta",
-   "tipo": "tip",
-   "formato": "post",
-   "publicar": "2026-12-10T20:00:00+01:00",
-   "texto": "🔌 «¿Y eso en qué puerto escucha?» Los 20 puertos que acabas sabiéndote de memoria: acceso remoto, web, archivos, correo, red y bases de datos, con tres avisos para no dejar ninguno abierto donde no toca. Guárdalo 📌 y pásaselo a quien siempre busca «puerto de MySQL». ¿Cuál te sabes desde el primer día? 👇",
-   "hashtags": [
-    "#chuleta",
-    "#puertos",
-    "#redes",
-    "#sysadmin",
-    "#linux",
-    "#ciberseguridad",
-    "#programacion",
-    "#devops",
-    "#informatica",
-    "#javertix"
-   ],
-   "alt": "Carrusel de Javertix: chuleta de 20 puertos. Acceso remoto: 22 SSH y SFTP, 3389 RDP, 23 Telnet. Web: 80 HTTP, 443 HTTPS, 8080 HTTP alternativo. Archivos: 21 FTP, 445 SMB. Correo: 25 y 587 SMTP, 993 IMAP cifrado, 995 POP3 cifrado. Red: 53 DNS, 67/68 DHCP, 123 NTP. Bases de datos: 3306 MySQL y MariaDB, 5432 PostgreSQL, 1433 SQL Server, 27017 MongoDB, 6379 Redis. Ojo: 3389, 445 y las bases de datos, nunca abiertos a internet; cambiar SSH de puerto no es seguridad; mira qué escucha tu equipo con ss -tulpn o netstat -ano.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Chuleta",
-     "emoji": "🔌",
-     "titulo": "**20 puertos** que todo informático se sabe de memoria",
-     "texto": "Acceso, web, correo y bases de datos. Guárdala 📌 y desliza →"
-    },
-    {
-     "plantilla": "codigo",
-     "titulo": "Acceso, web y archivos",
-     "archivo": "puertos-1.txt",
-     "codigo": "# ACCESO REMOTO\n22     SSH / SFTP\n3389   RDP (Escritorio remoto)\n23     Telnet (sin cifrar: evítalo)\n# WEB\n80     HTTP\n443    HTTPS\n8080   HTTP alternativo / pruebas\n# ARCHIVOS\n21     FTP (sin cifrar)\n445    SMB (carpetas de Windows)"
-    },
-    {
-     "plantilla": "codigo",
-     "titulo": "Correo, red y bases de datos",
-     "archivo": "puertos-2.txt",
-     "codigo": "# CORREO\n25     SMTP (entre servidores)\n587    SMTP (envío con usuario)\n993    IMAP cifrado\n995    POP3 cifrado\n# RED\n53     DNS\n67/68  DHCP\n123    NTP (la hora)\n# BASES DE DATOS\n3306   MySQL / MariaDB\n5432   PostgreSQL\n1433   SQL Server\n27017  MongoDB · 6379  Redis"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "azul",
-     "titulo": "Ojo con esto",
-     "puntos": [
-      "**3389, 445 y las bases de datos**, nunca abiertos a internet: detrás de una **VPN**",
-      "Cambiar SSH del 22 quita ruido, pero **no es seguridad**: usa **claves**",
-      "Mira qué escucha tu equipo: **ss -tulpn** (Linux) o **netstat -ano** (Windows)"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "fondo": "azul",
-     "texto": "¿Cuál te sabes desde el primer día?",
-     "subtexto": "Guárdala 📌 y compártela con tu equipo."
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-10-chuleta-1.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-10-chuleta-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-10-chuleta-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-10-chuleta-4.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-10-chuleta-5.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-reel-pyme",
-   "tipo": "servicio",
-   "formato": "reel",
-   "publicar": "2026-12-10T19:00:00+01:00",
-   "texto": "🐌 Si la web de tu negocio tarda más de 3 segundos en abrir en el móvil, más de la mitad de las visitas se va antes de verla: el 53 %, según datos de Google. Casi siempre es por lo mismo: fotos sin comprimir, un alojamiento lento y añadidos que sobran. Se mide en un minuto y tiene arreglo. Pide presupuesto sin compromiso en javertix.site. Reto: abre tu web en el móvil con datos y cuenta los segundos… ¿cuántos te salen? 👇",
-   "hashtags": [
-    "#pymeen30s",
-    "#pymes",
-    "#autonomos",
-    "#paginaweb",
-    "#velocidadweb",
-    "#negociolocal",
-    "#digitalizacion",
-    "#desarrolloweb",
-    "#javertix"
-   ],
-   "alt": "Vídeo de Javertix. Gancho: «¿Tu web tarda más de 3 segundos?». La mascota Jota: la mitad ya se ha ido. Una barra sube hasta el 53 %: las visitas que se abandonan si la página tarda más de 3 segundos en el móvil, según Google. Aviso en rojo: visitas que no vuelven. Los culpables: fotos enormes, alojamiento lento y demasiados añadidos. Qué hacemos: medimos tu web, la optimizamos y la alojamos bien. Cierre: pide presupuesto sin compromiso en javertix.site.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-10-reel-pyme.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-10-reel-pyme.mp4",
-    "portada": "redes/img/2026-12-10-reel-pyme.jpg"
-   }
-  },
-  {
-   "id": "2026-12-10-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-12-10T17:30:00+01:00",
-   "texto": "Tip rápido: ¿has cerrado una pestaña sin querer? Ctrl + Mayús + T la devuelve tal cual estaba, y si repites, van volviendo las anteriores 🗂️ ¿Lo conocías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#tipsinformaticos",
-    "#chrome",
-    "#atajosdeteclado",
-    "#javertix"
-   ],
-   "alt": "Historia de fondo azul con el texto: ¿Pestaña cerrada? Ctrl + Mayús + T. La reabre tal cual; en Mac, Cmd + Mayús + T. Repite y vuelven las anteriores. Vale en Chrome, Edge y Firefox.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "🗂️",
-     "titulo": "¿Pestaña cerrada?\n**Ctrl + Mayús + T**",
-     "puntos": [
-      "La **reabre** tal cual (en Mac: **⌘ + Mayús + T**)",
-      "Repite y vuelven **las anteriores**",
-      "Vale en **Chrome, Edge y Firefox**"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-10-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-reel-sysadmin",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-10T13:30:00+01:00",
-   "texto": "🧱 Activas el firewall del servidor… y ya no puedes volver a entrar. Normal: por defecto, ufw deniega todo lo que entra, y eso incluye tu SSH. Antes de «ufw enable», abre el acceso con «ufw allow OpenSSH» y compruébalo con «ufw status verbose». Y ojo con Docker: los puertos que publicas con -p se saltan las reglas de ufw (lo dice su propia documentación), así que una base de datos puede quedar abierta a internet sin que te enteres. Publica en 127.0.0.1 lo que no deba verse y revisa los puertos desde fuera. Guárdalo 📌 Reto: ¿te has quedado alguna vez fuera de tu propio servidor? 👇",
-   "hashtags": [
-    "#modosysadmin",
-    "#sysadmin",
-    "#ufw",
-    "#firewall",
-    "#linux",
-    "#docker",
-    "#ssh",
-    "#ciberseguridad",
-    "#servidores",
-    "#javertix"
-   ],
-   "alt": "Vídeo con una terminal que se escribe sola. Título: «Firewall activado. Tú, fuera.»; tras sudo ufw enable, el ssh al servidor da Connection timed out. La mascota Jota explica: por defecto lo cierra todo. Solución: sudo ufw allow OpenSSH antes de sudo ufw enable, y comprobar con sudo ufw status verbose (deny incoming, 22/tcp ALLOW IN). Aviso en rojo: Docker se salta el firewall; docker ps muestra 0.0.0.0:3306. Lista final: abrir SSH antes, publicar Docker solo en local y probar desde fuera.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-10-reel-sysadmin.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-10-reel-sysadmin.mp4",
-    "portada": "redes/img/2026-12-10-reel-sysadmin.jpg"
    }
   }
  ]

@@ -1,6 +1,32 @@
 {
- "updated": "2027-01-01T07:08:13+00:00",
+ "updated": "2027-01-01T11:52:07+00:00",
  "posts": [
+  {
+   "id": "2027-01-01-app-cuadrilla",
+   "tipo": "presentacion",
+   "formato": "reel",
+   "publicar": "2027-01-01T21:00:00+01:00",
+   "texto": "Propósito para 2027: que las cuentas de los viajes no acaben en bronca 🥂🧳 Con Cuadrilla, Diego monta el grupo «Viaje a Lisboa» sin crear cuenta, apunta el alojamiento y el súper, y la app lo reparte sola entre los cuatro y le dice cómo quedar en paz con solo tres pagos. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Y tú qué propósito tienes para tu próximo viaje en grupo? 👇",
+   "hashtags": [
+    "#viajes",
+    "#gastoscompartidos",
+    "#app",
+    "#android",
+    "#javertix"
+   ],
+   "enlace": "https://javertix.site/proyectos/cuadrilla",
+   "alt": "Reel de Cuadrilla, app de gastos en grupo, grabada en un móvil Android. Empieza con el propósito de año nuevo «Propósito 2027: cero broncas». Paso 1: Diego pone su nombre y crea el grupo «Viaje a Lisboa» con Laura, Raul y Alex. Paso 2: apunta un alojamiento de 48 euros, repartido entre los cuatro. Paso 3: añade un supermercado de 40 euros, 10 euros por cabeza, y el grupo muestra 88 euros de gasto y el botón «Cómo saldar · 3 pagos». Después, tarjetas con «Sin conexión» y «Bote común». Termina con el logo y «Comenta quiero».",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-01-app-cuadrilla.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2027-01-01-app-cuadrilla.mp4",
+    "portada": "redes/img/2027-01-01-app-cuadrilla.jpg"
+   }
+  },
   {
    "id": "2027-01-01-meme",
    "tipo": "meme",
@@ -4529,63 +4555,6 @@
    "video": {
     "src": "redes/img/2026-12-11-reel-truco.mp4",
     "portada": "redes/img/2026-12-11-reel-truco.jpg"
-   }
-  },
-  {
-   "id": "2026-12-11-dato-historia",
-   "tipo": "dato",
-   "formato": "historia",
-   "publicar": "2026-12-11T10:30:00+01:00",
-   "texto": "¿Sabías que el sonido de inicio de Windows 95 se compuso… en un Mac? 🎵 Brian Eno hizo 84 piezas y Microsoft se quedó con una. ¿Te acuerdas de cómo sonaba? Respóndenos por privado 👇",
-   "hashtags": [
-    "#sabiasque",
-    "#datocurioso",
-    "#windows95",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix sobre fondo amarillo. Cifra grande: 84. Texto: son las piezas que compuso Brian Eno para el sonido de inicio de Windows 95; Microsoft eligió una y él las escribió todas en un Mac. Desde 2025 se conserva en la Biblioteca del Congreso de Estados Unidos.",
-   "diapositivas": [
-    {
-     "plantilla": "dato",
-     "fondo": "amarillo",
-     "etiqueta": "¿Sabías que…?",
-     "cifra": "84",
-     "texto": "🎵 Son las piezas que compuso **Brian Eno** para el sonido de inicio de **Windows 95**. Microsoft eligió una… y él las escribió todas **en un Mac**. Desde **2025** se conserva en la Biblioteca del Congreso estadounidense.",
-     "fuente": "Popular Science · Library of Congress (2025)"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-dato-historia-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-11-reel-dato",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-11T09:00:00+01:00",
-   "texto": "🔑 La contraseña más usada del mundo en 2026 es… 123456. Apareció más de 7,2 millones de veces en las claves filtradas de 44 países y ha quedado primera en siete de las últimas ocho ediciones del estudio de NordPass. La segunda es «admin». Si alguna de las tuyas se parece, hoy es buen día para cambiarla por una frase larga. Reto: sin decir cuál es, ¿cuántos años tiene tu contraseña más vieja? 👇",
-   "hashtags": [
-    "#datocurioso",
-    "#contraseñas",
-    "#ciberseguridad",
-    "#sabiasque",
-    "#tecnologia",
-    "#informatica",
-    "#seguridadinformatica",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «La contraseña más usada del mundo, ¿cuál?». La mascota Jota avisa de que se adivina con una mano. Tras un suspense aparece la cifra 123456. Apareció 7,2 millones de veces en las filtraciones de 44 países y ha sido la número uno en 7 de 8 ediciones del estudio. Aviso en rojo: la segunda es «admin». Qué hacer: una frase larga, una clave distinta en cada sitio y doble verificación.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-reel-dato.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-11-reel-dato.mp4",
-    "portada": "redes/img/2026-12-11-reel-dato.jpg"
    }
   }
  ]

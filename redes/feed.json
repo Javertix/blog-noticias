@@ -1,6 +1,91 @@
 {
- "updated": "2027-01-01T11:52:07+00:00",
+ "updated": "2027-01-02T06:50:54+00:00",
  "posts": [
+  {
+   "id": "2027-01-02-reel-datazo",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2027-01-02T18:30:00+01:00",
+   "texto": "🎬 Una estrella de cine patentó un sistema para guiar torpedos… y la Marina lo rechazó. Hedy Lamarr y un amigo compositor idearon en plena guerra que la señal de radio saltara entre 88 frecuencias, como las teclas de un piano, para que nadie pudiera interferirla. La patente es de agosto de 1942; el reconocimiento tardó más de 50 años, y hoy el Bluetooth salta de frecuencia con esa misma idea. Reto: ¿qué otro invento crees que tardó demasiado en valorarse? 👇",
+   "hashtags": [
+    "#datazoit",
+    "#historiadelainformatica",
+    "#hedylamarr",
+    "#bluetooth",
+    "#inventos",
+    "#datoscuriosos",
+    "#tecnologia",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix que cuenta la historia de Hedy Lamarr: «Una actriz patentó un invento militar». Además de rodar películas, inventaba. El problema: la señal de radio de los torpedos se podía interferir. Su idea, con un compositor: que la señal saltara entre 88 frecuencias, como las teclas de un piano. La patentaron en agosto de 1942, patente 2.292.387. Alerta roja: la Marina la rechazó. La mascota Jota avisa de que los auriculares sin cable hacen hoy lo mismo. El reconocimiento llegó más de 50 años después.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-02-reel-datazo.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2027-01-02-reel-datazo.mp4",
+    "portada": "redes/img/2027-01-02-reel-datazo.jpg"
+   }
+  },
+  {
+   "id": "2027-01-02-reel-dato",
+   "tipo": "dato",
+   "formato": "reel",
+   "publicar": "2027-01-02T12:00:00+01:00",
+   "texto": "🚗 El código QR nació en una fábrica de piezas de coche… y lo inspiró un juego de mesa. En 1994, en la japonesa Denso, cada caja llevaba varios códigos de barras y en cada uno cabían como mucho 12 cifras. Un ingeniero se fijó en el tablero del go y creó un código que guarda más de 7.000 y se lee cinco veces más rápido. Reto: ¿qué es lo último que has escaneado con un QR? 👇",
+   "hashtags": [
+    "#datocurioso",
+    "#sabiasque",
+    "#codigoqr",
+    "#qr",
+    "#historia",
+    "#tecnologia",
+    "#informatica",
+    "#javertix"
+   ],
+   "alt": "Vídeo animado de Javertix. Gancho: «El QR nació en una fábrica», con un coche. La mascota Jota avisa de que lo inspiró un juego de mesa. Japón, 1994: cada caja de piezas llevaba varios códigos de barras y en cada uno cabían como mucho 12 cifras. Un ingeniero se fija en el tablero del go, con fichas blancas y negras en cuadrícula. Una barra con suspense revela que en un código QR caben más de 7.000 cifras, y que se lee cinco veces más rápido.",
+   "estilo": "explicado",
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-02-reel-dato.jpg"
+    }
+   ],
+   "video": {
+    "src": "redes/img/2027-01-02-reel-dato.mp4",
+    "portada": "redes/img/2027-01-02-reel-dato.jpg"
+   }
+  },
+  {
+   "id": "2027-01-02-dato-historia",
+   "tipo": "dato",
+   "formato": "historia",
+   "publicar": "2027-01-02T10:30:00+01:00",
+   "texto": "🏋️ ¿Sabías que uno de los primeros ordenadores electrónicos pesaba 30 toneladas? Era el ENIAC, de 1946, y llenaba una sala entera. ¿Cuánto pesa el tuyo? Cuéntanoslo por privado 👇",
+   "hashtags": [
+    "#sabiasque",
+    "#datocurioso",
+    "#historiadelainformatica",
+    "#javertix"
+   ],
+   "alt": "Historia de Javertix sobre fondo amarillo. Cifra grande: 30 toneladas. Texto: es lo que pesaba el ENIAC, uno de los primeros ordenadores electrónicos, presentado en 1946. Llevaba unas 18.000 válvulas y llenaba una sala entera.",
+   "diapositivas": [
+    {
+     "plantilla": "dato",
+     "fondo": "amarillo",
+     "etiqueta": "¿Sabías que…?",
+     "cifra": "30 t",
+     "texto": "🖥️ Es lo que pesaba el **ENIAC**, uno de los primeros ordenadores electrónicos (**1946**). Llevaba unas **18.000 válvulas** y llenaba una sala entera.",
+     "fuente": "Universidad de Pensilvania (Penn Engineering)"
+    }
+   ],
+   "imagenes": [
+    {
+     "src": "redes/img/2027-01-02-dato-historia-1.jpg"
+    }
+   ]
+  },
   {
    "id": "2027-01-01-app-cuadrilla",
    "tipo": "presentacion",
@@ -4325,237 +4410,6 @@
      "src": "redes/img/2026-12-12-dato-historia-1.jpg"
     }
    ]
-  },
-  {
-   "id": "2026-12-11-app-cuadrilla",
-   "tipo": "presentacion",
-   "formato": "reel",
-   "publicar": "2026-12-11T21:00:00+01:00",
-   "texto": "Volvéis del viaje y nadie sabe quién debe a quién 🧳💸 Con Cuadrilla creas el grupo, apuntas los gastos y la app reparte sola y te dice cómo dejarlo en paz con el mínimo de pagos. Sin cuentas, sin Excel y sin discusiones. Está en pruebas cerradas en Google Play: comenta «quiero» y te mandamos el enlace para probarla. ¿Y en tu grupo quién es el que siempre «ya te lo pago luego»? 👀 (enlace en la bio)",
-   "hashtags": [
-    "#viajes",
-    "#gastoscompartidos",
-    "#app",
-    "#android",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/proyectos/cuadrilla",
-   "alt": "Reel de Cuadrilla, app de gastos en grupo, grabada en un móvil Android: se crea el grupo «Viaje a Lisboa» con cuatro personas, se apuntan el alojamiento (48 €) y el supermercado (40 €) repartidos a partes iguales, y la app muestra 88 € de gasto del grupo y cómo saldarlo en tres pagos.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-app-cuadrilla.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-11-app-cuadrilla.mp4",
-    "portada": "redes/img/2026-12-11-app-cuadrilla.jpg"
-   }
-  },
-  {
-   "id": "2026-12-11-meme",
-   "tipo": "meme",
-   "formato": "post",
-   "publicar": "2026-12-11T21:00:00+01:00",
-   "texto": "El plan de diciembre, tal y como lo ve mi gestor de tareas 🎄 Etiqueta a quien ya ha dicho «esto lo cerramos antes de las fiestas».",
-   "hashtags": [
-    "#humorinformatico",
-    "#programacion",
-    "#oficina",
-    "#diciembre",
-    "#desarrolladores",
-    "#memesdeprogramacion",
-    "#javertix"
-   ],
-   "alt": "Meme con una ventana de error inventada titulada «gestor-de-tareas.exe» y un calendario. Encima se lee: «Viernes, 11 de diciembre». El mensaje dice: «Quedan 8 días laborables para Navidad. Tareas para antes de las fiestas: 47». Los tres botones dicen lo mismo: «Pasar a enero». Debajo: «Enero ya contiene 112 tareas de diciembre de 2025».",
-   "tendencia": {
-    "formato": "Las dos últimas semanas de trabajo antes de las vacaciones y los planes imposibles de fin de año (tema muy votado estos días); remate en la línea de abajo · plantilla error",
-    "fuente": "https://nord.pub/c/programmer_humor@programming.dev"
-   },
-   "diapositivas": [
-    {
-     "plantilla": "error",
-     "fondo": "oscuro",
-     "titulo": "Viernes, 11 de diciembre",
-     "ventana": "gestor-de-tareas.exe",
-     "emoji": "🗓️",
-     "mensaje": "Quedan **8 días laborables** para Navidad.\n\nTareas «para antes de las fiestas»: **47**.",
-     "botones": [
-      "Pasar a enero",
-      "Pasar a enero",
-      "Pasar a enero"
-     ],
-     "abajo": "Enero ya contiene 112 tareas de diciembre de 2025"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-meme-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-11-noticia",
-   "tipo": "noticia",
-   "formato": "post",
-   "publicar": "2026-12-11T20:00:00+01:00",
-   "texto": "📧 ¿Tu correo tiene reglas que no has puesto tú? A una empresa de Bilbao le robaron 3,36 millones de euros así: consiguieron la contraseña del director financiero con un correo falso, ordenaron doce transferencias desde su buzón real y crearon reglas que borraban solos los mensajes del banco. Nadie vio nada en más de veinte días. Comprobarlo en tu Outlook o tu Gmail lleva dos minutos: los pasos, en el carrusel 👉 y el detalle en el blog (enlace en la bio). ¿En tu empresa basta un correo para ordenar un pago?",
-   "hashtags": [
-    "#ciberseguridad",
-    "#correoelectronico",
-    "#outlook",
-    "#gmail",
-    "#fraude",
-    "#pymes",
-    "#autonomos",
-    "#soporteinformatico",
-    "#javertix"
-   ],
-   "enlace": "https://javertix.site/blog/estafa-3-3-millones-empresa-bilbao-correo-director-financiero-reglas-ocultas-como-revisar-reglas-outlook-gmail",
-   "alt": "Carrusel de Javertix. Portada con el titular «¿Tu correo tiene reglas que no has puesto tú?». Segunda imagen, lo esencial: robaron la contraseña del director financiero con un correo falso; desde su buzón ordenaron 12 transferencias, 3,36 millones de euros; crearon reglas que borraban los correos del banco; nadie vio nada en más de 20 días. Tercera, revísalo hoy: en Outlook, Configuración, Correo, Reglas y Reenvío; en Gmail, Filtros y direcciones bloqueadas y Reenvío; si hay una regla rara, captura, cambia la contraseña y cierra sesiones; los cambios de cuenta, siempre con una llamada. Última: Javertix revisa los buzones de tu empresa.",
-   "diapositivas": [
-    {
-     "plantilla": "portada",
-     "categoria": "Ciberseguridad · Correo",
-     "titulo": "¿Tu correo tiene reglas\nque no has puesto tú?",
-     "subtitulo": "Así taparon un robo de 3,3 millones a una empresa de Bilbao",
-     "foto": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Lo esencial",
-     "puntos": [
-      "Robaron la contraseña del **director financiero** con un correo falso",
-      "Desde su buzón real ordenaron **12 transferencias**: 3,36 millones de euros",
-      "Crearon **reglas** que borraban solos los correos del banco",
-      "Nadie vio nada en **más de 20 días**"
-     ]
-    },
-    {
-     "plantilla": "puntos",
-     "fondo": "oscuro",
-     "titulo": "Revísalo hoy: 2 minutos",
-     "puntos": [
-      "**Outlook**: Configuración › Correo › **Reglas**. Mira también **Reenvío**",
-      "**Gmail**: Ajustes › **Filtros y direcciones bloqueadas**, y Reenvío",
-      "¿Una regla rara? Captura, **cambia la contraseña** y cierra sesiones",
-      "Cambios de cuenta y pagos raros: **siempre con una llamada**"
-     ]
-    },
-    {
-     "plantilla": "cierre",
-     "texto": "¿En tu empresa basta un correo para mover dinero?",
-     "subtexto": "En Javertix revisamos los buzones y dejamos bien puesta la doble verificación.",
-     "cta": "Soporte informático en javertix.site"
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-noticia-1.png",
-     "fondo": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?fm=jpg&q=80&w=1600&fit=max"
-    },
-    {
-     "src": "redes/img/2026-12-11-noticia-2.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-11-noticia-3.jpg"
-    },
-    {
-     "src": "redes/img/2026-12-11-noticia-4.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-11-reel-mito",
-   "tipo": "dato",
-   "formato": "reel",
-   "publicar": "2026-12-11T19:00:00+01:00",
-   "texto": "💻 «Los Mac no tienen virus». Pues la propia Apple les pone un antivirus de fábrica: se llama XProtect y su guía de seguridad dice que detecta y elimina programas maliciosos. ¿Y qué se cuela? Según el informe de Bitdefender de 2026, el 45 % de lo que detecta en Mac son troyanos y otro 34 %, publicidad no deseada. Casi nunca entran solos: los instala el usuario con una app falsa o pegando un comando que le piden en una web. Reto: ¿Mac, Windows o Linux en tu trabajo? 👇",
-   "hashtags": [
-    "#mitooverdad",
-    "#mac",
-    "#macos",
-    "#ciberseguridad",
-    "#virus",
-    "#tecnologia",
-    "#informatica",
-    "#pymes",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «¿Los Mac no tienen virus?», con el sello «¿Mito?». La mascota Jota avisa: llevan antivirus de fábrica. Apple incluye en el sistema un antivirus integrado, XProtect. Una barra con suspense revela que el 45,2 % de las detecciones en Mac son troyanos, y otro 34,4 %, publicidad no deseada. Aviso en rojo: los instalas tú, con apps falsas o comandos pegados. Qué hacer: descargar solo de sitios oficiales, no pegar comandos y actualizar.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-reel-mito.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-11-reel-mito.mp4",
-    "portada": "redes/img/2026-12-11-reel-mito.jpg"
-   }
-  },
-  {
-   "id": "2026-12-11-tip",
-   "tipo": "tip",
-   "formato": "historia",
-   "publicar": "2026-12-11T17:30:00+01:00",
-   "texto": "Tip rápido: ¿haces captura de toda la pantalla y luego la recortas? Windows + Mayús + S captura solo el trozo que quieres ✂️ ¿Lo conocías? Respóndenos por privado 👇",
-   "hashtags": [
-    "#tiprapido",
-    "#windows",
-    "#atajosdeteclado",
-    "#javertix"
-   ],
-   "alt": "Historia de Javertix sobre fondo azul. Tip rápido: «¿Capturar solo un trozo? Windows + Mayús + S». Arrastra con el ratón y captura solo lo que quieres; se copia sola y se pega con Control + V; también captura una ventana o la pantalla completa.",
-   "diapositivas": [
-    {
-     "plantilla": "tip",
-     "fondo": "azul",
-     "etiqueta": "Tip rápido",
-     "emoji": "✂️",
-     "titulo": "¿Captura de un trozo?\n**Win + Mayús + S**",
-     "puntos": [
-      "**Arrastra** y elige el trozo",
-      "Se copia sola: pega con **Ctrl + V**",
-      "También **una ventana** entera"
-     ]
-    }
-   ],
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-tip-1.jpg"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-11-reel-truco",
-   "tipo": "tip",
-   "formato": "reel",
-   "publicar": "2026-12-11T13:30:00+01:00",
-   "texto": "😱 ¿Has guardado encima del documento bueno? Si el archivo está en la nube, tiene arreglo: Word y Excel guardan las últimas 25 versiones (con cuenta personal, en OneDrive) y Google Drive conserva las versiones antiguas de tus PDF y fotos 30 días o hasta que haya 100 más nuevas. Búscalo como «Historial de versiones»: en Word, pulsando el título del archivo; en Documentos de Google, en el menú Archivo; en OneDrive, con el botón derecho. Ojo: si el archivo solo está en tu disco, este truco no funciona. ¿Cuál ha sido tu peor «Guardar» sin querer? 👇",
-   "hashtags": [
-    "#trucousuario",
-    "#word",
-    "#excel",
-    "#googledrive",
-    "#onedrive",
-    "#ofimatica",
-    "#productividad",
-    "#pymes",
-    "#javertix"
-   ],
-   "alt": "Vídeo animado de Javertix. Gancho: «¿Has guardado encima?», con el sello «tiene arreglo». La mascota Jota dice que la nube tiene máquina del tiempo. En la nube las versiones anteriores se guardan solas: Word y Excel, las últimas 25 con cuenta personal; Google Drive, 30 días o 100 versiones. Dónde está: en Word y Excel, título del archivo, Historial de versiones; en Documentos de Google, Archivo, Historial de versiones; en OneDrive, clic derecho. Aviso en rojo: si el archivo solo está en tu disco, no funciona.",
-   "estilo": "explicado",
-   "imagenes": [
-    {
-     "src": "redes/img/2026-12-11-reel-truco.jpg"
-    }
-   ],
-   "video": {
-    "src": "redes/img/2026-12-11-reel-truco.mp4",
-    "portada": "redes/img/2026-12-11-reel-truco.jpg"
-   }
   }
  ]
 }
